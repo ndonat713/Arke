@@ -234,8 +234,8 @@ mod access_tests {
     use super::super::{MenuItem, action, decorate, item};
     use super::*;
 
-    const LOCALES: [&str; 11] = [
-        "en", "zh-TW", "zh-CN", "de", "es", "pt-BR", "ja", "ru", "fr", "ko", "th",
+    const LOCALES: [&str; 12] = [
+        "en", "zh-TW", "zh-CN", "de", "es", "pt-BR", "ja", "ru", "fr", "ko", "th", "hu",
     ];
 
     /// No key for these: every letter of their words was taken by something they share a menu
@@ -541,7 +541,7 @@ mod access_tests {
     fn every_letter_of_a_western_language_is_in_its_label() {
         // Russian is one too: its keys are Cyrillic letters of its words, not Latin ones after
         // the text. Korean and Thai are written after the text, as Japanese is.
-        for locale in ["en", "de", "es", "pt-BR", "ru", "fr"] {
+        for locale in ["en", "de", "es", "pt-BR", "ru", "fr", "hu"] {
             for pair in LABELS.split_whitespace() {
                 let (name, label_key) = pair.split_once('=').expect("name=key");
                 let Some(letter) = letter(locale, name) else {

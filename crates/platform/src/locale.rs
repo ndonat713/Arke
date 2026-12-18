@@ -4,7 +4,7 @@
 /// The locale of Arke's for a system locale name (`zh-HK`, `de-AT`, `pt_PT`): Traditional
 /// Chinese ones (TW, HK, MO, Hant) map to zh-TW, other Chinese ones (CN, SG, Hans, plain zh) to
 /// zh-CN, Japanese, German, Spanish and Portuguese ones to ja, de, es and pt-BR, Russian, French,
-/// Korean and Thai ones to ru, fr, ko and th, everything else to English.
+/// Korean, Thai and Hungarian ones to ru, fr, ko, th and hu, everything else to English.
 pub(crate) fn locale_for(system: &str) -> &'static str {
     let lower = system.to_ascii_lowercase();
     // Traditional first: "zh-Hant-CN" style names would otherwise look Simplified.
@@ -35,6 +35,8 @@ pub(crate) fn locale_for(system: &str) -> &'static str {
         "ko"
     } else if is_language(&lower, "th") {
         "th"
+    } else if is_language(&lower, "hu") {
+        "hu"
     } else {
         "en"
     }
@@ -84,6 +86,7 @@ mod tests {
         assert_eq!(display_locale_for("en-US"), Some("en"));
         assert_eq!(display_locale_for("zh-TW"), Some("zh-TW"));
         assert_eq!(display_locale_for("fr-FR"), Some("fr"));
+        assert_eq!(display_locale_for("hu-HU"), Some("hu"));
         assert_eq!(display_locale_for("it-IT"), None);
     }
 
@@ -118,7 +121,7 @@ mod tests {
         ] {
             assert_eq!(text_locale(ui, system), None, "{ui} on {system}");
         }
-        for ui in ["en", "de", "es", "pt-BR", "ru", "fr", "th", ""] {
+        for ui in ["en", "de", "es", "pt-BR", "ru", "fr", "th", "hu", ""] {
             for system in ["en-US", "zh-TW", "zh-CN", "ja-JP", "ko-KR"] {
                 assert_eq!(text_locale(ui, system), None, "{ui} on {system}");
             }
@@ -170,11 +173,14 @@ mod tests {
             ("th-TH", "th"),
             ("th", "th"),
             ("TH", "th"),
+            ("hu-HU", "hu"),
+            ("hu", "hu"),
+            ("HU", "hu"),
         ] {
             assert_eq!(locale_for(system), ui, "{system}");
         }
         for en in [
-            "en-US", "", "zhx", "dex", "jav", "frx", "rus", "kok-IN", "thx",
+            "en-US", "", "zhx", "dex", "jav", "frx", "rus", "kok-IN", "thx", "hux",
         ] {
             assert_eq!(locale_for(en), "en", "{en}");
         }
