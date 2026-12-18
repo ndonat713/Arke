@@ -1,0 +1,114 @@
+{
+ "remote.no_host": {
+  "en": "Can't find the server %{host}",
+  "hu": "A(z) %{host} kiszolgáló nem található"
+ },
+ "remote.unreachable": {
+  "en": "Can't connect to %{host}; check the address and port",
+  "hu": "Nem sikerült csatlakozni ehhez: %{host}; ellenőrizze a címet és a portot"
+ },
+ "remote.elsewhere": {
+  "en": "The server sends this on to another server, %{host}",
+  "hu": "A kiszolgáló ezt egy másik kiszolgálóhoz küldi tovább: %{host}"
+ },
+ "remote.timeout": {
+  "en": "The server isn't responding",
+  "hu": "A kiszolgáló nem válaszol"
+ },
+ "remote.lost": {
+  "en": "The connection to the server was lost",
+  "hu": "Megszakadt a kapcsolat a kiszolgálóval"
+ },
+ "remote.needs_login": {
+  "en": "You need to sign in to this server",
+  "hu": "Be kell jelentkeznie erre a kiszolgálóra"
+ },
+ "remote.no_agent_key": {
+  "en": "No SSH agent key is available. Start your SSH agent and add a key, enter a password, or choose a key file",
+  "hu": "Nem érhető el SSH-ügynökkulcs. Indítsa el az SSH-ügynököt és adjon hozzá kulcsot, adjon meg jelszót, vagy válasszon kulcsfájlt"
+ },
+ "remote.agent_refused": {
+  "en": "The server accepted none of your SSH agent's keys. Enter a password or choose a key file",
+  "hu": "A kiszolgáló az SSH-ügynök egyik kulcsát sem fogadta el. Adjon meg jelszót, vagy válasszon kulcsfájlt"
+ },
+ "remote.login_failed": {
+  "en": "The user name or password is incorrect",
+  "hu": "Hibás a felhasználónév vagy a jelszó"
+ },
+ "remote.host_unknown": {
+  "en": "First connection to this server. Check that its key fingerprint is %{fingerprint}",
+  "hu": "Első kapcsolódás ehhez a kiszolgálóhoz. Ellenőrizze, hogy a kulcsa ujjlenyomata ez-e: %{fingerprint}"
+ },
+ "remote.host_changed": {
+  "en": "The key of %{host} has changed. Someone may be intercepting the connection; Arke did not connect",
+  "hu": "A(z) %{host} kulcsa megváltozott. Lehet, hogy valaki lehallgatja a kapcsolatot; az Arke nem csatlakozott"
+ },
+ "remote.insecure": {
+  "en": "This connection would not be encrypted; sign in to allow it",
+  "hu": "Ez a kapcsolat nem lenne titkosított; az engedélyezéshez jelentkezzen be"
+ },
+ "remote.bad_key": {
+  "en": "Can't use the key file: %{reason}",
+  "hu": "A kulcsfájl nem használható: %{reason}"
+ },
+ "remote.not_found": {
+  "en": "The item was not found on the server",
+  "hu": "Az elem nem található a kiszolgálón"
+ },
+ "remote.denied": {
+  "en": "The server denied access",
+  "hu": "A kiszolgáló megtagadta a hozzáférést"
+ },
+ "remote.exists": {
+  "en": "An item with that name already exists",
+  "hu": "Már létezik ilyen nevű elem"
+ },
+ "remote.too_large": {
+  "en": "Too large to preview from the server",
+  "hu": "Túl nagy ahhoz, hogy a kiszolgálóról előnézet készüljön"
+ },
+ "remote.cancelled": {
+  "en": "Cancelled",
+  "hu": "Megszakítva"
+ },
+ "remote.server": {
+  "en": "The server reported an error: %{reason}",
+  "hu": "A kiszolgáló hibát jelzett: %{reason}"
+ },
+ "remote.cert": {
+  "en": "The server's certificate isn't trusted",
+  "hu": "A kiszolgáló tanúsítványa nem megbízható"
+ },
+ "remote.read_only": {
+  "en": "The device doesn't allow this change",
+  "hu": "Az eszköz nem engedi ezt a módosítást"
+ },
+ "remote.unsupported": {
+  "en": "The device can't do this itself",
+  "hu": "Az eszköz ezt nem tudja elvégezni"
+ },
+ "remote.no_space": {
+  "en": "There isn't enough free space on the device",
+  "hu": "Nincs elég szabad hely az eszközön"
+ },
+ "remote.incomplete": {
+  "en": "The copy came out incomplete and was removed. The original is unchanged",
+  "hu": "A másolat hiányos lett, ezért törlődött. Az eredeti változatlan"
+ },
+ "remote.left_behind": {
+  "en": "“%{name}” may be incomplete on the device and couldn't be removed. Delete it there",
+  "hu": "A(z) „%{name}” hiányos lehet az eszközön, és nem sikerült törölni. Törölje ott"
+ },
+ "remote.locked": {
+  "en": "The phone denied access. Unlock it and choose File transfer on it",
+  "hu": "A telefon megtagadta a hozzáférést. Oldja fel, és válassza rajta a Fájlátvitel lehetőséget"
+ },
+ "remote.device_gone": {
+  "en": "The device was disconnected",
+  "hu": "Az eszköz le lett választva"
+ },
+ "remote.device_silent": {
+  "en": "The device isn't answering. Unlock it, then unplug it and plug it in again",
+  "hu": "Az eszköz nem válaszol. Oldja fel, majd húzza ki és dugja vissza"
+ }
+}

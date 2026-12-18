@@ -1,6 +1,6 @@
 {
  "place.profile": {
-  "en": "\"User folder\"",
+  "en": "User folder",
   "hu": "Felhasználói mappa"
  },
  "place.desktop": {
@@ -28,40 +28,40 @@
   "hu": "Videók"
  },
  "nav.back": {
-  "en": "Back (Alt+←)",
-  "hu": "Vissza (Alt+←)"
+  "en": "Back",
+  "hu": "Vissza"
  },
  "nav.forward": {
-  "en": "Forward (Alt+→)",
-  "hu": "Előre (Alt+→)"
+  "en": "Forward",
+  "hu": "Előre"
  },
  "nav.back_to": {
-  "en": "\"Back to %{folder} (Alt+←)\"",
-  "hu": "Vissza ide: %{folder} (Alt+←)"
+  "en": "Back to %{folder}",
+  "hu": "Vissza ide: %{folder}"
  },
  "nav.forward_to": {
-  "en": "\"Forward to %{folder} (Alt+→)\"",
-  "hu": "Előre ide: %{folder} (Alt+→)"
+  "en": "Forward to %{folder}",
+  "hu": "Előre ide: %{folder}"
  },
  "nav.up": {
-  "en": "Up (Alt+↑)",
-  "hu": "Fel (Alt+↑)"
+  "en": "Up",
+  "hu": "Fel"
  },
  "nav.refresh": {
-  "en": "Refresh (F5)",
-  "hu": "Frissítés (F5)"
+  "en": "Refresh",
+  "hu": "Frissítés"
  },
  "path.placeholder": {
   "en": "Type a path, e.g. C:\\Windows or %USERPROFILE%",
   "hu": "Írjon be egy elérési utat, pl. C:\\Windows vagy %USERPROFILE%"
  },
  "filter.placeholder": {
-  "en": "Search (Ctrl+F)",
-  "hu": "Keresés (Ctrl+F)"
+  "en": "Search",
+  "hu": "Keresés"
  },
  "filter.placeholder_in": {
-  "en": "\"Search %{folder} (Ctrl+F)\"",
-  "hu": "Keresés itt: %{folder} (Ctrl+F)"
+  "en": "Search %{folder}",
+  "hu": "Keresés itt: %{folder}"
  },
  "filter.chip_tip": {
   "en": "Show this filter in the search box",
@@ -72,7 +72,7 @@
   "hu": "Keresés az almappákban"
  },
  "filter.search_in_placeholder": {
-  "en": "\"Search subfolders of %{name}\"",
+  "en": "Search subfolders of %{name}",
   "hu": "Keresés %{name} almappáiban"
  },
  "filter.computer_placeholder": {
@@ -80,7 +80,7 @@
   "hu": "Keresés ezen a gépen"
  },
  "search.results_in": {
-  "en": "\"Search results in %{place}\"",
+  "en": "Search results in %{place}",
   "hu": "Keresési eredmények itt: %{place}"
  },
  "scope.here": {
@@ -104,7 +104,7 @@
   "hu": "Ez a mappa és minden, ami alatta van"
  },
  "scope.search_in_hint": {
-  "en": "\"%{name} and everything under it\"",
+  "en": "%{name} and everything under it",
   "hu": "%{name} és minden, ami alatta van"
  },
  "scope.chip_tip": {
@@ -116,7 +116,7 @@
   "hu": "Alt+↓: beállítások"
  },
  "scope.keys_hint": {
-  "en": "\"Arrows to move · Enter to choose · Esc to close\"",
+  "en": "Arrows to move · Enter to choose · Esc to close",
   "hu": "Nyilak: mozgás · Enter: kiválasztás · Esc: bezárás"
  },
  "scope.section": {
@@ -128,7 +128,7 @@
   "hu": "Keresési beállítások"
  },
  "search.in_place": {
-  "en": "\"Search in %{place}\"",
+  "en": "Search in %{place}",
   "hu": "Keresés itt: %{place}"
  },
  "search.close_to_path": {
@@ -152,7 +152,7 @@
   "hu": "az indexelés alatt a találatok hiányosak lehetnek"
  },
  "scope.building_hint": {
-  "en": "\"Results appear once the index is ready\"",
+  "en": "Results appear once the index is ready",
   "hu": "A találatok akkor jelennek meg, amikor az index elkészül"
  },
  "scope.widen_subfolders": {
@@ -176,7 +176,7 @@
   "hu": "Ezen a gépen nem lehet fájlok tartalmában keresni"
  },
  "scope.contents_unavailable_hint": {
-  "en": "\"The index only knows names. Search this folder or its subfolders to look inside files.\"",
+  "en": "The index only knows names. Search this folder or its subfolders to look inside files.",
   "hu": "Az index csak a neveket ismeri. A fájlok tartalmában ebben a mappában vagy az almappáiban kereshet."
  },
  "filter.type": {
@@ -200,11 +200,11 @@
   "hu": "Keresés a fájlok tartalmában"
  },
  "filter.contents_unavailable": {
-  "en": "\"Not available for This PC: the index only knows names\"",
+  "en": "Not available for This PC: the index only knows names",
   "hu": "Az Ez a gép helyen nem érhető el: az index csak a neveket ismeri"
  },
  "filter.contents_remote": {
-  "en": "\"Not available on servers: every file would be downloaded\"",
+  "en": "Not available on servers: every file would be downloaded",
   "hu": "Kiszolgálókon nem érhető el: minden fájlt le kellene tölteni"
  },
  "filter.remove": {
@@ -244,7 +244,7 @@
   "hu": "Alkalmazások"
  },
  "filter.size_over": {
-  "en": "\"Over %{size}\"",
+  "en": "Over %{size}",
   "hu": "%{size} felett"
  },
  "filter.size_empty": {
@@ -288,27 +288,27 @@
   "hu": "Bármikor"
  },
  "filter.custom": {
-  "en": "\"Custom: %{term}\"",
+  "en": "Custom: %{term}",
   "hu": "Egyéni: %{term}"
  },
  "filter.contents_desc": {
-  "en": "\"Finds text inside files, PDFs and Office documents included, typed after content:\"",
+  "en": "Finds text inside files, PDFs and Office documents included, typed after content:",
   "hu": "Szöveget keres a fájlokban, a PDF- és Office-dokumentumokat is beleértve; a content: után írja be"
  },
  "search.content_match": {
-  "en": "\"Content match: %{line}\"",
+  "en": "Content match: %{line}",
   "hu": "Tartalmi egyezés: %{line}"
  },
  "filter.remove_named": {
-  "en": "\"Remove filter %{name}\"",
+  "en": "Remove filter %{name}",
   "hu": "%{name} szűrő eltávolítása"
  },
  "filter.conditions_one": {
-  "en": "\"1 filter\"",
+  "en": "1 filter",
   "hu": "1 szűrő"
  },
  "filter.conditions_other": {
-  "en": "\"%{count} filters\"",
+  "en": "%{count} filters",
   "hu": "%{count} szűrő"
  },
  "view.options": {
@@ -332,55 +332,55 @@
   "hu": "Ikonméret"
  },
  "view.icon_px": {
-  "en": "\"%{px} px\"",
+  "en": "%{px} px",
   "hu": "%{px} képpont"
  },
  "view.photos": {
-  "en": "\"Photos\"",
+  "en": "Photos",
   "hu": "Fényképek"
  },
  "view.photo_size": {
-  "en": "\"Picture size\"",
+  "en": "Picture size",
   "hu": "Képméret"
  },
  "view.list": {
-  "en": "\"List\"",
+  "en": "List",
   "hu": "Lista"
  },
  "photos.month_year": {
-  "en": "\"%{month} %{year}\"",
+  "en": "%{month} %{year}",
   "hu": "%{year}. %{month}"
  },
  "photos.day_month_year": {
-  "en": "\"%{month} %{day}, %{year}\"",
+  "en": "%{month} %{day}, %{year}",
   "hu": "%{year}. %{month} %{day}."
  },
  "photos.months": {
-  "en": "\"January,February,March,April,May,June,July,August,September,October,November,December\"",
+  "en": "January,February,March,April,May,June,July,August,September,October,November,December",
   "hu": "január,február,március,április,május,június,július,augusztus,szeptember,október,november,december"
  },
  "photos.months_of": {
-  "en": "\"January,February,March,April,May,June,July,August,September,October,November,December\"",
+  "en": "January,February,March,April,May,June,July,August,September,October,November,December",
   "hu": "január,február,március,április,május,június,július,augusztus,szeptember,október,november,december"
  },
  "photos.months_short": {
-  "en": "\"Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec\"",
+  "en": "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec",
   "hu": "jan.,febr.,márc.,ápr.,máj.,jún.,júl.,aug.,szept.,okt.,nov.,dec."
  },
  "photos.undated": {
-  "en": "\"No date\"",
+  "en": "No date",
   "hu": "Nincs dátum"
  },
  "photos.jump": {
-  "en": "\"Go to a month\"",
+  "en": "Go to a month",
   "hu": "Ugrás egy hónapra"
  },
  "photos.timeline": {
-  "en": "\"Timeline\"",
+  "en": "Timeline",
   "hu": "Idővonal"
  },
  "photos.sort_by_date": {
-  "en": "\"Sort by date for the timeline\"",
+  "en": "Sort by date for the timeline",
   "hu": "Rendezés dátum szerint az idővonalhoz"
  },
  "view.density": {
@@ -388,19 +388,19 @@
   "hu": "Sűrűség"
  },
  "view.tree_desc": {
-  "en": "\"Click the arrow next to a folder to see its contents here\"",
+  "en": "Click the arrow next to a folder to see its contents here",
   "hu": "Kattintson egy mappa melletti nyílra, hogy itt lássa a tartalmát"
  },
  "sel.count": {
-  "en": "\"%{count} selected\"",
+  "en": "%{count} selected",
   "hu": "%{count} kijelölve"
  },
  "sel.left_out_one": {
-  "en": "\" (not counting 1 folder)\"",
+  "en": " (not counting 1 folder)",
   "hu": " (1 mappa nélkül)"
  },
  "sel.left_out_other": {
-  "en": "\" (not counting %{count} folders)\"",
+  "en": " (not counting %{count} folders)",
   "hu": " (%{count} mappa nélkül)"
  },
  "sel.calculate_size": {
@@ -412,11 +412,11 @@
   "hu": "Kiszámítás"
  },
  "sel.modified": {
-  "en": "\"Modified %{date}\"",
+  "en": "Modified %{date}",
   "hu": "Módosítva: %{date}"
  },
  "sel.created": {
-  "en": "\"Created %{date}\"",
+  "en": "Created %{date}",
   "hu": "Létrehozva: %{date}"
  },
  "sel.copy_to": {
@@ -452,15 +452,15 @@
   "hu": "Törlés"
  },
  "info.matched_one": {
-  "en": "\"1 match\"",
+  "en": "1 match",
   "hu": "1 találat"
  },
  "info.matched_other": {
-  "en": "\"%{count} matches\"",
+  "en": "%{count} matches",
   "hu": "%{count} találat"
  },
  "info.showing_first": {
-  "en": "\" (showing the first %{count})\"",
+  "en": " (showing the first %{count})",
   "hu": " (az első %{count} látható)"
  },
  "info.scanned": {
@@ -468,15 +468,15 @@
   "hu": "%{count} elem átvizsgálva"
  },
  "info.content_read_one": {
-  "en": "\"Read 1 file\"",
+  "en": "Read 1 file",
   "hu": "1 fájl beolvasva"
  },
  "info.content_read_other": {
-  "en": "\"Read %{count} files\"",
+  "en": "Read %{count} files",
   "hu": "%{count} fájl beolvasva"
  },
  "info.content_reading": {
-  "en": "\"Searching contents… %{read} of %{total} files\"",
+  "en": "Searching contents… %{read} of %{total} files",
   "hu": "Keresés a tartalomban… %{read} / %{total} fájl"
  },
  "info.searching": {
@@ -484,48 +484,48 @@
   "hu": "Keresés… %{scanned}"
  },
  "info.truncated": {
-  "en": "\"Too many results; narrow the search\"",
+  "en": "Too many results; narrow the search",
   "hu": "Túl sok a találat; szűkítse a keresést"
  },
  "info.unreadable_one": {
-  "en": "\"1 folder couldn't be read\"",
+  "en": "1 folder couldn't be read",
   "hu": "1 mappa nem olvasható"
  },
  "info.unreadable_other": {
-  "en": "\"%{count} folders couldn't be read\"",
+  "en": "%{count} folders couldn't be read",
   "hu": "%{count} mappa nem olvasható"
  },
  "info.filtered": {
-  "en": "\"%{shown} of %{total} items match\"",
+  "en": "%{shown} of %{total} items match",
   "hu": "%{shown} / %{total} elem egyezik"
  },
  "info.items_one": {
-  "en": "\"1 item\"",
+  "en": "1 item",
   "hu": "1 elem"
  },
  "info.items_other": {
-  "en": "\"%{count} items\"",
+  "en": "%{count} items",
   "hu": "%{count} elem"
  },
  "time.today": {
-  "en": "\"Today %{time}\"",
+  "en": "Today %{time}",
   "hu": "Ma %{time}"
  },
  "time.yesterday": {
-  "en": "\"Yesterday %{time}\"",
+  "en": "Yesterday %{time}",
   "hu": "Tegnap %{time}"
  },
  "time.this_year": {
-  "en": "\"%{month}/%{day}\"",
+  "en": "%{month}/%{day}",
   "hu": "%{month}. %{day}."
  },
  "time.date": {
-  "en": "\"%{year}/%{month}/%{day}\"",
+  "en": "%{year}/%{month}/%{day}",
   "hu": "%{year}. %{month}. %{day}."
  },
  "path.edit_tip": {
-  "en": "Click to type a path (Ctrl+L)",
-  "hu": "Kattintson egy elérési út beírásához (Ctrl+L)"
+  "en": "Click to type a path",
+  "hu": "Kattintson egy elérési út beírásához"
  },
  "path.no_folders": {
   "en": "No folders",
@@ -540,7 +540,7 @@
   "hu": "Nincsenek legutóbbi helyek"
  },
  "path.suggest_hint": {
-  "en": "\"↑↓ choose · Tab complete · Enter go\"",
+  "en": "↑↓ choose · Tab complete · Enter go",
   "hu": "↑↓ választás · Tab kiegészítés · Enter ugrás"
  },
  "group.today": {
@@ -572,7 +572,7 @@
   "hu": "Az év elején"
  },
  "group.year": {
-  "en": "\"%{year}\"",
+  "en": "%{year}",
   "hu": "%{year}"
  },
  "group.future": {
@@ -623,20 +623,24 @@
   "en": "Gigantic (> 4 GB)",
   "hu": "Gigantikus (> 4 GB)"
  },
+ "key.with": {
+  "en": "%{label} (%{shortcut})",
+  "hu": "%{label} (%{shortcut})"
+ },
  "info.hidden": {
-  "en": "\"%{count} hidden (Ctrl+H to show)\"",
-  "hu": "%{count} rejtett (Ctrl+H: megjelenítés)"
+  "en": "%{count} hidden (%{shortcut} to show)",
+  "hu": "%{count} rejtett (%{shortcut}: megjelenítés)"
  },
  "info.hidden_short": {
-  "en": "\"%{count} hidden\"",
+  "en": "%{count} hidden",
   "hu": "%{count} rejtett"
  },
  "info.size_files": {
-  "en": "\"%{size} in files\"",
+  "en": "%{size} in files",
   "hu": "%{size} fájlokban"
  },
  "info.size_total": {
-  "en": "\"%{size} with subfolders\"",
+  "en": "%{size} with subfolders",
   "hu": "%{size} az almappákkal"
  },
  "info.size_show": {
@@ -695,8 +699,28 @@
   "en": "Dimensions",
   "hu": "Méretek"
  },
+ "col.packed": {
+  "en": "Compressed size",
+  "hu": "Tömörített méret"
+ },
+ "col.ratio": {
+  "en": "Ratio",
+  "hu": "Arány"
+ },
+ "ctx.extract": {
+  "en": "Extract",
+  "hu": "Kibontás"
+ },
+ "props.method": {
+  "en": "Compression method",
+  "hu": "Tömörítési módszer"
+ },
+ "archive.locked": {
+  "en": "Needs the password",
+  "hu": "Jelszó szükséges"
+ },
  "col.sort_hint": {
-  "en": "\"Shift+click to also sort by this\"",
+  "en": "Shift+click to also sort by this",
   "hu": "Shift+kattintás: rendezés emellett e szerint is"
  },
  "list.here": {
@@ -704,11 +728,11 @@
   "hu": "(ez a mappa)"
  },
  "list.search_prompt": {
-  "en": "\"Type a name to search this folder and its subfolders\"",
+  "en": "Type a name to search this folder and its subfolders",
   "hu": "Írjon be egy nevet a kereséshez ebben a mappában és az almappáiban"
  },
  "list.search_in_prompt": {
-  "en": "\"Type a name to search %{name} and its subfolders\"",
+  "en": "Type a name to search %{name} and its subfolders",
   "hu": "Írjon be egy nevet a kereséshez ebben: %{name} és az almappáiban"
  },
  "list.no_match": {
@@ -759,24 +783,36 @@
   "en": "No shared folders",
   "hu": "Nincsenek megosztott mappák"
  },
+ "list.empty_archive": {
+  "en": "This archive is empty",
+  "hu": "Ez az archívum üres"
+ },
+ "list.archive_left_out": {
+  "en": "It only has links, or items whose names are unsafe to extract",
+  "hu": "Csak hivatkozásokat vagy olyan elemeket tartalmaz, amelyek neve nem biztonságos a kibontáshoz"
+ },
  "list.empty_hint": {
-  "en": "Drag files here, or press Ctrl+Shift+N for a new folder",
-  "hu": "Húzzon ide fájlokat, vagy nyomja meg a Ctrl+Shift+N billentyűket egy új mappához"
+  "en": "Drag files here, or press %{shortcut} for a new folder",
+  "hu": "Húzzon ide fájlokat, vagy nyomja meg a(z) %{shortcut} billentyűket egy új mappához"
+ },
+ "list.empty_drop": {
+  "en": "Drag files here",
+  "hu": "Húzzon ide fájlokat"
  },
  "list.failed_title": {
-  "en": "\"Couldn't open “%{name}”\"",
+  "en": "Couldn't open “%{name}”",
   "hu": "Nem sikerült megnyitni: „%{name}”"
  },
  "list.failed_edit": {
-  "en": "Edit path (Ctrl+L)",
-  "hu": "Elérési út szerkesztése (Ctrl+L)"
+  "en": "Edit path",
+  "hu": "Elérési út szerkesztése"
  },
  "list.get_access": {
-  "en": "\"Get access permanently…\"",
+  "en": "Get access permanently…",
   "hu": "Állandó hozzáférés kérése…"
  },
  "list.access_title": {
-  "en": "\"You need permission to open “%{name}”\"",
+  "en": "You need permission to open “%{name}”",
   "hu": "Engedély szükséges a(z) „%{name}” megnyitásához"
  },
  "list.access_continue": {
@@ -784,7 +820,7 @@
   "hu": "Folytatás"
  },
  "list.access_body": {
-  "en": "\"You don't have access to this folder yet. Continue to get access to it permanently; Windows asks for administrator approval first.\"",
+  "en": "You don't have access to this folder yet. Continue to get access to it permanently; Windows asks for administrator approval first.",
   "hu": "Még nincs hozzáférése ehhez a mappához. A Folytatással állandó hozzáférést kap; a Windows először rendszergazdai jóváhagyást kér."
  },
  "list.cannot_show": {
@@ -800,11 +836,11 @@
   "hu": "Rendszer alapértelmezése (ANSI)"
  },
  "preview.archive_summary": {
-  "en": "\"%{files}, %{dirs} · %{size} unpacked\"",
+  "en": "%{files}, %{dirs} · %{size} unpacked",
   "hu": "%{files}, %{dirs} · kibontva %{size}"
  },
  "preview.archive_partial": {
-  "en": "\" (first part only)\"",
+  "en": " (first part only)",
   "hu": " (csak az első rész)"
  },
  "preview.more_unknown": {
@@ -828,35 +864,35 @@
   "hu": "Expozíció"
  },
  "preview.range": {
-  "en": "\"%{from} – %{to}\"",
+  "en": "%{from} – %{to}",
   "hu": "%{from} – %{to}"
  },
  "preview.selected_one": {
-  "en": "\"1 item selected\"",
+  "en": "1 item selected",
   "hu": "1 elem kijelölve"
  },
  "preview.selected_other": {
-  "en": "\"%{count} items selected\"",
+  "en": "%{count} items selected",
   "hu": "%{count} elem kijelölve"
  },
  "preview.selected_parts": {
-  "en": "\"%{files}, %{dirs}\"",
+  "en": "%{files}, %{dirs}",
   "hu": "%{files}, %{dirs}"
  },
  "preview.files_only_one": {
-  "en": "\"1 file\"",
+  "en": "1 file",
   "hu": "1 fájl"
  },
  "preview.files_only_other": {
-  "en": "\"%{count} files\"",
+  "en": "%{count} files",
   "hu": "%{count} fájl"
  },
  "preview.dirs_only_one": {
-  "en": "\"1 folder\"",
+  "en": "1 folder",
   "hu": "1 mappa"
  },
  "preview.dirs_only_other": {
-  "en": "\"%{count} folders\"",
+  "en": "%{count} folders",
   "hu": "%{count} mappa"
  },
  "preview.total_size": {
@@ -872,7 +908,7 @@
   "hu": "Típus szerint"
  },
  "preview.other_types": {
-  "en": "\"Other types: %{count}\"",
+  "en": "Other types: %{count}",
   "hu": "Egyéb típusok: %{count}"
  },
  "preview.too_many": {
@@ -880,23 +916,23 @@
   "hu": "Túl sok az összesítéshez"
  },
  "preview.more_items": {
-  "en": "\"%{count} more\"",
+  "en": "%{count} more",
   "hu": "további %{count}"
  },
  "search.index_network_total_one": {
-  "en": "\"Network: 1 item\"",
+  "en": "Network: 1 item",
   "hu": "Hálózat: 1 elem"
  },
  "search.index_network_total_other": {
-  "en": "\"Network: %{count} items\"",
+  "en": "Network: %{count} items",
   "hu": "Hálózat: %{count} elem"
  },
  "search.index_network_items_one": {
-  "en": "\"1 item indexed\"",
+  "en": "1 item indexed",
   "hu": "1 elem indexelve"
  },
  "search.index_network_items_other": {
-  "en": "\"%{count} items indexed\"",
+  "en": "%{count} items indexed",
   "hu": "%{count} elem indexelve"
  },
  "search.index_network_building": {
@@ -904,23 +940,23 @@
   "hu": "Indexelés…"
  },
  "search.index_network_offline": {
-  "en": "\" (%{count} offline, showing the last results)\"",
+  "en": " (%{count} offline, showing the last results)",
   "hu": " (%{count} nem elérhető, az utolsó találatok láthatók)"
  },
  "search.index_network_unreachable": {
-  "en": "\" (offline, showing the last results)\"",
+  "en": " (offline, showing the last results)",
   "hu": " (nem elérhető, az utolsó találatok láthatók)"
  },
  "search.index_waiting": {
-  "en": "\" · Low on resources, updating later\"",
+  "en": " · Low on resources, updating later",
   "hu": " · Kevés az erőforrás, később frissül"
  },
  "search.index_partial": {
-  "en": "\" · Too many folders to follow them all; the rest updates daily\"",
+  "en": " · Too many folders to follow them all; the rest updates daily",
   "hu": " · Túl sok mappa a követéshez; a többi naponta frissül"
  },
  "search.index_network_large": {
-  "en": "\"Very large: consider adding only the folders you use\"",
+  "en": "Very large: consider adding only the folders you use",
   "hu": "Nagyon nagy: érdemes csak a használt mappákat hozzáadni"
  },
  "search.index_network_dormant": {
@@ -928,35 +964,35 @@
   "hu": "utolsó találatok; megnyitás után frissül"
  },
  "search.index_network_waiting": {
-  "en": "\"Indexed after you open it once\"",
+  "en": "Indexed after you open it once",
   "hu": "Az első megnyitás után indexelődik"
  },
  "props.items_one": {
-  "en": "\"%{count} item\"",
+  "en": "%{count} item",
   "hu": "%{count} elem"
  },
  "props.items_other": {
-  "en": "\"%{count} items\"",
+  "en": "%{count} items",
   "hu": "%{count} elem"
  },
  "props.n_files_one": {
-  "en": "\"%{count} file\"",
+  "en": "%{count} file",
   "hu": "%{count} fájl"
  },
  "props.n_files_other": {
-  "en": "\"%{count} files\"",
+  "en": "%{count} files",
   "hu": "%{count} fájl"
  },
  "props.n_folders_one": {
-  "en": "\"%{count} folder\"",
+  "en": "%{count} folder",
   "hu": "%{count} mappa"
  },
  "props.n_folders_other": {
-  "en": "\"%{count} folders\"",
+  "en": "%{count} folders",
   "hu": "%{count} mappa"
  },
  "props.contains": {
-  "en": "\"%{files}, %{folders}\"",
+  "en": "%{files}, %{folders}",
   "hu": "%{files}, %{folders}"
  },
  "props.contains_label": {
@@ -964,23 +1000,23 @@
   "hu": "Tartalma"
  },
  "props.unreadable_one": {
-  "en": "\"%{count} item could not be read\"",
+  "en": "%{count} item could not be read",
   "hu": "%{count} elem nem olvasható"
  },
  "props.unreadable_other": {
-  "en": "\"%{count} items could not be read\"",
+  "en": "%{count} items could not be read",
   "hu": "%{count} elem nem olvasható"
  },
  "props.bytes": {
-  "en": "\"%{size} (%{bytes} bytes)\"",
+  "en": "%{size} (%{bytes} bytes)",
   "hu": "%{size} (%{bytes} bájt)"
  },
  "props.bytes_only": {
-  "en": "\"%{bytes} bytes\"",
+  "en": "%{bytes} bytes",
   "hu": "%{bytes} bájt"
  },
  "props.at_least": {
-  "en": "\"%{size}, at least\"",
+  "en": "%{size}, at least",
   "hu": "legalább %{size}"
  },
  "props.size_on_disk": {
@@ -1008,11 +1044,11 @@
   "hu": "Rejtett"
  },
  "props.attr_failed": {
-  "en": "\"Could not change the attribute: %{error}\"",
+  "en": "Could not change the attribute: %{error}",
   "hu": "Nem sikerült módosítani az attribútumot: %{error}"
  },
  "props.rename_failed": {
-  "en": "\"Could not rename: %{error}\"",
+  "en": "Could not rename: %{error}",
   "hu": "Nem sikerült átnevezni: %{error}"
  },
  "props.opens_with": {
@@ -1052,7 +1088,7 @@
   "hu": "Windows-tulajdonságok…"
  },
  "props.used_of": {
-  "en": "\"%{used} used of %{total}\"",
+  "en": "%{used} used of %{total}",
   "hu": "%{used} foglalt / %{total}"
  },
  "props.taken": {
@@ -1188,11 +1224,11 @@
   "hu": "Részletek megjelenítése"
  },
  "preview.md_link_tip": {
-  "en": "\"%{url}\\nCtrl+click to open\"",
-  "hu": "%{url}\\nCtrl+kattintás: megnyitás"
+  "en": "%{url}\nCtrl+click to open",
+  "hu": "%{url}\nCtrl+kattintás: megnyitás"
  },
  "preview.md_image": {
-  "en": "\"[image]\"",
+  "en": "[image]",
   "hu": "[kép]"
  },
  "preview.in_last_column": {
@@ -1200,11 +1236,15 @@
   "hu": "Előnézet az utolsó oszlopban"
  },
  "preview.cloud": {
-  "en": "\"Online-only file; it downloads when opened\"",
+  "en": "Online-only file; it downloads when opened",
   "hu": "Csak online elérhető fájl; megnyitáskor letöltődik"
  },
+ "preview.locked": {
+  "en": "A password is needed to see this file",
+  "hu": "A fájl megtekintéséhez jelszó szükséges"
+ },
  "search.index_enable_tip": {
-  "en": "\"Index file names on local drives\"",
+  "en": "Index file names on local drives",
   "hu": "Fájlnevek indexelése a helyi meghajtókon"
  },
  "search.index_building": {
@@ -1212,19 +1252,19 @@
   "hu": "Indexelés… %{count} találva"
  },
  "search.index_updating": {
-  "en": "\"This PC: %{count} items · updating\"",
+  "en": "This PC: %{count} items · updating",
   "hu": "Ez a gép: %{count} elem · frissítés"
  },
  "search.index_ready": {
-  "en": "\"This PC: %{count} items\"",
+  "en": "This PC: %{count} items",
   "hu": "Ez a gép: %{count} elem"
  },
  "search.syntax": {
-  "en": "\"ext:pdf  size:>10mb  dm:today\"",
+  "en": "ext:pdf  size:>10mb  dm:today",
   "hu": "ext:pdf  size:>10mb  dm:today"
  },
  "search.index_rebuild": {
-  "en": "\"Rebuild the index now\"",
+  "en": "Rebuild the index now",
   "hu": "Az index újraépítése most"
  },
  "search.index_rebuild_live": {
@@ -1232,15 +1272,15 @@
   "hu": "Újravizsgálás most"
  },
  "search.index_live": {
-  "en": "\"This PC: %{count} items · live\"",
+  "en": "This PC: %{count} items · live",
   "hu": "Ez a gép: %{count} elem · élő"
  },
  "search.service_install": {
-  "en": "\"Live updates: install a background service so changes made while Arke is closed are picked up too (needs administrator approval)\"",
+  "en": "Live updates: install a background service so changes made while Arke is closed are picked up too (needs administrator approval)",
   "hu": "Élő frissítés: háttérszolgáltatás telepítése, hogy az Arke bezárt állapotában történt változások is bekerüljenek (rendszergazdai jóváhagyás szükséges)"
  },
  "search.service_live": {
-  "en": "\"Updating live. Click to remove the background service.\"",
+  "en": "Updating live. Click to remove the background service.",
   "hu": "Élő frissítés. Kattintson a háttérszolgáltatás eltávolításához."
  },
  "search.service_building": {
@@ -1248,7 +1288,7 @@
   "hu": "Az index épül; az élő frissítés a befejezés után indul. Kattintson a háttérszolgáltatás eltávolításához."
  },
  "search.service_offline": {
-  "en": "\"The background service isn't connected; using normal updates for now. Click to remove it.\"",
+  "en": "The background service isn't connected; using normal updates for now. Click to remove it.",
   "hu": "A háttérszolgáltatás nem kapcsolódik; egyelőre normál frissítés működik. Kattintson az eltávolításához."
  },
  "search.service_busy": {
@@ -1284,7 +1324,7 @@
   "hu": "1 eltér"
  },
  "compare.differ_other": {
-  "en": "\"%{count} differ\"",
+  "en": "%{count} differ",
   "hu": "%{count} eltér"
  },
  "compare.select": {
@@ -1312,8 +1352,12 @@
   "hu": "Eltér"
  },
  "preview.pdf_unreadable": {
-  "en": "\"This PDF can't be previewed (it may be protected or damaged)\"",
+  "en": "This PDF can't be previewed (it may be protected or damaged)",
   "hu": "Ennek a PDF-nek nincs előnézete (lehet, hogy védett vagy sérült)"
+ },
+ "preview.pdf_missing": {
+  "en": "This PC's Windows has no PDF preview component",
+  "hu": "Ennek a gépnek a Windowsából hiányzik a PDF-előnézeti összetevő"
  },
  "preview.pages": {
   "en": "Pages",
@@ -1328,7 +1372,7 @@
   "hu": "Eredeti méret"
  },
  "preview.page_of": {
-  "en": "\"Page %{page} of %{pages}\"",
+  "en": "Page %{page} of %{pages}",
   "hu": "%{page}. oldal / %{pages}"
  },
  "preview.prev_page": {
@@ -1340,7 +1384,7 @@
   "hu": "Következő oldal"
  },
  "preview.office_unreadable": {
-  "en": "\"Can't preview this file\"",
+  "en": "Can't preview this file",
   "hu": "Ennek a fájlnak nincs előnézete"
  },
  "preview.office_protected": {
@@ -1360,15 +1404,15 @@
   "hu": "Kép"
  },
  "preview.sheet_partial": {
-  "en": "\"Showing the first %{rows} rows and %{cols} columns\"",
+  "en": "Showing the first %{rows} rows and %{cols} columns",
   "hu": "Az első %{rows} sor és %{cols} oszlop látható"
  },
  "preview.sheet_more_rows": {
-  "en": "\"Showing the first %{rows} rows\"",
+  "en": "Showing the first %{rows} rows",
   "hu": "Az első %{rows} sor látható"
  },
  "preview.sheet_more_cols": {
-  "en": "\"Showing the first %{cols} columns\"",
+  "en": "Showing the first %{cols} columns",
   "hu": "Az első %{cols} oszlop látható"
  },
  "preview.sheet_empty": {
@@ -1384,7 +1428,7 @@
   "hu": "Diák"
  },
  "preview.slide_of": {
-  "en": "\"Slide %{page} of %{pages}\"",
+  "en": "Slide %{page} of %{pages}",
   "hu": "%{page}. dia / %{pages}"
  },
  "preview.prev_slide": {
@@ -1396,7 +1440,7 @@
   "hu": "Következő dia"
  },
  "preview.slide_n": {
-  "en": "\"Slide %{n}\"",
+  "en": "Slide %{n}",
   "hu": "%{n}. dia"
  },
  "preview.slide_no_text": {
@@ -1456,7 +1500,7 @@
   "hu": "Nincs elérhető előnézet"
  },
  "preview.position": {
-  "en": "\"%{index} of %{total}\"",
+  "en": "%{index} of %{total}",
   "hu": "%{index} / %{total}"
  },
  "preview.prev_item": {
@@ -1480,27 +1524,27 @@
   "hu": "Vissza 100%-ra (Ctrl+görgő vagy Ctrl+= és Ctrl+- a nagyításhoz)"
  },
  "preview.pages_n_one": {
-  "en": "\"1 page\"",
+  "en": "1 page",
   "hu": "1 oldal"
  },
  "preview.pages_n_other": {
-  "en": "\"%{count} pages\"",
+  "en": "%{count} pages",
   "hu": "%{count} oldal"
  },
  "preview.slides_n_one": {
-  "en": "\"1 slide\"",
+  "en": "1 slide",
   "hu": "1 dia"
  },
  "preview.slides_n_other": {
-  "en": "\"%{count} slides\"",
+  "en": "%{count} slides",
   "hu": "%{count} dia"
  },
  "preview.sheets_n_one": {
-  "en": "\"1 sheet\"",
+  "en": "1 sheet",
   "hu": "1 munkalap"
  },
  "preview.sheets_n_other": {
-  "en": "\"%{count} sheets\"",
+  "en": "%{count} sheets",
   "hu": "%{count} munkalap"
  },
  "tabs.drop_new_window": {

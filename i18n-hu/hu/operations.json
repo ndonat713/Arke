@@ -36,39 +36,39 @@
   "hu": "Ez a meghajtó nem formázható."
  },
  "confirm.cancel": {
-  "en": "\"Cancel\"",
+  "en": "Cancel",
   "hu": "Mégse"
  },
  "confirm.recycle_title": {
-  "en": "\"Move to the Recycle Bin?\"",
+  "en": "Move to the Recycle Bin?",
   "hu": "Áthelyezés a Lomtárba?"
  },
  "confirm.recycle_one": {
-  "en": "\"“%{name}” will be moved to the Recycle Bin.\"",
+  "en": "“%{name}” will be moved to the Recycle Bin.",
   "hu": "A(z) „%{name}” a Lomtárba kerül."
  },
  "confirm.recycle_many": {
-  "en": "\"%{count} items will be moved to the Recycle Bin.\"",
+  "en": "%{count} items will be moved to the Recycle Bin.",
   "hu": "%{count} elem a Lomtárba kerül."
  },
  "confirm.recycle_ok": {
-  "en": "\"Move to Recycle Bin\"",
+  "en": "Move to Recycle Bin",
   "hu": "Áthelyezés a Lomtárba"
  },
  "confirm.ext_title": {
-  "en": "\"Change the file name extension?\"",
+  "en": "Change the file name extension?",
   "hu": "Módosítja a fájlkiterjesztést?"
  },
  "confirm.ext_body": {
-  "en": "\"After renaming to “%{name}”, the file might not open in its usual app.\"",
+  "en": "After renaming to “%{name}”, the file might not open in its usual app.",
   "hu": "Ha átnevezi erre: „%{name}”, előfordulhat, hogy a fájl nem nyílik meg a szokásos alkalmazásában."
  },
  "confirm.ext_ok": {
-  "en": "\"Rename\"",
+  "en": "Rename",
   "hu": "Átnevezés"
  },
  "error.terminal_failed": {
-  "en": "\"Couldn't open a terminal: %{error}\"",
+  "en": "Couldn't open a terminal: %{error}",
   "hu": "Nem sikerült terminált nyitni: %{error}"
  },
  "toast.extracting": {
@@ -80,19 +80,19 @@
   "hu": "Mégse"
  },
  "toast.op_detail": {
-  "en": "\"%{op}: %{detail}\"",
+  "en": "%{op}: %{detail}",
   "hu": "%{op}: %{detail}"
  },
  "toast.op_preparing": {
-  "en": "\"%{op}: getting ready…\"",
+  "en": "%{op}: getting ready…",
   "hu": "%{op}: előkészítés…"
  },
  "toast.op_progress": {
-  "en": "\"%{op}: %{done} done\"",
+  "en": "%{op}: %{done} done",
   "hu": "%{op}: %{done} kész"
  },
  "toast.op_cancelling": {
-  "en": "\"%{op}: stopping…\"",
+  "en": "%{op}: stopping…",
   "hu": "%{op}: leállítás…"
  },
  "toast.ops_running": {
@@ -104,19 +104,23 @@
   "hu": "Bezárás"
  },
  "toast.undo": {
-  "en": "\"Undo\"",
+  "en": "Undo",
   "hu": "Visszavonás"
  },
  "error.link_no_target": {
-  "en": "\"Couldn't read where this link points: %{error}\"",
+  "en": "Couldn't read where this link points: %{error}",
   "hu": "Nem sikerült kiolvasni, hová mutat ez a hivatkozás: %{error}"
  },
  "error.shortcut_no_target": {
   "en": "This shortcut doesn't point to a file or folder",
   "hu": "Ez a parancsikon nem fájlra vagy mappára mutat"
  },
+ "error.shortcut_folder_gone": {
+  "en": "The folder this shortcut leads to is gone",
+  "hu": "A mappa, ahová ez a parancsikon mutat, már nem létezik"
+ },
  "error.cloud_pin_failed": {
-  "en": "\"Couldn't change how these files are kept: %{error}\"",
+  "en": "Couldn't change how these files are kept: %{error}",
   "hu": "Nem sikerült módosítani a fájlok tárolási módját: %{error}"
  },
  "archive_password.title": {
@@ -124,7 +128,7 @@
   "hu": "Jelszó megadása"
  },
  "archive_password.intro": {
-  "en": "\"“%{name}” is password-protected.\"",
+  "en": "“%{name}” is password-protected.",
   "hu": "A(z) „%{name}” jelszóval védett."
  },
  "archive_password.ok": {
@@ -135,112 +139,116 @@
   "en": "The password is incorrect. Try again.",
   "hu": "Hibás jelszó. Próbálja újra."
  },
+ "archive.opened_copy": {
+  "en": "This is a copy. Changes to it aren't saved in the archive.",
+  "hu": "Ez egy másolat. A rajta végzett módosítások nem kerülnek vissza az archívumba."
+ },
  "error.not_on_remote": {
   "en": "Not available for items on a server",
   "hu": "Kiszolgálón lévő elemekhez nem érhető el"
  },
  "ops.list_separator": {
-  "en": "\", \"",
+  "en": ", ",
   "hu": ", "
  },
  "fail.in_use_by": {
-  "en": "\"“%{name}” is in use by %{apps}\"",
+  "en": "“%{name}” is in use by %{apps}",
   "hu": "A(z) „%{name}” használatban van: %{apps}"
  },
  "fail.app_pid": {
-  "en": "\"%{app} (PID %{pid})\"",
+  "en": "%{app} (PID %{pid})",
   "hu": "%{app} (PID %{pid})"
  },
  "fail.more_apps": {
-  "en": "\" and %{count} more\"",
+  "en": " and %{count} more",
   "hu": " és további %{count}"
  },
  "fail.in_use": {
-  "en": "\"“%{name}” is open in another program\"",
+  "en": "“%{name}” is open in another program",
   "hu": "A(z) „%{name}” meg van nyitva egy másik programban"
  },
  "fail.access_denied": {
-  "en": "\"No permission for “%{name}” (access denied)\"",
+  "en": "No permission for “%{name}” (access denied)",
   "hu": "Nincs engedély ehhez: „%{name}” (hozzáférés megtagadva)"
  },
  "fail.still_busy": {
-  "en": "\"“%{name}” is still in use; try again in a moment\"",
+  "en": "“%{name}” is still in use; try again in a moment",
   "hu": "A(z) „%{name}” még használatban van; próbálja újra egy kis idő múlva"
  },
  "fail.read_only": {
-  "en": "\"“%{name}” is read-only\"",
+  "en": "“%{name}” is read-only",
   "hu": "A(z) „%{name}” írásvédett"
  },
  "fail.too_long": {
-  "en": "\"The path of “%{name}” is too long\"",
+  "en": "The path of “%{name}” is too long",
   "hu": "A(z) „%{name}” elérési útja túl hosszú"
  },
  "fail.no_recycle_bin": {
-  "en": "\"“%{name}” can't go to the Recycle Bin\"",
+  "en": "“%{name}” can't go to the Recycle Bin",
   "hu": "A(z) „%{name}” nem helyezhető a Lomtárba"
  },
  "fail.too_big_for_bin": {
-  "en": "\"“%{name}” is too big for the Recycle Bin\"",
+  "en": "“%{name}” is too big for the Recycle Bin",
   "hu": "A(z) „%{name}” túl nagy a Lomtárhoz"
  },
  "fail.bad_name": {
-  "en": "\"The Recycle Bin can't take the name “%{name}”\"",
+  "en": "The Recycle Bin can't take the name “%{name}”",
   "hu": "A Lomtár nem tudja fogadni ezt a nevet: „%{name}”"
  },
  "fail.bad_name_inside": {
-  "en": "\"“%{name}” contains names the Recycle Bin can't take (ending in a period or space, or like “con”)\"",
+  "en": "“%{name}” contains names the Recycle Bin can't take (ending in a period or space, or like “con”)",
   "hu": "A(z) „%{name}” olyan neveket tartalmaz, amelyeket a Lomtár nem tud fogadni (ponttal vagy szóközzel végződnek, vagy olyanok, mint a „con”)"
  },
  "fail.disk_full": {
-  "en": "\"Not enough space for “%{name}”\"",
+  "en": "Not enough space for “%{name}”",
   "hu": "Nincs elég hely ehhez: „%{name}”"
  },
  "fail.too_big_for_drive": {
-  "en": "\"“%{name}” is too large for this drive: FAT32 can't hold files over 4 GB\"",
+  "en": "“%{name}” is too large for this drive: FAT32 can't hold files over 4 GB",
   "hu": "A(z) „%{name}” túl nagy ehhez a meghajtóhoz: a FAT32 nem tárolhat 4 GB-nál nagyobb fájlokat"
  },
  "fail.offline": {
-  "en": "\"Can't reach the network location of “%{name}”\"",
+  "en": "Can't reach the network location of “%{name}”",
   "hu": "A(z) „%{name}” hálózati helye nem érhető el"
  },
  "fail.name_taken": {
-  "en": "\"An item named “%{name}” appeared there meanwhile and was left as it is\"",
+  "en": "An item named “%{name}” appeared there meanwhile and was left as it is",
   "hu": "Közben megjelent ott egy „%{name}” nevű elem, és változatlan maradt"
  },
  "fail.properties_lost": {
-  "en": "\"“%{name}” has properties the destination can't keep\"",
+  "en": "“%{name}” has properties the destination can't keep",
   "hu": "A(z) „%{name}” olyan tulajdonságokkal rendelkezik, amelyeket a cél nem tud megőrizni"
  },
  "fail.drive_gone": {
-  "en": "\"Its drive is no longer connected\"",
+  "en": "Its drive is no longer connected",
   "hu": "A meghajtója már nincs csatlakoztatva"
  },
  "fail.into_itself": {
-  "en": "\"The destination is inside it\"",
+  "en": "The destination is inside it",
   "hu": "A cél benne van"
  },
  "fail.stopped": {
-  "en": "\"Stopped before the end\"",
+  "en": "Stopped before the end",
   "hu": "A befejezés előtt leállt"
  },
  "fail.partly_deleted": {
-  "en": "\"“%{name}” was only partly deleted; what's left of it is still in the Recycle Bin\"",
+  "en": "“%{name}” was only partly deleted; what's left of it is still in the Recycle Bin",
   "hu": "A(z) „%{name}” csak részben törlődött; a maradéka még a Lomtárban van"
  },
  "fail.many_one": {
-  "en": "\"%{count} item failed: %{list}\"",
+  "en": "%{count} item failed: %{list}",
   "hu": "%{count} elem sikertelen: %{list}"
  },
  "fail.many_other": {
-  "en": "\"%{count} items failed: %{list}\"",
+  "en": "%{count} items failed: %{list}",
   "hu": "%{count} elem sikertelen: %{list}"
  },
  "fail.why_names": {
-  "en": "\"%{why} (%{names})\"",
+  "en": "%{why} (%{names})",
   "hu": "%{why} (%{names})"
  },
  "fail.more_items": {
-  "en": "\" and %{count} more\"",
+  "en": " and %{count} more",
   "hu": " és további %{count}"
  },
  "fail.why_in_use": {
@@ -284,7 +292,7 @@
   "hu": "közben megjelent ott egy azonos nevű elem"
  },
  "fail.why_properties_lost": {
-  "en": "\"properties the destination can't keep\"",
+  "en": "properties the destination can't keep",
   "hu": "a cél által nem megőrizhető tulajdonságok"
  },
  "fail.why_offline": {
@@ -300,91 +308,115 @@
   "hu": "váratlan hiba"
  },
  "fail.sentence_gap": {
-  "en": "\". \"",
+  "en": ". ",
   "hu": ". "
  },
  "fail.hint_close": {
-  "en": "\"Close it there, then try again.\"",
+  "en": "Close it there, then try again.",
   "hu": "Zárja be ott, majd próbálja újra."
  },
  "fail.hint_permanent": {
-  "en": "\"Shift+Delete deletes it permanently.\"",
-  "hu": "A Shift+Delete véglegesen törli."
+  "en": "To delete it permanently, use “%{action}”.",
+  "hu": "A végleges törléshez használja ezt: „%{action}”."
  },
  "confirm.gap": {
-  "en": "\" \"",
+  "en": " ",
   "hu": " "
  },
  "confirm.no_bin_one": {
-  "en": "\"“%{name}” is on a drive without a Recycle Bin, so it will be permanently deleted. This can't be undone.\"",
+  "en": "“%{name}” is on a drive without a Recycle Bin, so it will be permanently deleted. This can't be undone.",
   "hu": "A(z) „%{name}” Lomtár nélküli meghajtón van, ezért véglegesen törlődik. Ez nem vonható vissza."
  },
  "confirm.no_bin_many": {
-  "en": "\"%{count} items are on a drive without a Recycle Bin, so they will be permanently deleted. This can't be undone.\"",
+  "en": "%{count} items are on a drive without a Recycle Bin, so they will be permanently deleted. This can't be undone.",
   "hu": "%{count} elem Lomtár nélküli meghajtón van, ezért véglegesen törlődnek. Ez nem vonható vissza."
  },
  "confirm.too_big_one": {
-  "en": "\"“%{name}” is too big for the Recycle Bin, so it can only be deleted permanently. This can't be undone.\"",
+  "en": "“%{name}” is too big for the Recycle Bin, so it can only be deleted permanently. This can't be undone.",
   "hu": "A(z) „%{name}” túl nagy a Lomtárhoz, ezért csak véglegesen törölhető. Ez nem vonható vissza."
  },
  "confirm.too_big_many": {
-  "en": "\"%{count} items are too big for the Recycle Bin, so they can only be deleted permanently. This can't be undone.\"",
+  "en": "%{count} items are too big for the Recycle Bin, so they can only be deleted permanently. This can't be undone.",
   "hu": "%{count} elem túl nagy a Lomtárhoz, ezért csak véglegesen törölhetők. Ez nem vonható vissza."
  },
+ "confirm.bin_some_title": {
+  "en": "Some items don't fit in the Recycle Bin",
+  "hu": "Egyes elemek nem férnek el a Lomtárban"
+ },
+ "confirm.bin_some_one": {
+  "en": "1 of the %{total} items doesn't fit, so it can only be deleted permanently. This can't be undone.",
+  "hu": "%{total} elemből 1 nem fér el, ezért csak véglegesen törölhető. Ez nem vonható vissza."
+ },
+ "confirm.bin_some_other": {
+  "en": "%{count} of the %{total} items don't fit, so they can only be deleted permanently. This can't be undone.",
+  "hu": "%{total} elemből %{count} nem fér el, ezért csak véglegesen törölhetők. Ez nem vonható vissza."
+ },
+ "confirm.bin_none": {
+  "en": "None of the %{count} items fit in the Recycle Bin, so they can only be deleted permanently. This can't be undone.",
+  "hu": "A(z) %{count} elem közül egyik sem fér el a Lomtárban, ezért csak véglegesen törölhetők. Ez nem vonható vissza."
+ },
+ "confirm.bin_fitting": {
+  "en": "Delete only what fits",
+  "hu": "Csak az elférők törlése"
+ },
+ "confirm.bin_all": {
+  "en": "Delete all",
+  "hu": "Az összes törlése"
+ },
  "confirm.lossy_title": {
-  "en": "\"Some properties can't be kept\"",
+  "en": "Some properties can't be kept",
   "hu": "Egyes tulajdonságok nem őrizhetők meg"
  },
  "confirm.lossy_one": {
-  "en": "\"“%{name}” has properties that can't be copied to the destination.\"",
+  "en": "“%{name}” has properties that can't be copied to the destination.",
   "hu": "A(z) „%{name}” olyan tulajdonságokkal rendelkezik, amelyek nem másolhatók a célhelyre."
  },
  "confirm.lossy_many": {
-  "en": "\"%{count} items have properties that can't be copied to the destination (%{names}).\"",
+  "en": "%{count} items have properties that can't be copied to the destination (%{names}).",
   "hu": "%{count} elem olyan tulajdonságokkal rendelkezik, amelyek nem másolhatók a célhelyre (%{names})."
  },
  "confirm.lossy_copy": {
-  "en": "\"Copy without them\"",
+  "en": "Copy without them",
   "hu": "Másolás nélkülük"
  },
  "confirm.lossy_move": {
-  "en": "\"Move without them\"",
+  "en": "Move without them",
   "hu": "Áthelyezés nélkülük"
  },
  "confirm.no_bin_others_one": {
-  "en": "\"The other item goes to the Recycle Bin.\"",
+  "en": "The other item goes to the Recycle Bin.",
   "hu": "A másik elem a Lomtárba kerül."
  },
  "confirm.no_bin_others_other": {
-  "en": "\"The other %{count} items go to the Recycle Bin.\"",
+  "en": "The other %{count} items go to the Recycle Bin.",
   "hu": "A többi %{count} elem a Lomtárba kerül."
  },
  "ops.lossy_skipped_one": {
-  "en": "\"Skipped “%{name}”: the destination can't keep its properties\"",
+  "en": "Skipped “%{name}”: the destination can't keep its properties",
   "hu": "Kihagyva: „%{name}”: a cél nem tudja megőrizni a tulajdonságait"
  },
  "ops.lossy_skipped_many": {
-  "en": "\"Skipped %{count} items: the destination can't keep their properties (%{names})\"",
+  "en": "Skipped %{count} items: the destination can't keep their properties (%{names})",
   "hu": "%{count} elem kihagyva: a cél nem tudja megőrizni a tulajdonságaikat (%{names})"
  },
  "ops.virtual_none": {
-  "en": "\"The program the files came from didn't hand them over\"",
+  "en": "The program the files came from didn't hand them over",
   "hu": "A program, ahonnan a fájlok származnak, nem adta át őket"
  },
  "ops.drop_refused": {
-  "en": "\"This folder doesn't take what was dropped\"",
+  "en": "This folder doesn't take what was dropped",
   "hu": "Ez a mappa nem fogadja az ejtett tartalmat"
  },
  "ops.virtual_failed": {
-  "en": "\"Couldn't get “%{name}” from the program it came from: %{error}\"",
+  "en": "Couldn't get “%{name}” from the program it came from: %{error}",
   "hu": "Nem sikerült megszerezni a(z) „%{name}” elemet a forrásprogramtól: %{error}"
  },
  "ops.crashed": {
-  "en": "\"Something went wrong inside Arke; nothing more was done\"",
+  "en": "Something went wrong inside Arke; nothing more was done",
   "hu": "Hiba történt az Arkén belül; több művelet nem történt"
  },
  "error.command_failed": {
-  "en": "\"Couldn't run “%{name}”: %{error}\"",
+  "en": "Couldn't run “%{name}”: %{error}",
   "hu": "Nem sikerült futtatni: „%{name}”: %{error}"
  },
  "notice.address_copied": {
@@ -392,103 +424,103 @@
   "hu": "Cím másolva"
  },
  "notice.paths_copied_one": {
-  "en": "\"Copied 1 path\"",
+  "en": "Copied 1 path",
   "hu": "1 elérési út másolva"
  },
  "notice.paths_copied_other": {
-  "en": "\"Copied %{count} paths\"",
+  "en": "Copied %{count} paths",
   "hu": "%{count} elérési út másolva"
  },
  "notice.recycled_one": {
-  "en": "\"Moved to Recycle Bin\"",
+  "en": "Moved to Recycle Bin",
   "hu": "Áthelyezve a Lomtárba"
  },
  "notice.recycled_other": {
-  "en": "\"Moved %{count} items to Recycle Bin\"",
+  "en": "Moved %{count} items to Recycle Bin",
   "hu": "%{count} elem áthelyezve a Lomtárba"
  },
  "error.open_failed": {
-  "en": "\"Couldn't open %{name}: %{error}\"",
+  "en": "Couldn't open %{name}: %{error}",
   "hu": "Nem sikerült megnyitni: %{name}: %{error}"
  },
  "error.links_not_copied": {
-  "en": "\"Links to folders aren't copied, so the original was kept\"",
+  "en": "Links to folders aren't copied, so the original was kept",
   "hu": "A mappákra mutató hivatkozások nem másolódnak, ezért az eredeti megmaradt"
  },
  "error.share_list": {
-  "en": "\"A server's shares can't be changed here\"",
+  "en": "A server's shares can't be changed here",
   "hu": "Egy kiszolgáló megosztásai itt nem módosíthatók"
  },
  "error.open_blocked": {
-  "en": "\"%{error} (antivirus or company policy may be blocking it)\"",
+  "en": "%{error} (antivirus or company policy may be blocking it)",
   "hu": "%{error} (lehet, hogy víruskereső vagy vállalati házirend tiltja)"
  },
  "error.opens_with_arke": {
-  "en": "\"Windows opens this type of file with Arke. Choose another app under Open with\"",
+  "en": "Windows opens this type of file with Arke. Choose another app under Open with",
   "hu": "A Windows ezt a fájltípust az Arkével nyitja meg. Válasszon másik alkalmazást a Társítás menüben"
  },
  "error.no_app": {
-  "en": "\"No app is set to open this type of file\"",
+  "en": "No app is set to open this type of file",
   "hu": "Nincs beállítva alkalmazás ennek a fájltípusnak a megnyitásához"
  },
  "error.no_terminal": {
-  "en": "\"No terminal app was found\"",
+  "en": "No terminal app was found",
   "hu": "Nem található terminálalkalmazás"
  },
  "error.reveal_failed": {
-  "en": "\"Couldn't open File Explorer: %{error}\"",
+  "en": "Couldn't open File Explorer: %{error}",
   "hu": "Nem sikerült megnyitni a Fájlkezelőt: %{error}"
  },
  "error.system_menu_failed": {
-  "en": "\"Couldn't show the system menu: %{error}\"",
+  "en": "Couldn't show the system menu: %{error}",
   "hu": "Nem sikerült megjeleníteni a rendszermenüt: %{error}"
  },
  "error.path": {
-  "en": "\"%{path}: %{error}\"",
+  "en": "%{path}: %{error}",
   "hu": "%{path}: %{error}"
  },
  "extract.failed": {
-  "en": "\"Couldn't extract %{name}: %{error}\"",
+  "en": "Couldn't extract %{name}: %{error}",
   "hu": "Nem sikerült kibontani: %{name}: %{error}"
  },
  "extract.windows10_format": {
-  "en": "\"Windows 10 doesn't support %{format} files\"",
+  "en": "Windows 10 doesn't support %{format} files",
   "hu": "A Windows 10 nem támogatja a(z) %{format} fájlokat"
  },
  "extract.cancelled_one": {
-  "en": "\"Extraction cancelled (1 file extracted)\"",
+  "en": "Extraction cancelled (1 file extracted)",
   "hu": "Kibontás megszakítva (1 fájl kibontva)"
  },
  "extract.cancelled_other": {
-  "en": "\"Extraction cancelled (%{count} files extracted)\"",
+  "en": "Extraction cancelled (%{count} files extracted)",
   "hu": "Kibontás megszakítva (%{count} fájl kibontva)"
  },
  "extract.done_one": {
-  "en": "\"Extracted 1 file\"",
+  "en": "Extracted 1 file",
   "hu": "1 fájl kibontva"
  },
  "extract.done_other": {
-  "en": "\"Extracted %{count} files\"",
+  "en": "Extracted %{count} files",
   "hu": "%{count} fájl kibontva"
  },
  "extract.skipped_existing_one": {
-  "en": "\", skipped 1 existing file\"",
+  "en": ", skipped 1 existing file",
   "hu": ", 1 meglévő fájl kihagyva"
  },
  "extract.skipped_existing_other": {
-  "en": "\", skipped %{count} existing files\"",
+  "en": ", skipped %{count} existing files",
   "hu": ", %{count} meglévő fájl kihagyva"
  },
  "extract.skipped_unsafe_one": {
-  "en": "\", skipped 1 unsafe or unsupported item\"",
+  "en": ", skipped 1 unsafe or unsupported item",
   "hu": ", 1 nem biztonságos vagy nem támogatott elem kihagyva"
  },
  "extract.skipped_unsafe_other": {
-  "en": "\", skipped %{count} unsafe or unsupported items\"",
+  "en": ", skipped %{count} unsafe or unsupported items",
   "hu": ", %{count} nem biztonságos vagy nem támogatott elem kihagyva"
  },
  "clip.failed": {
-  "en": "\"Couldn't put the files on the clipboard: %{error}\"",
+  "en": "Couldn't put the files on the clipboard: %{error}",
   "hu": "Nem sikerült a fájlokat a vágólapra tenni: %{error}"
  },
  "clip.empty": {
@@ -504,7 +536,7 @@
   "hu": "A vágólapot egy másik program használja"
  },
  "clip.lock_failed": {
-  "en": "\"The clipboard isn't available right now; try again\"",
+  "en": "The clipboard isn't available right now; try again",
   "hu": "A vágólap most nem érhető el; próbálja újra"
  },
  "ops.same_folder": {
@@ -532,31 +564,31 @@
   "hu": "Új %{kind}"
  },
  "ops.failed": {
-  "en": "\"%{op} failed: %{error}\"",
+  "en": "%{op} failed: %{error}",
   "hu": "%{op} sikertelen: %{error}"
  },
  "ops.cancelled": {
-  "en": "\"%{op} cancelled\"",
+  "en": "%{op} cancelled",
   "hu": "%{op} megszakítva"
  },
  "undo.nothing": {
-  "en": "\"Nothing to undo\"",
+  "en": "Nothing to undo",
   "hu": "Nincs mit visszavonni"
  },
  "undo.missing": {
-  "en": "\"Can't undo: %{name} is no longer there\"",
+  "en": "Can't undo: %{name} is no longer there",
   "hu": "Nem vonható vissza: %{name} már nincs ott"
  },
  "undo.unsupported": {
-  "en": "\"Undo isn't available here\"",
+  "en": "Undo isn't available here",
   "hu": "A visszavonás itt nem érhető el"
  },
  "undo.blocked": {
-  "en": "\"The last operation can't be undone, so nothing was undone\"",
+  "en": "The last operation can't be undone, so nothing was undone",
   "hu": "Az utolsó művelet nem vonható vissza, ezért semmi sem lett visszavonva"
  },
  "undo.extract_changed": {
-  "en": "\"%{name} has changed since it was extracted, so it was left alone\"",
+  "en": "%{name} has changed since it was extracted, so it was left alone",
   "hu": "%{name} a kibontás óta megváltozott, ezért érintetlen maradt"
  },
  "op.undo": {
@@ -564,35 +596,35 @@
   "hu": "Visszavonás"
  },
  "toast.compressing": {
-  "en": "\"Compressing %{name}\"",
+  "en": "Compressing %{name}",
   "hu": "Tömörítés: %{name}"
  },
  "compress.done_one": {
-  "en": "\"Compressed 1 file into “%{name}”\"",
+  "en": "Compressed 1 file into “%{name}”",
   "hu": "1 fájl tömörítve ebbe: „%{name}”"
  },
  "compress.done_other": {
-  "en": "\"Compressed %{count} files into “%{name}”\"",
+  "en": "Compressed %{count} files into “%{name}”",
   "hu": "%{count} fájl tömörítve ebbe: „%{name}”"
  },
  "compress.cancelled": {
-  "en": "\"Compression cancelled; the partial file was removed\"",
+  "en": "Compression cancelled; the partial file was removed",
   "hu": "Tömörítés megszakítva; a félkész fájl törölve"
  },
  "compress.skipped": {
-  "en": "\" (skipped %{count}: links or unreadable)\"",
+  "en": " (skipped %{count}: links or unreadable)",
   "hu": " (%{count} kihagyva: hivatkozások vagy nem olvashatók)"
  },
  "compress.failed": {
-  "en": "\"Couldn't compress %{name}: %{error}\"",
+  "en": "Couldn't compress %{name}: %{error}",
   "hu": "Nem sikerült tömöríteni: %{name}: %{error}"
  },
  "op.extract": {
-  "en": "\"Extract\"",
+  "en": "Extract",
   "hu": "Kibontás"
  },
  "op.compress": {
-  "en": "\"Compress\"",
+  "en": "Compress",
   "hu": "Tömörítés"
  },
  "op.copy": {
@@ -604,7 +636,7 @@
   "hu": "Áthelyezés"
  },
  "op.recycle": {
-  "en": "\"Move to Recycle Bin\"",
+  "en": "Move to Recycle Bin",
   "hu": "Áthelyezés a Lomtárba"
  },
  "op.delete_permanently": {
@@ -628,11 +660,11 @@
   "hu": "Beillesztés"
  },
  "eject.done": {
-  "en": "\"%{name} can be safely removed\"",
+  "en": "%{name} can be safely removed",
   "hu": "%{name} biztonságosan eltávolítható"
  },
  "eject.failed": {
-  "en": "\"Couldn't eject %{name}: %{error}\"",
+  "en": "Couldn't eject %{name}: %{error}",
   "hu": "Nem sikerült kiadni: %{name}: %{error}"
  },
  "eject.busy": {
@@ -640,11 +672,11 @@
   "hu": "használatban van; zárja be az azt használó programokat, és próbálja újra"
  },
  "eject.busy_by": {
-  "en": "\"%{name} is using it\"",
+  "en": "%{name} is using it",
   "hu": "%{name} használja"
  },
  "eject.with_windows": {
-  "en": "\"Eject with Windows…\"",
+  "en": "Eject with Windows…",
   "hu": "Kiadás a Windowsszal…"
  },
  "eject.not_found": {
@@ -660,7 +692,7 @@
   "hu": "Újra"
  },
  "toast.failures_show": {
-  "en": "\"Show all %{count}\"",
+  "en": "Show all %{count}",
   "hu": "Mind a(z) %{count} megjelenítése"
  },
  "toast.failures_hide": {
@@ -680,391 +712,399 @@
   "hu": "Feloldás…"
  },
  "error.drive_locked": {
-  "en": "\"This drive is locked by BitLocker. Unlock it to see what is on it.\"",
+  "en": "This drive is locked by BitLocker. Unlock it to see what is on it.",
   "hu": "Ezt a meghajtót a BitLocker zárolja. Oldja fel, hogy lássa a tartalmát."
  },
+ "error.drive_unformatted": {
+  "en": "Windows can't read this drive: it isn't formatted, or its file system is one Windows doesn't know. Formatting it makes it usable, and erases everything on it.",
+  "hu": "A Windows nem tudja olvasni ezt a meghajtót: nincs formázva, vagy a fájlrendszerét a Windows nem ismeri. Formázással használhatóvá válik, de minden adat törlődik róla."
+ },
+ "error.drive_unreadable": {
+  "en": "Windows can't read this drive. It may be damaged, or not connected well. (%{error})",
+  "hu": "A Windows nem tudja olvasni ezt a meghajtót. Lehet, hogy sérült, vagy nem csatlakozik megfelelően. (%{error})"
+ },
  "error.folder_protected": {
-  "en": "\"Windows doesn't allow opening this folder. File Explorer can't open it either.\"",
-  "hu": "A Windows nem engedi megnyitni ezt a mappát. A Fájlkezelő sem tudja megnyitni."
+  "en": "This folder is one of Windows' own, and your account has no permission to open it.",
+  "hu": "Ez a mappa a Windows sajátja, és a fiókjának nincs engedélye a megnyitásához."
  },
  "error.get_access_failed": {
-  "en": "\"Couldn't get access to %{name}: %{error}\"",
+  "en": "Couldn't get access to %{name}: %{error}",
   "hu": "Nem sikerült hozzáférést szerezni ehhez: %{name}: %{error}"
  },
  "error.auto_retry": {
-  "en": "\" · Opens automatically when the server is back\"",
+  "en": " · Opens automatically when the server is back",
   "hu": " · Automatikusan megnyílik, amikor a kiszolgáló újra elérhető"
  },
  "recycle.title": {
-  "en": "\"Recycle Bin\"",
+  "en": "Recycle Bin",
   "hu": "Lomtár"
  },
  "recycle.search_placeholder": {
-  "en": "\"Search Recycle Bin (Ctrl+F)\"",
-  "hu": "Keresés a Lomtárban (Ctrl+F)"
+  "en": "Search Recycle Bin",
+  "hu": "Keresés a Lomtárban"
  },
  "recycle.loading": {
-  "en": "\"Loading…\"",
+  "en": "Loading…",
   "hu": "Betöltés…"
  },
  "recycle.empty": {
-  "en": "\"The Recycle Bin is empty\"",
+  "en": "The Recycle Bin is empty",
   "hu": "A Lomtár üres"
  },
  "recycle.empty_hint": {
-  "en": "\"Deleted files stay here until you restore them or delete them permanently\"",
+  "en": "Deleted files stay here until you restore them or delete them permanently",
   "hu": "A törölt fájlok itt maradnak, amíg vissza nem állítja vagy véglegesen nem törli őket"
  },
  "recycle.summary_one": {
-  "en": "\"1 item, %{size}\"",
+  "en": "1 item, %{size}",
   "hu": "1 elem, %{size}"
  },
  "recycle.summary_other": {
-  "en": "\"%{count} items, %{size}\"",
+  "en": "%{count} items, %{size}",
   "hu": "%{count} elem, %{size}"
  },
  "recycle.listing_one": {
-  "en": "\"Loading… 1 item so far\"",
+  "en": "Loading… 1 item so far",
   "hu": "Betöltés… eddig 1 elem"
  },
  "recycle.listing_other": {
-  "en": "\"Loading… %{count} items so far\"",
+  "en": "Loading… %{count} items so far",
   "hu": "Betöltés… eddig %{count} elem"
  },
  "recycle.selected": {
-  "en": "\"%{count} selected, %{size}\"",
+  "en": "%{count} selected, %{size}",
   "hu": "%{count} kijelölve, %{size}"
  },
  "recycle.restore": {
-  "en": "\"Restore\"",
+  "en": "Restore",
   "hu": "Visszaállítás"
  },
  "recycle.purge": {
-  "en": "\"Delete permanently\"",
+  "en": "Delete permanently",
   "hu": "Végleges törlés"
  },
  "recycle.restore_all": {
-  "en": "\"Restore all\"",
+  "en": "Restore all",
   "hu": "Az összes visszaállítása"
  },
  "recycle.empty_bin": {
-  "en": "\"Empty Recycle Bin\"",
+  "en": "Empty Recycle Bin",
   "hu": "Lomtár ürítése"
  },
  "recycle.open_from": {
-  "en": "\"Open original location\"",
+  "en": "Open original location",
   "hu": "Eredeti hely megnyitása"
  },
  "recycle.col_from": {
-  "en": "\"Original location\"",
+  "en": "Original location",
   "hu": "Eredeti hely"
  },
  "recycle.col_deleted": {
-  "en": "\"Date deleted\"",
+  "en": "Date deleted",
   "hu": "Törlés dátuma"
  },
  "recycle.restoring": {
-  "en": "\"Restoring…\"",
+  "en": "Restoring…",
   "hu": "Visszaállítás…"
  },
  "recycle.purging": {
-  "en": "\"Deleting permanently…\"",
+  "en": "Deleting permanently…",
   "hu": "Végleges törlés…"
  },
  "recycle.restored_one": {
-  "en": "\"Restored 1 item\"",
+  "en": "Restored 1 item",
   "hu": "1 elem visszaállítva"
  },
  "recycle.restored_other": {
-  "en": "\"Restored %{count} items\"",
+  "en": "Restored %{count} items",
   "hu": "%{count} elem visszaállítva"
  },
  "recycle.purged_one": {
-  "en": "\"Permanently deleted 1 item\"",
+  "en": "Permanently deleted 1 item",
   "hu": "1 elem véglegesen törölve"
  },
  "recycle.purged_other": {
-  "en": "\"Permanently deleted %{count} items\"",
+  "en": "Permanently deleted %{count} items",
   "hu": "%{count} elem véglegesen törölve"
  },
  "recycle.purged_partial_one": {
-  "en": "\"Permanently deleted 1 item; %{failed} couldn't be deleted\"",
+  "en": "Permanently deleted 1 item; %{failed} couldn't be deleted",
   "hu": "1 elem véglegesen törölve; %{failed} nem törölhető"
  },
  "recycle.purged_partial_other": {
-  "en": "\"Permanently deleted %{count} items; %{failed} couldn't be deleted\"",
+  "en": "Permanently deleted %{count} items; %{failed} couldn't be deleted",
   "hu": "%{count} elem véglegesen törölve; %{failed} nem törölhető"
  },
  "recycle.confirm_purge_title": {
-  "en": "\"Delete permanently?\"",
+  "en": "Delete permanently?",
   "hu": "Végleges törlés?"
  },
  "recycle.confirm_purge_one": {
-  "en": "\"“%{name}” will be permanently deleted. This can't be undone.\"",
+  "en": "“%{name}” will be permanently deleted. This can't be undone.",
   "hu": "A(z) „%{name}” véglegesen törlődik. Ez nem vonható vissza."
  },
  "recycle.confirm_purge_many": {
-  "en": "\"%{count} items will be permanently deleted. This can't be undone.\"",
+  "en": "%{count} items will be permanently deleted. This can't be undone.",
   "hu": "%{count} elem véglegesen törlődik. Ez nem vonható vissza."
  },
  "recycle.confirm_empty_title": {
-  "en": "\"Empty the Recycle Bin?\"",
+  "en": "Empty the Recycle Bin?",
   "hu": "Kiüríti a Lomtárat?"
  },
  "recycle.confirm_empty_one": {
-  "en": "\"1 item will be permanently deleted. This can't be undone.\"",
+  "en": "1 item will be permanently deleted. This can't be undone.",
   "hu": "1 elem véglegesen törlődik. Ez nem vonható vissza."
  },
  "recycle.confirm_empty_other": {
-  "en": "\"All %{count} items will be permanently deleted. This can't be undone.\"",
+  "en": "All %{count} items will be permanently deleted. This can't be undone.",
   "hu": "Mind a(z) %{count} elem véglegesen törlődik. Ez nem vonható vissza."
  },
  "recycle.confirm_restore_all_title": {
-  "en": "\"Restore everything?\"",
+  "en": "Restore everything?",
   "hu": "Mindent visszaállít?"
  },
  "recycle.confirm_restore_all_one": {
-  "en": "\"1 item will go back to where it was.\"",
+  "en": "1 item will go back to where it was.",
   "hu": "1 elem visszakerül az eredeti helyére."
  },
  "recycle.confirm_restore_all_other": {
-  "en": "\"%{count} items will go back to where they were.\"",
+  "en": "%{count} items will go back to where they were.",
   "hu": "%{count} elem visszakerül az eredeti helyére."
  },
  "title.admin": {
-  "en": "\"Running as administrator: folders opened by other programs each get their own window. Start Arke normally to avoid this.\"",
+  "en": "Running as administrator: folders opened by other programs each get their own window. Start Arke normally to avoid this.",
   "hu": "Rendszergazdaként fut: a más programokból megnyitott mappák külön ablakot kapnak. Ennek elkerüléséhez indítsa az Arkét normál módon."
  },
  "ops.center_title": {
-  "en": "\"File operations\"",
+  "en": "File operations",
   "hu": "Fájlműveletek"
  },
  "ops.center_running": {
-  "en": "\"File operations (%{count} running)\"",
+  "en": "File operations (%{count} running)",
   "hu": "Fájlműveletek (%{count} fut)"
  },
  "ops.center_clear": {
-  "en": "\"Clear finished\"",
+  "en": "Clear finished",
   "hu": "Befejezettek törlése"
  },
  "ops.subject_one": {
-  "en": "\"%{op} “%{name}”\"",
+  "en": "%{op} “%{name}”",
   "hu": "%{op}: „%{name}”"
  },
  "ops.subject_many": {
-  "en": "\"%{op} “%{name}” and others (%{count} items)\"",
+  "en": "%{op} “%{name}” and others (%{count} items)",
   "hu": "%{op}: „%{name}” és továbbiak (%{count} elem)"
  },
  "ops.recycle_one": {
-  "en": "\"Move “%{name}” to Recycle Bin\"",
+  "en": "Move “%{name}” to Recycle Bin",
   "hu": "„%{name}” áthelyezése a Lomtárba"
  },
  "ops.recycle_many": {
-  "en": "\"Move “%{name}” and others to Recycle Bin (%{count} items)\"",
+  "en": "Move “%{name}” and others to Recycle Bin (%{count} items)",
   "hu": "„%{name}” és további elemek áthelyezése a Lomtárba (%{count} elem)"
  },
  "ops.state_percent": {
-  "en": "\"%{percent}% done\"",
+  "en": "%{percent}% done",
   "hu": "%{percent}% kész"
  },
  "ops.state_received": {
-  "en": "\"%{size} received\"",
+  "en": "%{size} received",
   "hu": "%{size} fogadva"
  },
  "ops.state_preparing": {
-  "en": "\"Getting ready…\"",
+  "en": "Getting ready…",
   "hu": "Előkészítés…"
  },
  "ops.state_preparing_items_one": {
-  "en": "\"Getting 1 item ready…\"",
+  "en": "Getting 1 item ready…",
   "hu": "1 elem előkészítése…"
  },
  "ops.state_preparing_items_other": {
-  "en": "\"Getting %{count} items ready…\"",
+  "en": "Getting %{count} items ready…",
   "hu": "%{count} elem előkészítése…"
  },
  "ops.state_stopping": {
-  "en": "\"Stopping…\"",
+  "en": "Stopping…",
   "hu": "Leállítás…"
  },
  "ops.state_running_one": {
-  "en": "\"1 item done\"",
+  "en": "1 item done",
   "hu": "1 elem kész"
  },
  "ops.state_running_other": {
-  "en": "\"%{count} items done\"",
+  "en": "%{count} items done",
   "hu": "%{count} elem kész"
  },
  "ops.rate_bytes": {
-  "en": "\"%{size}/s\"",
+  "en": "%{size}/s",
   "hu": "%{size}/s"
  },
  "ops.rate_one": {
-  "en": "\"1 item/s\"",
+  "en": "1 item/s",
   "hu": "1 elem/s"
  },
  "ops.rate_other": {
-  "en": "\"%{count} items/s\"",
+  "en": "%{count} items/s",
   "hu": "%{count} elem/s"
  },
  "ops.eta": {
-  "en": "\"about %{time} left\"",
+  "en": "about %{time} left",
   "hu": "kb. %{time} van hátra"
  },
  "ops.separator": {
-  "en": "\" · \"",
+  "en": " · ",
   "hu": " · "
  },
  "ops.state_done_one": {
-  "en": "\"Done · 1 item · %{time}\"",
+  "en": "Done · 1 item · %{time}",
   "hu": "Kész · 1 elem · %{time}"
  },
  "ops.state_done_other": {
-  "en": "\"Done · %{count} items · %{time}\"",
+  "en": "Done · %{count} items · %{time}",
   "hu": "Kész · %{count} elem · %{time}"
  },
  "ops.state_cancelled_one": {
-  "en": "\"Cancelled · 1 item done\"",
+  "en": "Cancelled · 1 item done",
   "hu": "Megszakítva · 1 elem kész"
  },
  "ops.state_cancelled_other": {
-  "en": "\"Cancelled · %{count} items done\"",
+  "en": "Cancelled · %{count} items done",
   "hu": "Megszakítva · %{count} elem kész"
  },
  "ops.state_failed": {
-  "en": "\"Failed: %{error}\"",
+  "en": "Failed: %{error}",
   "hu": "Sikertelen: %{error}"
  },
  "ops.seconds": {
-  "en": "\"%{s} s\"",
+  "en": "%{s} s",
   "hu": "%{s} mp"
  },
  "ops.minutes": {
-  "en": "\"%{m} min\"",
+  "en": "%{m} min",
   "hu": "%{m} perc"
  },
  "ops.minutes_seconds": {
-  "en": "\"%{m} min %{s} s\"",
+  "en": "%{m} min %{s} s",
   "hu": "%{m} perc %{s} mp"
  },
  "ops.hours_minutes": {
-  "en": "\"%{h} h %{m} min\"",
+  "en": "%{h} h %{m} min",
   "hu": "%{h} óra %{m} perc"
  },
  "toast.redo": {
-  "en": "\"Redo\"",
+  "en": "Redo",
   "hu": "Újra"
  },
  "redo.nothing": {
-  "en": "\"Nothing to redo\"",
+  "en": "Nothing to redo",
   "hu": "Nincs mit újra végrehajtani"
  },
  "ops.state_queued": {
-  "en": "\"Queued\"",
+  "en": "Queued",
   "hu": "Sorban áll"
  },
  "ops.state_queued_at": {
-  "en": "\"Queued (%{place} of %{total})\"",
+  "en": "Queued (%{place} of %{total})",
   "hu": "Sorban áll (%{place} / %{total})"
  },
  "ops.state_queued_paused_at": {
-  "en": "\"Queued (%{place} of %{total}), queue paused\"",
+  "en": "Queued (%{place} of %{total}), queue paused",
   "hu": "Sorban áll (%{place} / %{total}), a sor szüneteltetve"
  },
  "ops.state_queued_paused": {
-  "en": "\"Queued, queue paused\"",
+  "en": "Queued, queue paused",
   "hu": "Sorban áll, a sor szüneteltetve"
  },
  "ops.state_checking": {
-  "en": "\"Checking names…\"",
+  "en": "Checking names…",
   "hu": "Nevek ellenőrzése…"
  },
  "ops.state_asking": {
-  "en": "\"Waiting for your choice\"",
+  "en": "Waiting for your choice",
   "hu": "Várakozás a döntésére"
  },
  "ops.state_finishing": {
-  "en": "\"Finishing…\"",
+  "en": "Finishing…",
   "hu": "Befejezés…"
  },
  "ops.state_verifying": {
-  "en": "\"Verifying…\"",
+  "en": "Verifying…",
   "hu": "Ellenőrzés…"
  },
  "ops.state_verifying_percent": {
-  "en": "\"Verifying, %{percent}% done\"",
+  "en": "Verifying, %{percent}% done",
   "hu": "Ellenőrzés, %{percent}% kész"
  },
  "ops.queue_pause": {
-  "en": "\"Pause queue\"",
+  "en": "Pause queue",
   "hu": "Sor szüneteltetése"
  },
  "ops.queue_resume": {
-  "en": "\"Resume queue\"",
+  "en": "Resume queue",
   "hu": "Sor folytatása"
  },
  "ops.queue_pause_tip": {
-  "en": "\"Jobs that haven't started wait. A running job finishes first.\"",
+  "en": "Jobs that haven't started wait. A running job finishes first.",
   "hu": "A még el nem indult feladatok várnak. A futó feladat előbb befejeződik."
  },
  "ops.pause": {
-  "en": "\"Pause\"",
+  "en": "Pause",
   "hu": "Szünet"
  },
  "ops.resume": {
-  "en": "\"Resume\"",
+  "en": "Resume",
   "hu": "Folytatás"
  },
  "ops.state_paused": {
-  "en": "\"Paused\"",
+  "en": "Paused",
   "hu": "Szüneteltetve"
  },
  "verify.failed_one": {
-  "en": "\"1 copy doesn't match its original: %{names}\"",
+  "en": "1 copy doesn't match its original: %{names}",
   "hu": "1 másolat nem egyezik az eredetivel: %{names}"
  },
  "verify.failed_other": {
-  "en": "\"%{count} copies don't match their originals: %{names}\"",
+  "en": "%{count} copies don't match their originals: %{names}",
   "hu": "%{count} másolat nem egyezik az eredetijével: %{names}"
  },
  "verify.more": {
-  "en": "\" and %{count} more\"",
+  "en": " and %{count} more",
   "hu": " és további %{count}"
  },
  "verify.reason_missing": {
-  "en": "\"%{name} (missing)\"",
+  "en": "%{name} (missing)",
   "hu": "%{name} (hiányzik)"
  },
  "verify.reason_size": {
-  "en": "\"%{name} (different size)\"",
+  "en": "%{name} (different size)",
   "hu": "%{name} (eltérő méret)"
  },
  "verify.reason_content": {
-  "en": "\"%{name} (different content)\"",
+  "en": "%{name} (different content)",
   "hu": "%{name} (eltérő tartalom)"
  },
  "verify.reason_unreadable": {
-  "en": "\"%{name} (can't read: %{error})\"",
+  "en": "%{name} (can't read: %{error})",
   "hu": "%{name} (nem olvasható: %{error})"
  },
  "cloud.online_only": {
-  "en": "\"Online-only\"",
+  "en": "Online-only",
   "hu": "Csak online"
  },
  "cloud.local": {
-  "en": "\"Available on this device\"",
+  "en": "Available on this device",
   "hu": "Elérhető ezen az eszközön"
  },
  "cloud.pinned": {
-  "en": "\"Always available on this device\"",
+  "en": "Always available on this device",
   "hu": "Mindig elérhető ezen az eszközön"
  },
  "cloud.syncing": {
-  "en": "\"Syncing\"",
+  "en": "Syncing",
   "hu": "Szinkronizálás"
  },
  "cloud.not_synced": {
-  "en": "\"Not synced yet, or the sync client reported a problem\"",
+  "en": "Not synced yet, or the sync client reported a problem",
   "hu": "Még nincs szinkronizálva, vagy a szinkronizáló kliens hibát jelzett"
  },
  "shelf.title": {
@@ -1072,11 +1112,15 @@
   "hu": "Polc"
  },
  "shelf.tip": {
-  "en": "\"Collect files from different folders here, then copy or move them together. Drop files here or press Ctrl+Shift+A.\"",
-  "hu": "Gyűjtsön ide fájlokat különböző mappákból, majd másolja vagy helyezze át őket együtt. Ejtsen ide fájlokat, vagy nyomja meg a Ctrl+Shift+A billentyűket."
+  "en": "Collect files from different folders here, then copy or move them together. Drop files here",
+  "hu": "Gyűjtsön ide fájlokat különböző mappákból, majd másolja vagy helyezze át őket együtt. Ejtsen ide fájlokat"
+ },
+ "shelf.tip_key": {
+  "en": "Or press %{shortcut}.",
+  "hu": "Vagy nyomja meg: %{shortcut}."
  },
  "shelf.empty": {
-  "en": "\"Drop files here\"",
+  "en": "Drop files here",
   "hu": "Ejtsen ide fájlokat"
  },
  "shelf.copy_here": {
@@ -1088,15 +1132,15 @@
   "hu": "Áthelyezés ide"
  },
  "shelf.copy_to": {
-  "en": "\"Copy the items to %{name}\"",
+  "en": "Copy the items to %{name}",
   "hu": "Az elemek másolása ide: %{name}"
  },
  "shelf.move_to": {
-  "en": "\"Move the items to %{name}; they leave the shelf\"",
+  "en": "Move the items to %{name}; they leave the shelf",
   "hu": "Az elemek áthelyezése ide: %{name}; lekerülnek a polcról"
  },
  "shelf.no_folder": {
-  "en": "\"Open a folder first\"",
+  "en": "Open a folder first",
   "hu": "Előbb nyisson meg egy mappát"
  },
  "shelf.clear": {
@@ -1116,7 +1160,7 @@
   "hu": "Megjelenítés a mappában"
  },
  "shelf.missing": {
-  "en": "\"No longer at %{path}\"",
+  "en": "No longer at %{path}",
   "hu": "Már nincs itt: %{path}"
  },
  "shelf.missing_short": {
@@ -1124,175 +1168,175 @@
   "hu": "Hiányzik"
  },
  "shelf.added_one": {
-  "en": "\"Added 1 item to the shelf\"",
+  "en": "Added 1 item to the shelf",
   "hu": "1 elem a polcra téve"
  },
  "shelf.added_other": {
-  "en": "\"Added %{count} items to the shelf\"",
+  "en": "Added %{count} items to the shelf",
   "hu": "%{count} elem a polcra téve"
  },
  "shelf.already_one": {
-  "en": "\"Already on the shelf\"",
+  "en": "Already on the shelf",
   "hu": "Már a polcon van"
  },
  "shelf.already_other": {
-  "en": "\"All %{count} are already on the shelf\"",
+  "en": "All %{count} are already on the shelf",
   "hu": "Mind a(z) %{count} már a polcon van"
  },
  "shelf.nothing_to_do": {
-  "en": "\"The shelf's items are already in this folder\"",
+  "en": "The shelf's items are already in this folder",
   "hu": "A polc elemei már ebben a mappában vannak"
  },
  "conflict.title": {
-  "en": "\"Some names are already taken\"",
+  "en": "Some names are already taken",
   "hu": "Néhány név már foglalt"
  },
  "conflict.one": {
-  "en": "\"“%{dest}” already has an item named “%{name}”.\"",
+  "en": "“%{dest}” already has an item named “%{name}”.",
   "hu": "A(z) „%{dest}” helyen már van egy „%{name}” nevű elem."
  },
  "conflict.many": {
-  "en": "\"%{count} items have names already taken in “%{dest}”.\"",
+  "en": "%{count} items have names already taken in “%{dest}”.",
   "hu": "%{count} elem neve már foglalt itt: „%{dest}”."
  },
  "conflict.merged": {
-  "en": "\"Folders with the same name are merged, and same-named items inside them are listed too.\"",
+  "en": "Folders with the same name are merged, and same-named items inside them are listed too.",
   "hu": "Az azonos nevű mappák egyesülnek, és a bennük lévő azonos nevű elemek is szerepelnek a listában."
  },
  "conflict.for_all": {
-  "en": "\"For all:\"",
+  "en": "For all:",
   "hu": "Mindegyikre:"
  },
  "conflict.all_keep_both": {
-  "en": "\"Keep both\"",
+  "en": "Keep both",
   "hu": "Mindkettő megtartása"
  },
  "conflict.all_replace": {
-  "en": "\"Replace all\"",
+  "en": "Replace all",
   "hu": "Az összes cseréje"
  },
  "conflict.all_skip": {
-  "en": "\"Skip all\"",
+  "en": "Skip all",
   "hu": "Az összes kihagyása"
  },
  "conflict.keep_both": {
-  "en": "\"Keep both\"",
+  "en": "Keep both",
   "hu": "Mindkettő megtartása"
  },
  "conflict.replace": {
-  "en": "\"Replace\"",
+  "en": "Replace",
   "hu": "Csere"
  },
  "conflict.skip": {
-  "en": "\"Skip\"",
+  "en": "Skip",
   "hu": "Kihagyás"
  },
  "conflict.go": {
-  "en": "\"Continue\"",
+  "en": "Continue",
   "hu": "Folytatás"
  },
  "conflict.said_all": {
-  "en": "\"Set to %{choice}: %{count}. Press %{go} to start\"",
+  "en": "Set to %{choice}: %{count}. Press %{go} to start",
   "hu": "Beállítva erre: %{choice}: %{count}. Az indításhoz nyomja meg: %{go}"
  },
  "conflict.list": {
-  "en": "\"Items whose names are taken\"",
+  "en": "Items whose names are taken",
   "hu": "Elemek, amelyek neve foglalt"
  },
  "conflict.incoming": {
-  "en": "\"This item: %{details}\"",
+  "en": "This item: %{details}",
   "hu": "Ez az elem: %{details}"
  },
  "conflict.existing": {
-  "en": "\"Already there: %{details}\"",
+  "en": "Already there: %{details}",
   "hu": "Már ott van: %{details}"
  },
  "conflict.folder": {
-  "en": "\"Folder\"",
+  "en": "Folder",
   "hu": "Mappa"
  },
  "conflict.newer": {
-  "en": "\"Newer\"",
+  "en": "Newer",
   "hu": "Újabb"
  },
  "elevate.title_copy": {
-  "en": "\"Copying to “%{place}” needs administrator permission\"",
+  "en": "Copying to “%{place}” needs administrator permission",
   "hu": "A másoláshoz ide: „%{place}” rendszergazdai engedély szükséges"
  },
  "elevate.title_move": {
-  "en": "\"Moving to “%{place}” needs administrator permission\"",
+  "en": "Moving to “%{place}” needs administrator permission",
   "hu": "Az áthelyezéshez ide: „%{place}” rendszergazdai engedély szükséges"
  },
  "elevate.title_delete": {
-  "en": "\"Deleting “%{name}” needs administrator permission\"",
+  "en": "Deleting “%{name}” needs administrator permission",
   "hu": "A(z) „%{name}” törléséhez rendszergazdai engedély szükséges"
  },
  "elevate.title_delete_many": {
-  "en": "\"Deleting %{count} items needs administrator permission\"",
+  "en": "Deleting %{count} items needs administrator permission",
   "hu": "%{count} elem törléséhez rendszergazdai engedély szükséges"
  },
  "elevate.title_rename": {
-  "en": "\"Renaming “%{name}” needs administrator permission\"",
+  "en": "Renaming “%{name}” needs administrator permission",
   "hu": "A(z) „%{name}” átnevezéséhez rendszergazdai engedély szükséges"
  },
  "elevate.title_rename_many": {
-  "en": "\"Renaming %{count} items needs administrator permission\"",
+  "en": "Renaming %{count} items needs administrator permission",
   "hu": "%{count} elem átnevezéséhez rendszergazdai engedély szükséges"
  },
  "elevate.title_new_folder": {
-  "en": "\"Creating a folder in “%{place}” needs administrator permission\"",
+  "en": "Creating a folder in “%{place}” needs administrator permission",
   "hu": "Mappa létrehozásához itt: „%{place}” rendszergazdai engedély szükséges"
  },
  "elevate.title_new_file": {
-  "en": "\"Creating a file in “%{place}” needs administrator permission\"",
+  "en": "Creating a file in “%{place}” needs administrator permission",
   "hu": "Fájl létrehozásához itt: „%{place}” rendszergazdai engedély szükséges"
  },
  "elevate.waiting_one": {
-  "en": "\"1 item waiting · %{done} done\"",
+  "en": "1 item waiting · %{done} done",
   "hu": "1 elem vár · %{done} kész"
  },
  "elevate.waiting_other": {
-  "en": "\"%{count} items waiting · %{done} done\"",
+  "en": "%{count} items waiting · %{done} done",
   "hu": "%{count} elem vár · %{done} kész"
  },
  "elevate.items_waiting_one": {
-  "en": "\"1 item waiting\"",
+  "en": "1 item waiting",
   "hu": "1 elem vár"
  },
  "elevate.items_waiting_other": {
-  "en": "\"%{count} items waiting\"",
+  "en": "%{count} items waiting",
   "hu": "%{count} elem vár"
  },
  "elevate.not_approved": {
-  "en": "\"Not approved. Nothing was changed.\"",
+  "en": "Not approved. Nothing was changed.",
   "hu": "Nincs jóváhagyva. Semmi sem változott."
  },
  "elevate.skip": {
-  "en": "\"Skip\"",
+  "en": "Skip",
   "hu": "Kihagyás"
  },
  "elevate.continue": {
-  "en": "\"Continue\"",
+  "en": "Continue",
   "hu": "Folytatás"
  },
  "elevate.no_prompt": {
-  "en": "\"This system can't ask for administrator permission (pkexec or a polkit authentication agent is missing)\"",
+  "en": "This system can't ask for administrator permission (pkexec or a polkit authentication agent is missing)",
   "hu": "Ez a rendszer nem tud rendszergazdai engedélyt kérni (hiányzik a pkexec vagy egy polkit hitelesítési ügynök)"
  },
  "elevate.not_here": {
-  "en": "\"Administrator permission doesn't reach here: it is on a network share or a mounted remote place, or one is mounted inside it\"",
+  "en": "Administrator permission doesn't reach here: it is on a network share or a mounted remote place, or one is mounted inside it",
   "hu": "A rendszergazdai engedély ide nem ér el: hálózati megosztáson vagy csatolt távoli helyen van, vagy ilyen van benne csatolva"
  },
  "elevate.abandoned": {
-  "en": "\"The operation running as administrator didn't stop when cancelled; Arke stopped waiting for it, and it may still finish\"",
+  "en": "The operation running as administrator didn't stop when cancelled; Arke stopped waiting for it, and it may still finish",
   "hu": "A rendszergazdaként futó művelet nem állt le a megszakításkor; az Arke már nem vár rá, és lehet, hogy még befejeződik"
  },
  "elevate.polkit_description": {
-  "en": "\"Change files as administrator in Arke\"",
+  "en": "Change files as administrator in Arke",
   "hu": "Fájlok módosítása rendszergazdaként az Arkében"
  },
  "elevate.polkit_message": {
-  "en": "\"Arke needs administrator permission to change files that only an administrator may change\"",
+  "en": "Arke needs administrator permission to change files that only an administrator may change",
   "hu": "Az Arkének rendszergazdai engedély kell az olyan fájlok módosításához, amelyeket csak rendszergazda módosíthat"
  }
 }

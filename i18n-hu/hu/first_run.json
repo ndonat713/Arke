@@ -4,11 +4,11 @@
   "hu": "Frissítések"
  },
  "update.desc_short": {
-  "en": "\"Release channel, automatic checks and installing new versions\"",
+  "en": "Release channel, automatic checks and installing new versions",
   "hu": "Kiadási csatorna, automatikus ellenőrzés és új verziók telepítése"
  },
  "update.desc": {
-  "en": "\"Current version: Arke %{version}\"",
+  "en": "Current version: Arke %{version}",
   "hu": "Jelenlegi verzió: Arke %{version}"
  },
  "update.channel": {
@@ -16,7 +16,7 @@
   "hu": "Csatorna"
  },
  "update.channel_desc": {
-  "en": "\"Stable is the safest; RC is the next release; Nightly updates daily\"",
+  "en": "Stable is the safest; RC is the next release; Nightly updates daily",
   "hu": "A Stable a legbiztonságosabb; az RC a következő kiadás; a Nightly naponta frissül"
  },
  "update.auto": {
@@ -24,7 +24,7 @@
   "hu": "Automatikus frissítés"
  },
  "update.auto_desc": {
-  "en": "\"Checks about once an hour and downloads in the background; installs the next time Arke restarts\"",
+  "en": "Checks about once an hour and downloads in the background; installs the next time Arke restarts",
   "hu": "Nagyjából óránként ellenőriz és a háttérben tölt le; az Arke következő újraindításakor települ"
  },
  "update.check": {
@@ -40,11 +40,11 @@
   "hu": "Még nem volt ellenőrzés"
  },
  "update.up_to_date": {
-  "en": "\"You're up to date\"",
+  "en": "You're up to date",
   "hu": "A legfrissebb verziót használja"
  },
  "update.available": {
-  "en": "\"Arke %{version} is available\"",
+  "en": "Arke %{version} is available",
   "hu": "Elérhető az Arke %{version}"
  },
  "update.notes": {
@@ -56,7 +56,7 @@
   "hu": "Letöltés és frissítés"
  },
  "update.downloading": {
-  "en": "\"Downloading %{version}: %{got} / %{total} MB\"",
+  "en": "Downloading %{version}: %{got} / %{total} MB",
   "hu": "%{version} letöltése: %{got} / %{total} MB"
  },
  "update.downloading_short": {
@@ -64,7 +64,7 @@
   "hu": "Letöltés…"
  },
  "update.ready": {
-  "en": "\"%{version} downloaded; restart Arke to update\"",
+  "en": "%{version} downloaded; restart Arke to update",
   "hu": "A(z) %{version} letöltődött; a frissítéshez indítsa újra az Arkét"
  },
  "update.ready_short": {
@@ -80,31 +80,31 @@
   "hu": "Újraindul, amikor a fájlműveletek befejeződnek"
  },
  "update.found_downloading": {
-  "en": "\"Found %{version}, downloading in the background %{percent}%\"",
+  "en": "Found %{version}, downloading in the background %{percent}%",
   "hu": "%{version} elérhető, letöltés a háttérben: %{percent}%"
  },
  "update.found_downloading_start": {
-  "en": "\"Found %{version}, downloading in the background\"",
+  "en": "Found %{version}, downloading in the background",
   "hu": "%{version} elérhető, letöltés a háttérben"
  },
  "update.last_checked": {
-  "en": "\"Last checked: %{when}\"",
+  "en": "Last checked: %{when}",
   "hu": "Utolsó ellenőrzés: %{when}"
  },
  "update.ahead_of_stable": {
-  "en": "\"This test version is newer than the stable release; Arke switches to the stable channel when %{version} is released\"",
+  "en": "This test version is newer than the stable release; Arke switches to the stable channel when %{version} is released",
   "hu": "Ez a tesztverzió újabb a stabil kiadásnál; az Arke a(z) %{version} megjelenésekor visszavált a stabil csatornára"
  },
  "update.failed": {
-  "en": "\"Couldn't update: %{error}\"",
+  "en": "Couldn't update: %{error}",
   "hu": "Nem sikerült frissíteni: %{error}"
  },
  "update.rolled_back": {
-  "en": "\"the new version couldn't start (antivirus software may have blocked it), so Arke stays on this version. Allow arke.exe in your antivirus and update again. (%{error})\"",
+  "en": "the new version couldn't start (antivirus software may have blocked it), so Arke stays on this version. Allow arke.exe in your antivirus and update again. (%{error})",
   "hu": "az új verzió nem tudott elindulni (lehet, hogy a víruskereső blokkolta), ezért az Arke ezen a verzión marad. Engedélyezze az arke.exe fájlt a víruskeresőben, és frissítsen újra. (%{error})"
  },
  "update.setup_canceled": {
-  "en": "\"the installer stopped before installing (for example, the Windows approval prompt was declined), so Arke stays on this version. Update again to retry.\"",
+  "en": "the installer stopped before installing (for example, the Windows approval prompt was declined), so Arke stays on this version. Update again to retry.",
   "hu": "a telepítő a telepítés előtt leállt (például elutasították a Windows jóváhagyási kérését), ezért az Arke ezen a verzión marad. Az újrapróbáláshoz frissítsen újra."
  },
  "update.canceled_short": {
@@ -112,7 +112,7 @@
   "hu": "Nem frissült"
  },
  "update.canceled": {
-  "en": "\"%{version} wasn't installed: the installer stopped before installing (for example, the Windows approval prompt was declined). Arke stays on this version.\"",
+  "en": "%{version} wasn't installed: the installer stopped before installing (for example, the Windows approval prompt was declined). Arke stays on this version.",
   "hu": "A(z) %{version} nem települt: a telepítő a telepítés előtt leállt (például elutasították a Windows jóváhagyási kérését). Az Arke ezen a verzión marad."
  },
  "update.retry": {
@@ -124,19 +124,19 @@
   "hu": "Nem sikerült ellenőrizni"
  },
  "update.managed": {
-  "en": "\"Updates come through %{manager}. Run `%{command}` to update.\"",
+  "en": "Updates come through %{manager}. Run `%{command}` to update.",
   "hu": "A frissítések a(z) %{manager} kezelőn keresztül érkeznek. A frissítéshez futtassa: `%{command}`."
  },
  "update.repository": {
-  "en": "\"%{manager} sees new versions of Arke once Arke's package repository is added.\"",
+  "en": "%{manager} sees new versions of Arke once Arke's package repository is added.",
   "hu": "A(z) %{manager} azután látja az Arke új verzióit, hogy hozzáadja az Arke csomagtárolóját."
  },
  "update.repository_how": {
-  "en": "\"How to add it\"",
+  "en": "How to add it",
   "hu": "Hozzáadás módja"
  },
  "update.no_source": {
-  "en": "\"This build has no update source\"",
+  "en": "This build has no update source",
   "hu": "Ennek a kiadásnak nincs frissítési forrása"
  },
  "update.bad_hash": {
@@ -156,11 +156,11 @@
   "hu": "Csak frissítésekhez. Üresen közvetlenül a GitHubot használja"
  },
  "update.route_placeholder": {
-  "en": "\"https://mirror/ or host:port\"",
+  "en": "https://mirror/ or host:port",
   "hu": "https://tükör/ vagy gép:port"
  },
  "update.route_not_https": {
-  "en": "\"Use an https:// address, or a proxy as host:port\"",
+  "en": "Use an https:// address, or a proxy as host:port",
   "hu": "Adjon meg egy https:// címet vagy egy proxyt gép:port alakban"
  },
  "update.route_socks": {
@@ -168,19 +168,19 @@
   "hu": "A SOCKS nem támogatott. Használja a proxy HTTP- vagy vegyes portját"
  },
  "update.route_bad": {
-  "en": "\"Not an https:// address or a host:port\"",
+  "en": "Not an https:// address or a host:port",
   "hu": "Nem https:// cím és nem gép:port"
  },
  "update.route_used": {
-  "en": "\"Last update request went through %{host}\"",
+  "en": "Last update request went through %{host}",
   "hu": "Az utolsó frissítési kérés ezen keresztül ment: %{host}"
  },
  "update.route_fell_back": {
-  "en": "\"%{host} didn't work (%{error}), so GitHub was used directly\"",
+  "en": "%{host} didn't work (%{error}), so GitHub was used directly",
   "hu": "A(z) %{host} nem működött (%{error}), ezért közvetlenül a GitHub lett használva"
  },
  "update.cannot_replace": {
-  "en": "\"couldn't replace arke.exe (%{error}); download it from the release page instead\"",
+  "en": "couldn't replace arke.exe (%{error}); download it from the release page instead",
   "hu": "nem sikerült lecserélni az arke.exe fájlt (%{error}); töltse le inkább a kiadási oldalról"
  },
  "update.badge": {
@@ -188,327 +188,327 @@
   "hu": "Frissítés"
  },
  "update.notice_body": {
-  "en": "\"Nothing changes until you choose to update; the new version starts when Arke restarts\"",
+  "en": "Nothing changes until you choose to update; the new version starts when Arke restarts",
   "hu": "Semmi sem változik, amíg nem frissít; az új verzió az Arke újraindításakor indul el"
  },
  "whats_new.title": {
-  "en": "\"What's new\"",
+  "en": "What's new",
   "hu": "Újdonságok"
  },
  "whats_new.link": {
-  "en": "\"What's new in this version\"",
+  "en": "What's new in this version",
   "hu": "A verzió újdonságai"
  },
  "whats_new.auto": {
-  "en": "\"Show what's new after updating\"",
+  "en": "Show what's new after updating",
   "hu": "Újdonságok megjelenítése frissítés után"
  },
  "whats_new.auto_desc": {
-  "en": "\"After an update, opens a tab once if the new version has highlights; other updates only show a notice\"",
+  "en": "After an update, opens a tab once if the new version has highlights; other updates only show a notice",
   "hu": "Frissítés után egyszer megnyit egy lapot, ha az új verzióban vannak kiemelt újdonságok; a többi frissítésnél csak értesítés jelenik meg"
  },
  "whats_new.updated": {
-  "en": "\"Arke is now %{version}\"",
+  "en": "Arke is now %{version}",
   "hu": "Az Arke mostantól %{version}"
  },
  "whats_new.since": {
-  "en": "\"What changed since %{version}\"",
+  "en": "What changed since %{version}",
   "hu": "Változások a(z) %{version} óta"
  },
  "whats_new.not_installed": {
-  "en": "\"Not installed yet. The notes come from the release page, in English\"",
+  "en": "Not installed yet. The notes come from the release page, in English",
   "hu": "Még nincs telepítve. A jegyzetek a kiadási oldalról származnak, angolul"
  },
  "whats_new.not_installed_tag": {
-  "en": "\"Available\"",
+  "en": "Available",
   "hu": "Elérhető"
  },
  "whats_new.testing": {
-  "en": "\"In testing\"",
+  "en": "In testing",
   "hu": "Tesztelés alatt"
  },
  "whats_new.no_notes": {
-  "en": "\"No notes for this version\"",
+  "en": "No notes for this version",
   "hu": "Ehhez a verzióhoz nincsenek jegyzetek"
  },
  "whats_new.reopen": {
-  "en": "\"You can open this page again from Settings › About and updates\"",
+  "en": "You can open this page again from Settings › About and updates",
   "hu": "Ezt az oldalt újra megnyithatja itt: Beállítások › Névjegy és frissítések"
  },
  "whats_new.changelog": {
-  "en": "\"Full changelog\"",
+  "en": "Full changelog",
   "hu": "Teljes változásnapló"
  },
  "whats_new.star": {
-  "en": "\"If Arke is useful to you, a ⭐ on GitHub helps other people find it.\"",
+  "en": "If Arke is useful to you, a ⭐ on GitHub helps other people find it.",
   "hu": "Ha hasznosnak találja az Arkét, egy ⭐ a GitHubon segít, hogy mások is rátaláljanak."
  },
  "whats_new.others": {
-  "en": "\"Other new features and fixes\"",
+  "en": "Other new features and fixes",
   "hu": "További új funkciók és javítások"
  },
  "whats_new.group_count": {
-  "en": "\"%{heading} %{count}\"",
+  "en": "%{heading} %{count}",
   "hu": "%{heading} %{count}"
  },
  "whats_new.notice_title": {
-  "en": "\"Updated to %{version}\"",
+  "en": "Updated to %{version}",
   "hu": "Frissítve erre: %{version}"
  },
  "whats_new.notice_open": {
-  "en": "\"See what changed\"",
+  "en": "See what changed",
   "hu": "Változások megtekintése"
  },
  "welcome.later_hint": {
-  "en": "\"You can change these later in Settings › General and Settings › Integration\"",
+  "en": "You can change these later in Settings › General and Settings › Integration",
   "hu": "Ezeket később módosíthatja itt: Beállítások › Általános és Beállítások › Integráció"
  },
  "onboarding.welcome": {
-  "en": "\"Welcome to Arke\"",
+  "en": "Welcome to Arke",
   "hu": "Üdvözli az Arke"
  },
  "onboarding.source_title": {
-  "en": "\"Where are you coming from?\"",
+  "en": "Where are you coming from?",
   "hu": "Mit használt eddig?"
  },
  "onboarding.source_desc": {
-  "en": "\"Arke can work the way you're used to. Everything can be changed later in Settings.\"",
+  "en": "Arke can work the way you're used to. Everything can be changed later in Settings.",
   "hu": "Az Arke működhet úgy, ahogy megszokta. Később bármit módosíthat a Beállításokban."
  },
  "onboarding.from_explorer": {
-  "en": "\"Windows File Explorer\"",
+  "en": "Windows File Explorer",
   "hu": "Windows Fájlkezelő"
  },
  "onboarding.changes": {
-  "en": "\"Get started changes:\"",
+  "en": "Get started changes:",
   "hu": "A Kezdés ezeket módosítja:"
  },
  "onboarding.no_changes": {
-  "en": "\"Arke already works this way.\"",
+  "en": "Arke already works this way.",
   "hu": "Az Arke már így működik."
  },
  "onboarding.column": {
-  "en": "\"%{name} column\"",
+  "en": "%{name} column",
   "hu": "%{name} oszlop"
  },
  "onboarding.on": {
-  "en": "\"On\"",
+  "en": "On",
   "hu": "Be"
  },
  "onboarding.off": {
-  "en": "\"Off\"",
+  "en": "Off",
   "hu": "Ki"
  },
  "onboarding.look_title": {
-  "en": "\"Pick a look\"",
+  "en": "Pick a look",
   "hu": "Válasszon megjelenést"
  },
  "onboarding.look_desc": {
-  "en": "\"Changes show right away.\"",
+  "en": "Changes show right away.",
   "hu": "A változások azonnal látszanak."
  },
  "onboarding.connect_title": {
-  "en": "\"Open folders in Arke?\"",
+  "en": "Open folders in Arke?",
   "hu": "Mappák megnyitása az Arkében?"
  },
  "onboarding.connect_desc": {
-  "en": "\"Choose how much of File Explorer's work Arke takes on.\"",
+  "en": "Choose how much of File Explorer's work Arke takes on.",
   "hu": "Válassza ki, mennyit vegyen át az Arke a Fájlkezelő feladataiból."
  },
  "onboarding.takeover_off": {
-  "en": "\"Keep File Explorer\"",
+  "en": "Keep File Explorer",
   "hu": "A Fájlkezelő megtartása"
  },
  "onboarding.takeover_off_linux": {
-  "en": "\"Keep the current file manager\"",
+  "en": "Keep the current file manager",
   "hu": "A jelenlegi fájlkezelő megtartása"
  },
  "onboarding.takeover_off_desc": {
-  "en": "\"Arke opens only when you start it\"",
+  "en": "Arke opens only when you start it",
   "hu": "Az Arke csak akkor nyílik meg, ha elindítja"
  },
  "onboarding.takeover_folders_desc": {
-  "en": "\"Folders from other apps open in Arke\"",
+  "en": "Folders from other apps open in Arke",
   "hu": "A más alkalmazásokból megnyitott mappák az Arkében nyílnak meg"
  },
  "onboarding.takeover_all": {
-  "en": "\"Also Win+E\"",
+  "en": "Also Win+E",
   "hu": "A Win+E is"
  },
  "onboarding.takeover_all_desc": {
-  "en": "\"Win+E and the File Explorer icon open Arke too\"",
+  "en": "Win+E and the File Explorer icon open Arke too",
   "hu": "A Win+E és a Fájlkezelő ikonja is az Arkét nyitja meg"
  },
  "onboarding.registry_note": {
-  "en": "\"Arke registers itself for your account only, under HKEY_CURRENT_USER\\\\Software\\\\Classes. Turning it off puts back exactly what was there.\"",
+  "en": "Arke registers itself for your account only, under HKEY_CURRENT_USER\\Software\\Classes. Turning it off puts back exactly what was there.",
   "hu": "Az Arke csak az Ön fiókjához regisztrálja magát, a HKEY_CURRENT_USER\\Software\\Classes alatt. Kikapcsoláskor pontosan az áll vissza, ami ott volt."
  },
  "onboarding.registry_none": {
-  "en": "\"Nothing changes in Windows.\"",
+  "en": "Nothing changes in Windows.",
   "hu": "A Windowsban semmi sem változik."
  },
  "onboarding.background_needed": {
-  "en": "\"Needed to open folders in Arke\"",
+  "en": "Needed to open folders in Arke",
   "hu": "Szükséges a mappák Arkében való megnyitásához"
  },
  "onboarding.pins_title": {
-  "en": "\"Bring your Quick access folders\"",
+  "en": "Bring your Quick access folders",
   "hu": "Gyorselérési mappák átvétele"
  },
  "onboarding.pins_desc": {
-  "en": "\"Folders pinned in File Explorer, added to your favorites. File Explorer stays as it is.\"",
+  "en": "Folders pinned in File Explorer, added to your favorites. File Explorer stays as it is.",
   "hu": "A Fájlkezelőben rögzített mappák bekerülnek a kedvencei közé. A Fájlkezelő változatlan marad."
  },
  "onboarding.pins_reading": {
-  "en": "\"Reading Quick access…\"",
+  "en": "Reading Quick access…",
   "hu": "Gyorselérés beolvasása…"
  },
  "onboarding.pins_failed": {
-  "en": "\"File Explorer's Quick access couldn't be read.\"",
+  "en": "File Explorer's Quick access couldn't be read.",
   "hu": "A Fájlkezelő gyorselérési listája nem olvasható be."
  },
  "onboarding.pins_title_linux": {
-  "en": "\"Bring your bookmarked folders\"",
+  "en": "Bring your bookmarked folders",
   "hu": "Könyvjelzőzött mappák átvétele"
  },
  "onboarding.pins_desc_linux": {
-  "en": "\"Folders bookmarked in your file manager, added to your favorites. The file manager stays as it is.\"",
+  "en": "Folders bookmarked in your file manager, added to your favorites. The file manager stays as it is.",
   "hu": "A fájlkezelőben könyvjelzővel ellátott mappák bekerülnek a kedvencei közé. A fájlkezelő változatlan marad."
  },
  "onboarding.pins_reading_linux": {
-  "en": "\"Reading bookmarks…\"",
+  "en": "Reading bookmarks…",
   "hu": "Könyvjelzők beolvasása…"
  },
  "onboarding.pins_failed_linux": {
-  "en": "\"The file manager's bookmarks couldn't be read.\"",
+  "en": "The file manager's bookmarks couldn't be read.",
   "hu": "A fájlkezelő könyvjelzői nem olvashatók be."
  },
  "onboarding.pins_none": {
-  "en": "\"Everything pinned there is already in your favorites.\"",
+  "en": "Everything pinned there is already in your favorites.",
   "hu": "Minden ott rögzített mappa már a kedvencei között van."
  },
  "onboarding.whats_new_title": {
-  "en": "\"New: the welcome page\"",
+  "en": "New: the welcome page",
   "hu": "Új: az üdvözlőoldal"
  },
  "onboarding.whats_new_body": {
-  "en": "\"Tell Arke which file manager you used before, pick a look and where the tabs go, and choose whether Arke opens your folders.\"",
+  "en": "Tell Arke which file manager you used before, pick a look and where the tabs go, and choose whether Arke opens your folders.",
   "hu": "Mondja meg az Arkének, melyik fájlkezelőt használta eddig, válasszon megjelenést és helyet a lapoknak, és döntse el, hogy az Arke nyissa-e meg a mappáit."
  },
  "onboarding.whats_new_open": {
-  "en": "\"Open the welcome page\"",
+  "en": "Open the welcome page",
   "hu": "Üdvözlőoldal megnyitása"
  },
  "onboarding.settings_title": {
-  "en": "\"Welcome page\"",
+  "en": "Welcome page",
   "hu": "Üdvözlőoldal"
  },
  "onboarding.settings_desc": {
-  "en": "\"Where you're coming from, the look, and how Arke opens folders\"",
+  "en": "Where you're coming from, the look, and how Arke opens folders",
   "hu": "Mit használt eddig, a megjelenés, és hogyan nyitja meg az Arke a mappákat"
  },
  "onboarding.settings_open": {
-  "en": "\"Reopen\"",
+  "en": "Reopen",
   "hu": "Újbóli megnyitás"
  },
  "welcome.lead": {
-  "en": "\"Already set the way most people like it: press Get started. You can change any of it later in Settings.\"",
+  "en": "Already set the way most people like it: press Get started. You can change any of it later in Settings.",
   "hu": "Már úgy van beállítva, ahogy a legtöbben szeretik: nyomja meg a Kezdés gombot. Később bármit módosíthat a Beállításokban."
  },
  "welcome.start": {
-  "en": "\"Get started\"",
+  "en": "Get started",
   "hu": "Kezdés"
  },
  "welcome.customize": {
-  "en": "\"Customize\"",
+  "en": "Customize",
   "hu": "Testreszabás"
  },
  "welcome.sum_source": {
-  "en": "\"Coming from\"",
+  "en": "Coming from",
   "hu": "Előző program"
  },
  "welcome.sum_look": {
-  "en": "\"Look\"",
+  "en": "Look",
   "hu": "Megjelenés"
  },
  "welcome.sum_connect": {
-  "en": "\"Opening folders\"",
+  "en": "Opening folders",
   "hu": "Mappák megnyitása"
  },
  "welcome.sum_pins": {
-  "en": "\"Quick access\"",
+  "en": "Quick access",
   "hu": "Gyorselérés"
  },
  "welcome.source_arke": {
-  "en": "\"Arke as it is\"",
+  "en": "Arke as it is",
   "hu": "Az Arke változatlanul"
  },
  "welcome.source_keep": {
-  "en": "\"Arke's settings stay as they are.\"",
+  "en": "Arke's settings stay as they are.",
   "hu": "Az Arke beállításai változatlanok maradnak."
  },
  "welcome.source_sub_one": {
-  "en": "\"1 setting is set the way it works there\"",
+  "en": "1 setting is set the way it works there",
   "hu": "1 beállítás az ott megszokott módon lesz beállítva"
  },
  "welcome.source_sub_other": {
-  "en": "\"%{count} settings are set the way it works there\"",
+  "en": "%{count} settings are set the way it works there",
   "hu": "%{count} beállítás az ott megszokott módon lesz beállítva"
  },
  "welcome.pins_nothing": {
-  "en": "\"No folders to bring in\"",
+  "en": "No folders to bring in",
   "hu": "Nincs átvehető mappa"
  },
  "welcome.pins_value_one": {
-  "en": "\"Bring 1 pinned folder to your favorites\"",
+  "en": "Bring 1 pinned folder to your favorites",
   "hu": "1 rögzített mappa átvétele a kedvencek közé"
  },
  "welcome.pins_value_other": {
-  "en": "\"Bring %{count} pinned folders to your favorites\"",
+  "en": "Bring %{count} pinned folders to your favorites",
   "hu": "%{count} rögzített mappa átvétele a kedvencek közé"
  },
  "welcome.pins_sub": {
-  "en": "\"%{names}. File Explorer stays as it is.\"",
+  "en": "%{names}. File Explorer stays as it is.",
   "hu": "%{names}. A Fájlkezelő változatlan marad."
  },
  "welcome.pins_sub_linux": {
-  "en": "\"%{names}. The file manager stays as it is.\"",
+  "en": "%{names}. The file manager stays as it is.",
   "hu": "%{names}. A fájlkezelő változatlan marad."
  },
  "welcome.sum_pins_linux": {
-  "en": "\"Bookmarks\"",
+  "en": "Bookmarks",
   "hu": "Könyvjelzők"
  },
  "welcome.will_title": {
-  "en": "\"Get started will:\"",
+  "en": "Get started will:",
   "hu": "A Kezdés a következőket teszi:"
  },
  "welcome.will_nothing": {
-  "en": "\"Get started changes nothing: every setting stays as it is.\"",
+  "en": "Get started changes nothing: every setting stays as it is.",
   "hu": "A Kezdés semmit sem módosít: minden beállítás változatlan marad."
  },
  "welcome.will_preset_one": {
-  "en": "\"Set 1 setting the way %{program} works\"",
+  "en": "Set 1 setting the way %{program} works",
   "hu": "1 beállítást a(z) %{program} működéséhez igazít"
  },
  "welcome.will_preset_other": {
-  "en": "\"Set %{count} settings the way %{program} works\"",
+  "en": "Set %{count} settings the way %{program} works",
   "hu": "%{count} beállítást a(z) %{program} működéséhez igazít"
  },
  "welcome.will_setting": {
-  "en": "\"%{name}: %{value}\"",
+  "en": "%{name}: %{value}",
   "hu": "%{name}: %{value}"
  },
  "welcome.will_pins_one": {
-  "en": "\"Add 1 folder to your favorites\"",
+  "en": "Add 1 folder to your favorites",
   "hu": "1 mappát hozzáad a kedvencekhez"
  },
  "welcome.will_pins_other": {
-  "en": "\"Add %{count} folders to your favorites\"",
+  "en": "Add %{count} folders to your favorites",
   "hu": "%{count} mappát hozzáad a kedvencekhez"
  },
  "welcome.tip": {
-  "en": "\"You can open the welcome page again in Settings › About and updates.\"",
+  "en": "You can open the welcome page again in Settings › About and updates.",
   "hu": "Az üdvözlőoldalt újra megnyithatja itt: Beállítások › Névjegy és frissítések."
  }
 }

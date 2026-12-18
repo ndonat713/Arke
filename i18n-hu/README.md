@@ -1,36 +1,40 @@
 # Magyar fordítás (hu) – tároló és visszaállítás
 
-Ez a mappa őrzi az Arke magyar fordítását a `crates/app/locales/*.yml` fájloktól külön,
-hogy egy repó-frissítés (pl. upstream pull, ami felülírja a nyelvi fájlokat) után
-gyorsan vissza lehessen állítani és ki lehessen egészíteni.
+Ez a mappa őrzi az Arke magyar fordítását a nyelvi fájloktól (`crates/*/locales/*.yml`) külön,
+hogy a gazda repó (Koimsurai/Arke) frissítéseinek behúzása után gyorsan vissza lehessen állítani
+és ki lehessen egészíteni.
 
 ## Tartalom
 
-- `hu/*.json` – a magyar szövegek nyelvi fájlonként. Minden kulcsnál ott van a fordításkori
-  angol szöveg is (`en`), így látszik, ha az angol azóta megváltozott.
+- `hu/*.json` – a magyar szövegek nyelvi fájlonként (`app` mappa fájljai, `core.yml`,
+  `remote.yml`). Minden kulcsnál ott a fordításkori angol szöveg is (`en`), így látszik, ha az
+  angol azóta megváltozott.
 - `hu_tool.py` – a karbantartó eszköz (csak szabványos Python 3 kell hozzá).
-- `code.patch` – a kódmódosítások, amelyek a magyart választhatóvá teszik
-  (`Language::Hu`, nyelvválasztó, rendszernyelv-felismerés `hu-*` esetén, tesztek nyelvlistái).
+
+A magyar nyelvet az `apply` a kódba is felveszi, ha hiányzik: egy bejegyzés a
+`crates/lang/src/lib.rs` nyelvlistájában (`Magyar`, `hu-*` rendszernyelv, betű a feliratban,
+`_one`/`_other` alakok) és a `hu` a `.typos.toml` szabályában. Minden más (a nyelvválasztó, a
+rendszernyelv-felismerés, a tesztek) ebből a listából dolgozik.
 
 ## Frissítés után
 
-A repó gyökeréből:
+1. Merge-ütközésnél a nyelvi fájloknál, a `crates/lang/src/lib.rs`-nél és a `.typos.toml`-nál
+   a gazda repó (upstream) változatát kell elfogadni; a magyart a script teszi vissza.
+2. A repó gyökeréből:
 
 ```
 python i18n-hu/hu_tool.py status    # mi új, mi változott angolul, mi szűnt meg
-python i18n-hu/hu_tool.py apply     # magyar szövegek visszaírása a yml-ekbe
-git apply --3way i18n-hu/code.patch # ha a kódmódosítások elvesztek
+python i18n-hu/hu_tool.py apply     # a magyar visszaírása + a nyelv felvétele a kódba
 ```
 
-Az `apply` többször is futtatható: a meglévő `hu:` sorokat lecseréli, és ha hiányzik,
-visszaveszi a `settings.language_hu` („Magyar”) kulcsot is.
+Az `apply` többször is futtatható: a meglévő `hu:` sorokat lecseréli.
 
 ## Új vagy megváltozott szövegek fordítása
 
 ```
-python i18n-hu/hu_tool.py todo      # todo.json: az új / megváltozott szövegek
-#   töltsd ki a "hu" mezőket (megváltozottnál a régi fordítás is ott van: hu_old)
-python i18n-hu/hu_tool.py import    # beolvasás a tárolóba
+python i18n-hu/hu_tool.py todo      # i18n-hu/todo.tsv
+#   a 2. oszlopot töltsd ki (kulcs<TAB>MAGYAR<TAB>angol<TAB>régi magyar); ⏎ = sortörés
+python i18n-hu/hu_tool.py import    # beolvasás a tárolóba (ellenőrzéssel)
 python i18n-hu/hu_tool.py apply     # beírás a yml-ekbe
 ```
 
@@ -40,6 +44,8 @@ Ha közvetlenül a yml-ekben javítottál magyar szöveget, mentsd vissza a tár
 python i18n-hu/hu_tool.py extract
 ```
 
+Ellenőrzés: `cargo xtask i18n check`, majd `cargo nextest run --workspace`.
+
 ## Fordítási szabályok
 
 - Windows-szóhasználat: Lomtár, Fájlkezelő, Ez a gép, Társítás, Tulajdonságok, Parancsikon,
@@ -47,8 +53,9 @@ python i18n-hu/hu_tool.py extract
   Linuxon (`*_trash` kulcsok): Kuka.
 - Szám után egyes szám („2 fájl”), ezért a `_one` és `_other` többnyire azonos.
 - Idézőjel: „…”; dátum: `2024. 12. 18.`; hónapnevek kisbetűvel.
-- A `%{…}` helykitöltők pontosan maradjanak meg; toldalékot ne tegyünk utánuk,
-  inkább átfogalmazás vagy „a(z)”.
+- A `%{…}` helykitöltők pontosan maradjanak meg (ugyanazok, mint az angolban); toldalékot ne
+  tegyünk utánuk, inkább átfogalmazás vagy „a(z)”.
+- Ahol az angol szövegben nincs pont a végén, a magyarban se legyen (a dátumformák kivételek).
 - Elválasztó kulcsok (`ops.list_separator`, `ops.separator`, `fail.sentence_gap`,
   `confirm.gap`, `settings.reset_names_separator`): a szóközök számítanak.
 - `access.*` (menük gyorsbillentyűi): a betűnek benne kell lennie a saját magyar feliratában,

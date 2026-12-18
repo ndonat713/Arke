@@ -1,0 +1,410 @@
+{
+ "type.folder": {
+  "en": "Folder",
+  "hu": "Fájlmappa"
+ },
+ "type.folder_link": {
+  "en": "Folder shortcut",
+  "hu": "Mappa parancsikonja"
+ },
+ "type.file": {
+  "en": "File",
+  "hu": "Fájl"
+ },
+ "type.ext_file": {
+  "en": "%{ext} File",
+  "hu": "%{ext} fájl"
+ },
+ "type.text": {
+  "en": "Text Document",
+  "hu": "Szöveges dokumentum"
+ },
+ "type.markdown": {
+  "en": "Markdown Document",
+  "hu": "Markdown-dokumentum"
+ },
+ "type.exe": {
+  "en": "Application",
+  "hu": "Alkalmazás"
+ },
+ "type.msi": {
+  "en": "Windows Installer",
+  "hu": "Windows Installer-csomag"
+ },
+ "type.dll": {
+  "en": "Application Extension",
+  "hu": "Alkalmazásbővítmény"
+ },
+ "type.lnk": {
+  "en": "Shortcut",
+  "hu": "Parancsikon"
+ },
+ "type.url": {
+  "en": "Internet Shortcut",
+  "hu": "Internetes parancsikon"
+ },
+ "type.batch": {
+  "en": "Batch File",
+  "hu": "Kötegfájl"
+ },
+ "type.ps1": {
+  "en": "PowerShell Script",
+  "hu": "PowerShell-parancsfájl"
+ },
+ "type.zip": {
+  "en": "ZIP Archive",
+  "hu": "ZIP-archívum"
+ },
+ "type.7z": {
+  "en": "7-Zip Archive",
+  "hu": "7-Zip-archívum"
+ },
+ "type.rar": {
+  "en": "RAR Archive",
+  "hu": "RAR-archívum"
+ },
+ "type.jpeg": {
+  "en": "JPEG Image",
+  "hu": "JPEG-kép"
+ },
+ "type.png": {
+  "en": "PNG Image",
+  "hu": "PNG-kép"
+ },
+ "type.gif": {
+  "en": "GIF Image",
+  "hu": "GIF-kép"
+ },
+ "type.webp": {
+  "en": "WebP Image",
+  "hu": "WebP-kép"
+ },
+ "type.svg": {
+  "en": "SVG Image",
+  "hu": "SVG-kép"
+ },
+ "type.ico": {
+  "en": "Icon",
+  "hu": "Ikon"
+ },
+ "type.mp3": {
+  "en": "MP3 Audio",
+  "hu": "MP3-hang"
+ },
+ "type.wav": {
+  "en": "WAV Audio",
+  "hu": "WAV-hang"
+ },
+ "type.flac": {
+  "en": "FLAC Audio",
+  "hu": "FLAC-hang"
+ },
+ "type.mp4": {
+  "en": "MP4 Video",
+  "hu": "MP4-videó"
+ },
+ "type.mkv": {
+  "en": "MKV Video",
+  "hu": "MKV-videó"
+ },
+ "type.mov": {
+  "en": "QuickTime Video",
+  "hu": "QuickTime-videó"
+ },
+ "type.pdf": {
+  "en": "PDF Document",
+  "hu": "PDF-dokumentum"
+ },
+ "type.word": {
+  "en": "Word Document",
+  "hu": "Word-dokumentum"
+ },
+ "type.excel": {
+  "en": "Excel Spreadsheet",
+  "hu": "Excel-munkafüzet"
+ },
+ "type.powerpoint": {
+  "en": "PowerPoint Presentation",
+  "hu": "PowerPoint-bemutató"
+ },
+ "type.csv": {
+  "en": "CSV File",
+  "hu": "CSV-fájl"
+ },
+ "type.json": {
+  "en": "JSON File",
+  "hu": "JSON-fájl"
+ },
+ "type.xml": {
+  "en": "XML File",
+  "hu": "XML-fájl"
+ },
+ "type.html": {
+  "en": "HTML Document",
+  "hu": "HTML-dokumentum"
+ },
+ "type.rust": {
+  "en": "Rust Source",
+  "hu": "Rust-forrásfájl"
+ },
+ "type.python": {
+  "en": "Python Source",
+  "hu": "Python-forrásfájl"
+ },
+ "type.javascript": {
+  "en": "JavaScript File",
+  "hu": "JavaScript-fájl"
+ },
+ "type.typescript": {
+  "en": "TypeScript File",
+  "hu": "TypeScript-fájl"
+ },
+ "type.toml": {
+  "en": "TOML File",
+  "hu": "TOML-fájl"
+ },
+ "type.yaml": {
+  "en": "YAML File",
+  "hu": "YAML-fájl"
+ },
+ "type.iso": {
+  "en": "Disc Image",
+  "hu": "Lemezkép"
+ },
+ "name.empty": {
+  "en": "The name can't be empty",
+  "hu": "A név nem lehet üres"
+ },
+ "name.bad_chars": {
+  "en": "A name can't contain any of these characters: \\ / : * ? \" < > |",
+  "hu": "A név nem tartalmazhatja a következő karakterek egyikét sem: \\ / : * ? \" < > |"
+ },
+ "name.trailing": {
+  "en": "A name can't end with a period or a space",
+  "hu": "A név nem végződhet ponttal vagy szóközzel"
+ },
+ "name.too_long": {
+  "en": "The name is too long",
+  "hu": "A név túl hosszú"
+ },
+ "name.reserved": {
+  "en": "This name is reserved by Windows",
+  "hu": "Ezt a nevet a Windows foglalja le"
+ },
+ "io.internal": {
+  "en": "Internal error (logged); please report it",
+  "hu": "Belső hiba (naplózva); kérjük, jelentse"
+ },
+ "io.not_found": {
+  "en": "This location can't be found",
+  "hu": "Ez a hely nem található"
+ },
+ "io.denied": {
+  "en": "Access denied",
+  "hu": "Hozzáférés megtagadva"
+ },
+ "io.not_dir": {
+  "en": "This isn't a folder",
+  "hu": "Ez nem mappa"
+ },
+ "io.too_large": {
+  "en": "The file is too large",
+  "hu": "A fájl túl nagy"
+ },
+ "io.not_in_archive": {
+  "en": "Not available inside an archive",
+  "hu": "Archívumon belül nem érhető el"
+ },
+ "archive.folder_fallback": {
+  "en": "Extracted",
+  "hu": "Kibontva"
+ },
+ "archive.exists": {
+  "en": "%{path} already exists",
+  "hu": "%{path} már létezik"
+ },
+ "archive.zip_failed": {
+  "en": "Couldn't create the zip file: %{error}",
+  "hu": "Nem sikerült létrehozni a zip-fájlt: %{error}"
+ },
+ "archive.create_failed": {
+  "en": "Couldn't create %{path}: %{error}",
+  "hu": "Nem sikerült létrehozni: %{path}: %{error}"
+ },
+ "archive.open_failed": {
+  "en": "Couldn't open the archive: %{error}",
+  "hu": "Nem sikerült megnyitni az archívumot: %{error}"
+ },
+ "archive.write_failed": {
+  "en": "Couldn't write %{path}: %{error}",
+  "hu": "Nem sikerült írni: %{path}: %{error}"
+ },
+ "archive.read_failed": {
+  "en": "Couldn't read the archive (%{name}): %{error}",
+  "hu": "Nem sikerült olvasni az archívumot (%{name}): %{error}"
+ },
+ "archive.not_zip": {
+  "en": "Not a valid zip file: %{error}",
+  "hu": "Érvénytelen zip-fájl: %{error}"
+ },
+ "archive.not_tar": {
+  "en": "Not a valid tar file: %{error}",
+  "hu": "Érvénytelen tar-fájl: %{error}"
+ },
+ "archive.corrupt": {
+  "en": "The archive is damaged: %{error}",
+  "hu": "Az archívum sérült: %{error}"
+ },
+ "archive.not_format": {
+  "en": "Not a valid %{format} file: %{error}",
+  "hu": "Érvénytelen %{format}-fájl: %{error}"
+ },
+ "archive.encrypted": {
+  "en": "This archive is password-protected",
+  "hu": "Ez az archívum jelszóval védett"
+ },
+ "archive.wrong_password": {
+  "en": "The password is incorrect",
+  "hu": "A jelszó hibás"
+ },
+ "archive.unsupported_method": {
+  "en": "Compressed with %{method}, which Arke can't read",
+  "hu": "Tömörítési módszer: %{method}; ezt az Arke nem tudja olvasni"
+ },
+ "archive.system_missing": {
+  "en": "Opening %{format} files needs Windows 11 version 23H2 or later",
+  "hu": "A(z) %{format} fájlok megnyitásához Windows 11 23H2 vagy újabb verzió szükséges"
+ },
+ "archive.system_unsupported": {
+  "en": "This version of Windows can't read this %{format} file (%{error}). The file may be damaged, or it may need Windows 11 version 23H2 or later.",
+  "hu": "Ez a Windows-verzió nem tudja olvasni ezt a(z) %{format} fájlt (%{error}). Lehet, hogy a fájl sérült, vagy Windows 11 23H2 vagy újabb verzió kell hozzá."
+ },
+ "archive.system_names": {
+  "en": "This version of Windows can't handle some file names in this archive (characters outside the system language). Files before them were kept; Windows 11 version 23H2 or later can extract it all.",
+  "hu": "Ez a Windows-verzió nem tudja kezelni az archívum egyes fájlneveit (a rendszer nyelvén kívüli karakterek). Az előttük lévő fájlok megmaradtak; Windows 11 23H2 vagy újabb verzióval az egész kibontható."
+ },
+ "archive.tar_failed": {
+  "en": "Windows' tar.exe failed: %{error}",
+  "hu": "A Windows tar.exe programja hibát jelzett: %{error}"
+ },
+ "archive.run_failed": {
+  "en": "Couldn't run %{path}: %{error}",
+  "hu": "Nem sikerült futtatni: %{path}: %{error}"
+ },
+ "archive.needs_file": {
+  "en": "%{format} archives can only be read from a file on disk",
+  "hu": "A(z) %{format} archívumok csak lemezen lévő fájlból olvashatók"
+ },
+ "archive.missing_part": {
+  "en": "A part of this split archive is missing: %{name}",
+  "hu": "Hiányzik a darabolt archívum egyik része: %{name}"
+ },
+ "archive.changed": {
+  "en": "%{name} was changed after it was opened. Refresh and try again.",
+  "hu": "A(z) %{name} megnyitása óta megváltozott. Frissítsen, és próbálja újra."
+ },
+ "archive.not_there": {
+  "en": "%{name} isn't in the archive",
+  "hu": "A(z) %{name} nincs az archívumban"
+ },
+ "archive.declined": {
+  "en": "The archive's password is needed",
+  "hu": "Az archívum jelszava szükséges"
+ },
+ "archive.into_itself": {
+  "en": "%{name} can't be moved into itself",
+  "hu": "A(z) %{name} nem helyezhető át önmagába"
+ },
+ "archive.replace_failed": {
+  "en": "The zip file couldn't be replaced and is unchanged: %{error}",
+  "hu": "A zip-fájlt nem sikerült lecserélni, változatlan maradt: %{error}"
+ },
+ "archive.check_failed": {
+  "en": "The changed zip file didn't read back correctly, so the original was kept unchanged",
+  "hu": "A módosított zip-fájl visszaolvasása nem sikerült, ezért az eredeti változatlan maradt"
+ },
+ "archive.fixed_format": {
+  "en": "Only zip files can be changed. Items can still be copied out of this one.",
+  "hu": "Csak zip-fájlok módosíthatók. Ebből az elemek továbbra is kimásolhatók."
+ },
+ "archive.fixed_split": {
+  "en": "This zip file is split into several files, so it can't be changed",
+  "hu": "Ez a zip-fájl több részre van darabolva, ezért nem módosítható"
+ },
+ "archive.fixed_program": {
+  "en": "This zip file has something else in front of it, such as a program that unpacks it, so it can't be changed",
+  "hu": "Ez a zip-fájl előtt valami más is van, például egy kicsomagoló program, ezért nem módosítható"
+ },
+ "archive.fixed_signed": {
+  "en": "This zip file is signed, and changing it would break the signature",
+  "hu": "Ez a zip-fájl alá van írva, és a módosítása érvénytelenítené az aláírást"
+ },
+ "archive.fixed_unknown": {
+  "en": "This zip file has something in it that Arke doesn't know and could lose, so it can't be changed",
+  "hu": "Ebben a zip-fájlban olyasmi is van, amit az Arke nem ismer, és elveszhetne, ezért nem módosítható"
+ },
+ "archive.fixed_nested": {
+  "en": "This archive is inside another one, so it can't be changed. Items can still be copied out of it.",
+  "hu": "Ez az archívum egy másikban van, ezért nem módosítható. Az elemek továbbra is kimásolhatók belőle."
+ },
+ "archive.fixed_passwords": {
+  "en": "The files in this zip file are protected in different ways, so nothing can be added to it",
+  "hu": "A zip-fájlban lévő fájlok különböző módon vannak védve, ezért semmi sem adható hozzá"
+ },
+ "query.dm.today": {
+  "en": "today",
+  "hu": "ma"
+ },
+ "query.dm.yesterday": {
+  "en": "yesterday",
+  "hu": "tegnap"
+ },
+ "query.dm.thisweek": {
+  "en": "thisweek",
+  "hu": "ezahét,ezahet"
+ },
+ "query.dm.thismonth": {
+  "en": "thismonth",
+  "hu": "ezahónap,ezahonap"
+ },
+ "query.dm.thisyear": {
+  "en": "thisyear",
+  "hu": "ezazév,ezazev"
+ },
+ "io.net_not_found": {
+  "en": "Can't find the network path; check the server name and that the server is on",
+  "hu": "A hálózati elérési út nem található; ellenőrizze a kiszolgáló nevét, és hogy be van-e kapcsolva"
+ },
+ "io.net_offline": {
+  "en": "The server isn't responding; check your network or VPN connection",
+  "hu": "A kiszolgáló nem válaszol; ellenőrizze a hálózati vagy VPN-kapcsolatot"
+ },
+ "io.net_no_share": {
+  "en": "The server has no shared folder with this name",
+  "hu": "A kiszolgálón nincs ilyen nevű megosztott mappa"
+ },
+ "io.net_other_account": {
+  "en": "You're already connected to this server with a different account; disconnect it first",
+  "hu": "Már csatlakozik ehhez a kiszolgálóhoz egy másik fiókkal; előbb bontsa azt a kapcsolatot"
+ },
+ "io.net_login": {
+  "en": "You need to sign in to this server",
+  "hu": "Be kell jelentkeznie erre a kiszolgálóra"
+ },
+ "io.net_account": {
+  "en": "The server didn't accept your account (password expired, account locked, or restricted)",
+  "hu": "A kiszolgáló nem fogadta el a fiókját (lejárt jelszó, zárolt vagy korlátozott fiók)"
+ },
+ "io.net_denied": {
+  "en": "Access denied; you may need to sign in with another account",
+  "hu": "Hozzáférés megtagadva; lehet, hogy másik fiókkal kell bejelentkeznie"
+ },
+ "io.net_no_host": {
+  "en": "Can't find a server named %{server}",
+  "hu": "Nem található %{server} nevű kiszolgáló"
+ },
+ "io.net_down": {
+  "en": "Can't reach %{server} (it may be off, or the network or VPN is down)",
+  "hu": "A(z) %{server} nem érhető el (lehet, hogy ki van kapcsolva, vagy nem működik a hálózat vagy a VPN)"
+ }
+}

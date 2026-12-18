@@ -20,7 +20,7 @@
   "hu": "Téma"
  },
  "settings.theme_desc": {
-  "en": "\"Light, dark, or follow Windows\"",
+  "en": "Light, dark, or follow Windows",
   "hu": "Világos, sötét, vagy a Windowst követi"
  },
  "settings.theme_system": {
@@ -36,11 +36,11 @@
   "hu": "Sötét"
  },
  "settings.group_colors": {
-  "en": "\"Theme and color\"",
+  "en": "Theme and color",
   "hu": "Téma és szín"
  },
  "settings.group_details": {
-  "en": "\"Details view\"",
+  "en": "Details view",
   "hu": "Részletek nézet"
  },
  "settings.accent": {
@@ -48,7 +48,7 @@
   "hu": "Kiemelőszín"
  },
  "settings.accent_desc": {
-  "en": "\"Selection, focus and buttons\"",
+  "en": "Selection, focus and buttons",
   "hu": "Kijelölés, fókusz és gombok"
  },
  "settings.accent_windows": {
@@ -60,11 +60,11 @@
   "hu": "Egyéni"
  },
  "settings.tint": {
-  "en": "\"Background tint\"",
+  "en": "Background tint",
   "hu": "Háttérárnyalat"
  },
  "settings.tint_desc": {
-  "en": "\"Color of the sidebar and top bar\"",
+  "en": "Color of the sidebar and top bar",
   "hu": "Az oldalsáv és a felső sáv színe"
  },
  "tint.none": {
@@ -92,7 +92,7 @@
   "hu": "Sötét stílus"
  },
  "settings.dark_style_note": {
-  "en": "\"Used with Dark and System\"",
+  "en": "Used with Dark and System",
   "hu": "A Sötét és a Rendszer témánál használatos"
  },
  "settings.backdrop": {
@@ -100,15 +100,15 @@
   "hu": "Ablakháttér"
  },
  "settings.backdrop_desc": {
-  "en": "\"Sidebar and top bar\"",
+  "en": "Sidebar and top bar",
   "hu": "Oldalsáv és felső sáv"
  },
  "settings.material": {
-  "en": "\"Background material\"",
+  "en": "Background material",
   "hu": "Háttéranyag"
  },
  "settings.material_desc": {
-  "en": "\"Transparency of the sidebar and top bar\"",
+  "en": "Transparency of the sidebar and top bar",
   "hu": "Az oldalsáv és a felső sáv átlátszósága"
  },
  "material.mica": {
@@ -172,7 +172,7 @@
   "hu": "Betűtípus"
  },
  "settings.font_sample": {
-  "en": "\"Arke File Explorer Aa 123\"",
+  "en": "Arke File Explorer Aa 123",
   "hu": "Arke Fájlkezelő Aa 123"
  },
  "settings.font_default": {
@@ -184,7 +184,7 @@
   "hu": "Háttérkép"
  },
  "settings.background_desc": {
-  "en": "\"Shown behind the file list\"",
+  "en": "Shown behind the file list",
   "hu": "A fájllista mögött jelenik meg"
  },
  "settings.background_none": {
@@ -192,7 +192,7 @@
   "hu": "Nincs"
  },
  "settings.background_path": {
-  "en": "\"Paste an image path and press Enter\"",
+  "en": "Paste an image path and press Enter",
   "hu": "Illesszen be egy kép elérési útját, és nyomja meg az Entert"
  },
  "settings.background_clear": {
@@ -200,11 +200,11 @@
   "hu": "Törlés"
  },
  "settings.background_opacity": {
-  "en": "\"Opacity\"",
+  "en": "Opacity",
   "hu": "Átlátszatlanság"
  },
  "settings.browse": {
-  "en": "\"Browse…\"",
+  "en": "Browse…",
   "hu": "Tallózás…"
  },
  "settings.background_pick_title": {
@@ -216,15 +216,15 @@
   "hu": "Képek"
  },
  "settings.background_unreadable": {
-  "en": "\"Can't read this image\"",
+  "en": "Can't read this image",
   "hu": "Ez a kép nem olvasható"
  },
  "settings.background_preview": {
-  "en": "\"Preview on the left: the file list over the image at this opacity\"",
+  "en": "Preview on the left: the file list over the image at this opacity",
   "hu": "Előnézet a bal oldalon: a fájllista a kép fölött ezzel az átlátszatlansággal"
  },
  "settings.background_hint": {
-  "en": "\"You can also right-click an image › Set as Arke background\"",
+  "en": "You can also right-click an image › Set as Arke background",
   "hu": "Kattinthat jobb gombbal egy képre is › Beállítás az Arke háttereként"
  },
  "settings.checkboxes": {
@@ -232,11 +232,11 @@
   "hu": "Jelölőnégyzetek az elemeken"
  },
  "settings.checkboxes_desc": {
-  "en": "\"Select several items without holding Ctrl\"",
+  "en": "Select several items without holding Ctrl",
   "hu": "Több elem kijelölése a Ctrl nyomva tartása nélkül"
  },
  "settings.status_chip": {
-  "en": "\"Status bar under the list\"",
+  "en": "Status bar under the list",
   "hu": "Állapotsor a lista alatt"
  },
  "checks.select_all": {
@@ -244,19 +244,15 @@
   "hu": "Az összes kijelölése"
  },
  "settings.group_rows": {
-  "en": "\"Group items\"",
+  "en": "Group items",
   "hu": "Elemek csoportosítása"
  },
- "settings.group_rows_desc": {
-  "en": "\"By the sort column, such as Today, Yesterday, Last week\"",
-  "hu": "A rendezési oszlop szerint, például Ma, Tegnap, Múlt héten"
- },
  "settings.details_tree": {
-  "en": "\"Expand folders in the list\"",
+  "en": "Expand folders in the list",
   "hu": "Mappák kibontása a listában"
  },
  "settings.details_tree_desc": {
-  "en": "\"In Details view, the arrow next to a folder lists its contents right below it. → and ← expand and collapse\"",
+  "en": "In Details view, the arrow next to a folder lists its contents right below it. → and ← expand and collapse",
   "hu": "Részletek nézetben a mappa melletti nyíl közvetlenül alatta listázza a tartalmát. A → és a ← kibont és összecsuk"
  },
  "settings.context_menu": {
@@ -268,7 +264,7 @@
   "hu": "Rögzített Windows-parancsok"
  },
  "menupref.pinned_desc": {
-  "en": "\"In More options, click the pin next to a command or submenu to show it in the main menu\"",
+  "en": "In More options, click the pin next to a command or submenu to show it in the main menu",
   "hu": "A További lehetőségek alatt kattintson egy parancs vagy almenü melletti rögzítőre, hogy a főmenüben jelenjen meg"
  },
  "menupref.pinned_empty": {
@@ -276,7 +272,7 @@
   "hu": "Még nincs semmi rögzítve"
  },
  "menupref.intro": {
-  "en": "\"Drag to reorder, and turn off what you don't use. Open, cut, copy, paste, rename, delete and new are always shown.\"",
+  "en": "Drag to reorder, and turn off what you don't use. Open, cut, copy, paste, rename, delete and new are always shown.",
   "hu": "Húzással átrendezhet, és kikapcsolhatja, amit nem használ. A megnyitás, kivágás, másolás, beillesztés, átnevezés, törlés és az új mindig látható."
  },
  "menupref.preview": {
@@ -287,12 +283,76 @@
   "en": "Reset",
   "hu": "Visszaállítás"
  },
+ "menuorder.title": {
+  "en": "Customize menu order",
+  "hu": "Menüsorrend testreszabása"
+ },
+ "menuorder.edit": {
+  "en": "Edit…",
+  "hu": "Szerkesztés…"
+ },
+ "menuorder.hint": {
+  "en": "Drag items to reorder them; drag one into “Hidden items” to leave it out of the menu.",
+  "hu": "Húzással átrendezheti az elemeket; ha egyet a „Rejtett elemek” közé húz, kimarad a menüből."
+ },
+ "menuorder.hidden": {
+  "en": "Hidden items",
+  "hu": "Rejtett elemek"
+ },
+ "menuorder.always_shown": {
+  "en": "This one is always shown",
+  "hu": "Ez mindig látható"
+ },
+ "menuorder.shown": {
+  "en": "Shown in the menu again",
+  "hu": "Ismét látható a menüben"
+ },
+ "menuorder.add_line": {
+  "en": "Add separator",
+  "hu": "Elválasztó hozzáadása"
+ },
+ "menuorder.line": {
+  "en": "Separator",
+  "hu": "Elválasztó"
+ },
+ "menuorder.kind_file": {
+  "en": "When right-clicking a file",
+  "hu": "Jobb kattintás egy fájlra"
+ },
+ "menuorder.kind_folder": {
+  "en": "When right-clicking a folder",
+  "hu": "Jobb kattintás egy mappára"
+ },
+ "menuorder.kind_background": {
+  "en": "When right-clicking empty space",
+  "hu": "Jobb kattintás üres területre"
+ },
+ "menuorder.kind_several": {
+  "en": "When several items are selected",
+  "hu": "Több elem kijelölésekor"
+ },
+ "menuorder.kind_archive": {
+  "en": "When right-clicking inside an archive",
+  "hu": "Jobb kattintás egy archívumon belül"
+ },
+ "menuorder.kind_remote": {
+  "en": "When right-clicking on a server or phone",
+  "hu": "Jobb kattintás kiszolgálón vagy telefonon"
+ },
+ "menuorder.kind_search": {
+  "en": "When right-clicking a search result",
+  "hu": "Jobb kattintás egy keresési találatra"
+ },
+ "menuorder.kind_side": {
+  "en": "When right-clicking in the sidebar or on Home",
+  "hu": "Jobb kattintás az oldalsávon vagy a Kezdőlapon"
+ },
  "menupref.folders": {
   "en": "On folders",
   "hu": "Mappákon"
  },
  "menupref.tree": {
-  "en": "\"Details view, with “Expand folders in the list” on\"",
+  "en": "Details view, with “Expand folders in the list” on",
   "hu": "Részletek nézet, bekapcsolt „Mappák kibontása a listában” beállítással"
  },
  "menupref.images": {
@@ -304,11 +364,11 @@
   "hu": ".json fájlokon"
  },
  "menupref.blank": {
-  "en": "\"On empty space in a folder\"",
+  "en": "On empty space in a folder",
   "hu": "Üres területen egy mappában"
  },
  "menupref.more_note": {
-  "en": "\"The original Windows menu\"",
+  "en": "The original Windows menu",
   "hu": "Az eredeti Windows-menü"
  },
  "report.title": {
@@ -316,19 +376,19 @@
   "hu": "Hiba bejelentése vagy ötlet javaslása"
  },
  "report.desc": {
-  "en": "\"A problem report includes the version and recent log\"",
+  "en": "A problem report includes the version and recent log",
   "hu": "A hibajelentés tartalmazza a verziót és a legutóbbi naplót"
  },
  "report.what": {
-  "en": "\"Exactly this is copied or saved. Your account name, profile folder and server names are replaced; save it as a file to edit it before sending.\"",
+  "en": "Exactly this is copied or saved. Your account name, profile folder and server names are replaced; save it as a file to edit it before sending.",
   "hu": "Pontosan ez lesz másolva vagy mentve. A fiókneve, a profilmappája és a kiszolgálónevek le vannak cserélve; ha küldés előtt szerkesztené, mentse fájlként."
  },
  "report.what_cut": {
-  "en": "\"Exactly this is saved. It is longer than a GitHub issue can be, so copying leaves out the oldest log lines. Your account name, profile folder and server names are replaced; save it as a file to edit it before sending.\"",
+  "en": "Exactly this is saved. It is longer than a GitHub issue can be, so copying leaves out the oldest log lines. Your account name, profile folder and server names are replaced; save it as a file to edit it before sending.",
   "hu": "Pontosan ez lesz mentve. Hosszabb, mint amekkora egy GitHub-hibajegy lehet, ezért a másolás kihagyja a legrégebbi naplósorokat. A fiókneve, a profilmappája és a kiszolgálónevek le vannak cserélve; ha küldés előtt szerkesztené, mentse fájlként."
  },
  "report.paste_hint": {
-  "en": "\"The GitHub form gets only the most useful log lines. The complete report is on the clipboard: press Ctrl+V in the form's Log box to replace them. If it is too long, drag the saved file in.\"",
+  "en": "The GitHub form gets only the most useful log lines. The complete report is on the clipboard: press Ctrl+V in the form's Log box to replace them. If it is too long, drag the saved file in.",
   "hu": "A GitHub-űrlap csak a leghasznosabb naplósorokat kapja meg. A teljes jelentés a vágólapon van: az űrlap Log mezőjében nyomja meg a Ctrl+V billentyűket a cseréjükhöz. Ha túl hosszú, húzza be a mentett fájlt."
  },
  "report.github": {
@@ -352,11 +412,11 @@
   "hu": "Naplófájl megjelenítése"
  },
  "report.copied": {
-  "en": "\"Copied. Paste it into the GitHub issue.\"",
+  "en": "Copied. Paste it into the GitHub issue.",
   "hu": "Másolva. Illessze be a GitHub-hibajegybe."
  },
  "report.saved": {
-  "en": "\"Saved: %{path}\"",
+  "en": "Saved: %{path}",
   "hu": "Mentve: %{path}"
  },
  "report.file_stem": {
@@ -372,7 +432,7 @@
   "hu": "Beállítások"
  },
  "report.shell": {
-  "en": "\"Open folders in Arke and Win+E\"",
+  "en": "Open folders in Arke and Win+E",
   "hu": "Mappák megnyitása az Arkében és Win+E"
  },
  "report.security": {
@@ -412,7 +472,7 @@
   "hu": "Beállítások biztonsági mentése"
  },
  "backup.desc": {
-  "en": "\"Move your settings to another computer or restore them\"",
+  "en": "Move your settings to another computer or restore them",
   "hu": "Beállítások áthelyezése másik számítógépre vagy visszaállításuk"
  },
  "backup.summary": {
@@ -424,7 +484,7 @@
   "hu": "Exportálás"
  },
  "backup.export_desc": {
-  "en": "\"All settings and favorites, not open tabs\"",
+  "en": "All settings and favorites, not open tabs",
   "hu": "Minden beállítás és kedvenc, a nyitott lapok nélkül"
  },
  "backup.export": {
@@ -436,7 +496,7 @@
   "hu": "Importálás"
  },
  "backup.import_desc": {
-  "en": "\"Browse for a .json file or paste its path and press Enter. You can also right-click the file › Import as Arke settings\"",
+  "en": "Browse for a .json file or paste its path and press Enter. You can also right-click the file › Import as Arke settings",
   "hu": "Tallózzon egy .json fájlt, vagy illessze be az elérési útját, és nyomja meg az Entert. A fájlra jobb gombbal is kattinthat › Importálás Arke-beállításként"
  },
  "backup.pick_title": {
@@ -460,7 +520,7 @@
   "hu": "Arke-beállítások %{date}"
  },
  "backup.exported": {
-  "en": "\"Exported: %{path}\"",
+  "en": "Exported: %{path}",
   "hu": "Exportálva: %{path}"
  },
  "backup.reveal": {
@@ -476,7 +536,7 @@
   "hu": "Visszavonás"
  },
  "backup.undone": {
-  "en": "\"Restored the settings from before the import\"",
+  "en": "Restored the settings from before the import",
   "hu": "Az importálás előtti beállítások visszaállítva"
  },
  "backup.no_folder": {
@@ -484,11 +544,11 @@
   "hu": "A Letöltések mappa nem található"
  },
  "backup.export_failed": {
-  "en": "\"Couldn't export: %{error}\"",
+  "en": "Couldn't export: %{error}",
   "hu": "Nem sikerült exportálni: %{error}"
  },
  "backup.import_failed": {
-  "en": "\"Couldn't import “%{name}”: %{error}\"",
+  "en": "Couldn't import “%{name}”: %{error}",
   "hu": "Nem sikerült importálni: „%{name}”: %{error}"
  },
  "backup.missing": {
@@ -504,7 +564,7 @@
   "hu": "ez nem Arke-beállítások biztonsági mentése"
  },
  "backup.broken": {
-  "en": "\"the backup is damaged (%{error})\"",
+  "en": "the backup is damaged (%{error})",
   "hu": "a biztonsági mentés sérült (%{error})"
  },
  "settings.ui_scale": {
@@ -516,23 +576,23 @@
   "hu": "Lista sűrűsége"
  },
  "settings.layout": {
-  "en": "\"Layout\"",
+  "en": "Layout",
   "hu": "Elrendezés"
  },
  "settings.layout_reset": {
-  "en": "\"Reset layout\"",
+  "en": "Reset layout",
   "hu": "Elrendezés visszaállítása"
  },
  "settings.layout_reset_done": {
-  "en": "\"Layout reset\"",
+  "en": "Layout reset",
   "hu": "Elrendezés visszaállítva"
  },
  "settings.layout_show": {
-  "en": "\"Show\"",
+  "en": "Show",
   "hu": "Megjelenítés"
  },
  "settings.tabs": {
-  "en": "\"Tab position\"",
+  "en": "Tab position",
   "hu": "Lapok helye"
  },
  "settings.tabs_side": {
@@ -547,9 +607,13 @@
   "en": "One tab per folder",
   "hu": "Mappánként egy lap"
  },
+ "settings.double_click_closes_tab": {
+  "en": "Double-click a tab to close it",
+  "hu": "Lap bezárása dupla kattintással"
+ },
  "settings.new_tab": {
-  "en": "\"When you press Ctrl+T or +\"",
-  "hu": "A Ctrl+T vagy a + megnyomásakor"
+  "en": "When you open a new tab",
+  "hu": "Új lap megnyitásakor"
  },
  "settings.new_tab_box": {
   "en": "Go to folder",
@@ -576,7 +640,7 @@
   "hu": "Kezdőlap megnyitása"
  },
  "settings.portable": {
-  "en": "\"Portable mode: everything stays in the data folder next to arke.exe, so the options that would write to Windows (Start menu, startup, folder handling, the search service) are off.\"",
+  "en": "Portable mode: everything stays in the data folder next to arke.exe, so the options that would write to Windows (Start menu, startup, folder handling, the search service) are off.",
   "hu": "Hordozható mód: minden az arke.exe melletti adatmappában marad, ezért a Windowsba író beállítások (Start menü, indítás, mappakezelés, keresőszolgáltatás) ki vannak kapcsolva."
  },
  "settings.sidebar_peek": {
@@ -596,27 +660,27 @@
   "hu": "Rejtett elemek megjelenítése"
  },
  "settings.show_protected": {
-  "en": "\"Show protected system files\"",
+  "en": "Show protected system files",
   "hu": "Védett rendszerfájlok megjelenítése"
  },
  "settings.show_protected_desc": {
-  "en": "\"Such as pagefile.sys and $Recycle.Bin\"",
+  "en": "Such as pagefile.sys and $Recycle.Bin",
   "hu": "Például pagefile.sys és $Recycle.Bin"
  },
  "settings.hide_dotfiles": {
-  "en": "\"Treat names starting with a dot as hidden\"",
+  "en": "Treat names starting with a dot as hidden",
   "hu": "A ponttal kezdődő nevek rejtettnek számítanak"
  },
  "settings.hide_dotfiles_desc": {
-  "en": "\"Such as .git and .vscode\"",
+  "en": "Such as .git and .vscode",
   "hu": "Például .git és .vscode"
  },
  "settings.single_click": {
-  "en": "\"Open items with a single click\"",
+  "en": "Open items with a single click",
   "hu": "Elemek megnyitása egy kattintással"
  },
  "settings.single_click_desc": {
-  "en": "\"Ctrl+click or Shift+click to select\"",
+  "en": "Ctrl+click or Shift+click to select",
   "hu": "Kijelölés Ctrl+kattintással vagy Shift+kattintással"
  },
  "settings.point_to_select": {
@@ -628,15 +692,15 @@
   "hu": "Előnézeti panel"
  },
  "settings.preview_desc": {
-  "en": "\"Shows the selected item on the right; Space for quick look\"",
-  "hu": "A kijelölt elemet a jobb oldalon mutatja; Szóköz: gyorsnézet"
+  "en": "Shows the selected item on the right",
+  "hu": "A kijelölt elemet a jobb oldalon mutatja"
  },
  "settings.external_preview": {
-  "en": "Preview program for Space",
-  "hu": "Előnézeti program a Szóközhöz"
+  "en": "Preview program for Quick Look",
+  "hu": "Előnézeti program a gyorsnézethez"
  },
  "settings.external_preview_desc": {
-  "en": "'Or a pipe: pipe:\\\\.\\pipe\\name message {file} || command to start it'",
+  "en": "Or a pipe: pipe:\\\\.\\pipe\\name message {file} || command to start it",
   "hu": "Vagy egy cső: pipe:\\\\.\\pipe\\név üzenet {file} || indító parancs"
  },
  "settings.external_preview_switch": {
@@ -644,19 +708,19 @@
   "hu": "Üzenet a kijelölés változásakor"
  },
  "settings.external_preview_switch_desc": {
-  "en": "\"Sent to the pipe while its preview is open; empty: off\"",
+  "en": "Sent to the pipe while its preview is open; empty: off",
   "hu": "A csőnek küldve, amíg az előnézete nyitva van; üres: ki"
  },
  "settings.start": {
-  "en": "\"New windows open to\"",
+  "en": "New windows open to",
   "hu": "Az új ablakok ezzel nyílnak"
  },
  "settings.keep_running_alone": {
-  "en": "\"Not while Arke runs as administrator or as another account: it then quits with its last window\"",
+  "en": "Not while Arke runs as administrator or as another account: it then quits with its last window",
   "hu": "Nem, ha az Arke rendszergazdaként vagy más fiókkal fut: ekkor az utolsó ablakával együtt kilép"
  },
  "settings.start_words": {
-  "en": "\"startup, session, restore, reopen, previous tabs, last tabs\"",
+  "en": "startup, session, restore, reopen, previous tabs, last tabs",
   "hu": "indítás, munkamenet, visszaállítás, újranyitás, előző lapok, utolsó lapok, startup, session, restore"
  },
  "settings.start_home": {
@@ -672,91 +736,91 @@
   "hu": "Keresés"
  },
  "settings.global_search": {
-  "en": "\"Search this PC\"",
+  "en": "Search this PC",
   "hu": "Keresés ezen a gépen"
  },
  "settings.global_search_desc": {
-  "en": "\"Indexes file names on local drives\"",
+  "en": "Indexes file names on local drives",
   "hu": "Indexeli a fájlneveket a helyi meghajtókon"
  },
  "settings.show_extensions": {
-  "en": "\"Show file name extensions\"",
+  "en": "Show file name extensions",
   "hu": "Fájlkiterjesztések megjelenítése"
  },
  "settings.show_thumbnails": {
-  "en": "\"Show thumbnails\"",
+  "en": "Show thumbnails",
   "hu": "Miniatűrök megjelenítése"
  },
  "settings.show_thumbnails_desc": {
-  "en": "\"For pictures in Large icons view\"",
+  "en": "For pictures in Large icons view",
   "hu": "Képekhez a Nagy ikonok nézetben"
  },
  "settings.clear_thumbnail_cache": {
-  "en": "\"Clear cache (%{size})\"",
+  "en": "Clear cache (%{size})",
   "hu": "Gyorsítótár törlése (%{size})"
  },
  "settings.network_thumbnails": {
-  "en": "\"Thumbnails on network locations\"",
+  "en": "Thumbnails on network locations",
   "hu": "Miniatűrök hálózati helyeken"
  },
  "settings.network_thumbnails_desc": {
-  "en": "\"Slower, since they're read from the server\"",
+  "en": "Slower, since they're read from the server",
   "hu": "Lassabb, mert a kiszolgálóról olvassa be őket"
  },
  "settings.network_thumbnails_words": {
-  "en": "\"network, nas, share, smb, unc, mapped drive, network drive, server, photos, pictures, previews, no thumbnails\"",
+  "en": "network, nas, share, smb, unc, mapped drive, network drive, server, photos, pictures, previews, no thumbnails",
   "hu": "hálózat, nas, megosztás, smb, unc, csatlakoztatott meghajtó, hálózati meghajtó, kiszolgáló, szerver, fényképek, képek, előnézetek, nincs miniatűr"
  },
  "settings.default_view": {
-  "en": "\"Default view\"",
+  "en": "Default view",
   "hu": "Alapértelmezett nézet"
  },
  "settings.view_details": {
-  "en": "\"Details\"",
+  "en": "Details",
   "hu": "Részletek"
  },
  "settings.view_icons": {
-  "en": "\"Large icons\"",
+  "en": "Large icons",
   "hu": "Nagy ikonok"
  },
  "settings.view_columns": {
-  "en": "\"Columns\"",
+  "en": "Columns",
   "hu": "Oszlopok"
  },
  "settings.view_photos": {
-  "en": "\"Photos\"",
+  "en": "Photos",
   "hu": "Fényképek"
  },
  "settings.sort_by": {
-  "en": "\"Sort by\"",
+  "en": "Sort by",
   "hu": "Rendezés"
  },
  "settings.sort_by_desc": {
-  "en": "\"For tabs you haven't sorted yourself\"",
+  "en": "For tabs you haven't sorted yourself",
   "hu": "Azokhoz a lapokhoz, amelyeket nem rendezett saját maga"
  },
  "settings.sort_by_desc_folders": {
-  "en": "\"For folders you haven't sorted yourself\"",
+  "en": "For folders you haven't sorted yourself",
   "hu": "Azokhoz a mappákhoz, amelyeket nem rendezett saját maga"
  },
  "settings.folder_views": {
-  "en": "\"Remember view for each folder\"",
+  "en": "Remember view for each folder",
   "hu": "Nézet megjegyzése mappánként"
  },
  "settings.folder_views_desc": {
-  "en": "\"Folders reopen with the view, sort, grouping and columns you last picked there, and folders inside them follow\"",
-  "hu": "A mappák az ott utoljára választott nézettel, rendezéssel, csoportosítással és oszlopokkal nyílnak meg újra, és a bennük lévő mappák is ezt követik"
+  "en": "Folders reopen with the view, sort, grouping and columns you last picked there, and folders inside them follow, except for the grouping",
+  "hu": "A mappák az ott utoljára választott nézettel, rendezéssel, csoportosítással és oszlopokkal nyílnak meg újra, és a bennük lévő mappák is ezt követik, a csoportosítás kivételével"
  },
  "settings.folder_views_reset": {
-  "en": "\"Reset folder views\"",
+  "en": "Reset folder views",
   "hu": "Mappanézetek visszaállítása"
  },
  "settings.folder_views_none": {
-  "en": "\"None remembered yet\"",
+  "en": "None remembered yet",
   "hu": "Még nincs megjegyzett nézet"
  },
  "settings.search_ranking": {
-  "en": "\"Results\"",
+  "en": "Results",
   "hu": "Találatok"
  },
  "settings.search_default": {
@@ -764,335 +828,283 @@
   "hu": "Alapértelmezett keresési hatókör"
  },
  "settings.search_default_desc": {
-  "en": "Where an empty search box starts, whether you press Ctrl+F or click into it",
-  "hu": "Hol kezd az üres keresőmező, akár a Ctrl+F billentyűkkel, akár kattintással nyitja meg"
+  "en": "Where an empty search box starts, however you get into it",
+  "hu": "Hol kezd az üres keresőmező, bárhogyan nyitja is meg"
  },
  "settings.search_history": {
-  "en": "\"Put what you open first\"",
+  "en": "Put what you open first",
   "hu": "Amit megnyit, az kerüljön előre"
  },
  "settings.search_history_desc": {
-  "en": "\"Files you open often come first; the history stays on this PC\"",
+  "en": "Files you open often come first; the history stays on this PC",
   "hu": "A gyakran megnyitott fájlok kerülnek előre; az előzmények ezen a gépen maradnak"
  },
  "settings.remember_folders": {
-  "en": "\"Remember folders you visit\"",
+  "en": "Remember folders you visit",
   "hu": "Meglátogatott mappák megjegyzése"
  },
  "settings.remember_folders_desc": {
-  "en": "\"Listed by the path bar, the command palette and the taskbar jump list; nothing new is kept while off\"",
+  "en": "Listed by the path bar, the command palette and the taskbar jump list; nothing new is kept while off",
   "hu": "Az elérésiút-sáv, a parancspaletta és a tálca ugrólistája mutatja őket; kikapcsolt állapotban nem tárol újat"
  },
  "settings.remember_commands": {
-  "en": "\"Remember commands you run\"",
+  "en": "Remember commands you run",
   "hu": "Futtatott parancsok megjegyzése"
  },
  "settings.remember_commands_desc": {
-  "en": "\"The command palette lists them first; nothing new is kept while off\"",
+  "en": "The command palette lists them first; nothing new is kept while off",
   "hu": "A parancspaletta ezeket mutatja elsőként; kikapcsolt állapotban nem tárol újat"
  },
- "settings.home_recent_files": {
-  "en": "\"Recent files on Home\"",
-  "hu": "Legutóbbi fájlok a Kezdőlapon"
- },
  "settings.search_history_clear": {
-  "en": "\"Clear history\"",
+  "en": "Clear history",
   "hu": "Előzmények törlése"
  },
  "settings.search_history_none": {
-  "en": "\"No history yet\"",
+  "en": "No history yet",
   "hu": "Még nincsenek előzmények"
  },
  "settings.sort_direction": {
-  "en": "\"Order\"",
+  "en": "Order",
   "hu": "Sorrend"
  },
  "settings.ascending": {
-  "en": "\"Ascending\"",
+  "en": "Ascending",
   "hu": "Növekvő"
  },
  "settings.descending": {
-  "en": "\"Descending\"",
+  "en": "Descending",
   "hu": "Csökkenő"
  },
  "settings.folders": {
-  "en": "\"Folders\"",
+  "en": "Folders",
   "hu": "Mappák"
  },
  "settings.folders_first": {
-  "en": "\"Before files\"",
+  "en": "Before files",
   "hu": "A fájlok előtt"
  },
  "settings.folders_always_first": {
-  "en": "\"Always first\"",
+  "en": "Always first",
   "hu": "Mindig elöl"
  },
  "settings.folders_mixed": {
-  "en": "\"Mixed with files\"",
+  "en": "Mixed with files",
   "hu": "A fájlokkal vegyesen"
  },
  "settings.language": {
-  "en": "\"Language\"",
+  "en": "Language",
   "hu": "Nyelv"
  },
  "settings.language_system": {
-  "en": "\"System\"",
+  "en": "System",
   "hu": "Rendszer"
  },
  "settings.columns": {
-  "en": "\"Visible columns\"",
+  "en": "Visible columns",
   "hu": "Látható oszlopok"
  },
  "settings.columns_desc": {
-  "en": "\"Name is always shown. Drag headers to reorder\"",
+  "en": "Name is always shown. Drag headers to reorder",
   "hu": "A Név mindig látható. A fejlécek húzásával átrendezhet"
  },
  "settings.dates": {
-  "en": "\"Date format\"",
+  "en": "Date format",
   "hu": "Dátumformátum"
  },
  "settings.dates_short": {
-  "en": "\"Short (%{example})\"",
+  "en": "Short (%{example})",
   "hu": "Rövid (%{example})"
  },
  "settings.dates_full": {
-  "en": "\"Full (%{example})\"",
+  "en": "Full (%{example})",
   "hu": "Teljes (%{example})"
  },
  "settings.size_units": {
-  "en": "\"File size units\"",
+  "en": "File size units",
   "hu": "Fájlméret-mértékegységek"
  },
  "settings.size_units_binary": {
-  "en": "\"1 KB = 1024 bytes (like Windows)\"",
+  "en": "1 KB = 1024 bytes (like Windows)",
   "hu": "1 KB = 1024 bájt (mint a Windowsban)"
  },
  "settings.size_units_decimal": {
-  "en": "\"1 KB = 1000 bytes\"",
+  "en": "1 KB = 1000 bytes",
   "hu": "1 KB = 1000 bájt"
  },
  "settings.kb_sizes": {
-  "en": "\"Always show sizes in KB\"",
+  "en": "Always show sizes in KB",
   "hu": "Méretek megjelenítése mindig KB-ban"
  },
  "settings.kb_sizes_desc": {
-  "en": "\"In the Size column, like File Explorer\"",
+  "en": "In the Size column, like File Explorer",
   "hu": "A Méret oszlopban, mint a Fájlkezelőben"
  },
  "settings.autostart": {
-  "en": "\"Start when I sign in to Windows\"",
+  "en": "Start when I sign in to Windows",
   "hu": "Indítás a Windowsba való bejelentkezéskor"
  },
  "settings.autostart_desc": {
-  "en": "\"Waits in the background without a window\"",
+  "en": "Waits in the background without a window",
   "hu": "Ablak nélkül vár a háttérben"
  },
  "settings.autostart_linux": {
-  "en": "\"Start when I log in\"",
+  "en": "Start when I log in",
   "hu": "Indítás bejelentkezéskor"
  },
  "settings.start_menu_linux": {
-  "en": "\"Show Arke in the application menu\"",
+  "en": "Show Arke in the application menu",
   "hu": "Az Arke megjelenítése az alkalmazásmenüben"
  },
  "settings.menu_entry_kind": {
-  "en": "\"File Manager\"",
+  "en": "File Manager",
   "hu": "Fájlkezelő"
  },
  "settings.menu_entry_comment": {
-  "en": "\"Browse and manage your files\"",
+  "en": "Browse and manage your files",
   "hu": "Fájlok böngészése és kezelése"
  },
  "settings.menu_entry_new_window": {
-  "en": "\"New Window\"",
+  "en": "New Window",
   "hu": "Új ablak"
  },
  "settings.tray": {
-  "en": "\"Show icon in the notification area\"",
+  "en": "Show icon in the notification area",
   "hu": "Ikon megjelenítése az értesítési területen"
  },
  "settings.tray_missing": {
-  "en": "\"This desktop shows no notification area icons right now. GNOME needs its AppIndicator extension; the icon appears as soon as there is one.\"",
+  "en": "This desktop shows no notification area icons right now. GNOME needs its AppIndicator extension; the icon appears as soon as there is one.",
   "hu": "Ez az asztali környezet most nem jelenít meg ikonokat az értesítési területen. A GNOME-hoz az AppIndicator bővítmény kell; az ikon azonnal megjelenik, amint van ilyen."
  },
  "settings.keep_running": {
-  "en": "\"Keep running after closing windows\"",
+  "en": "Keep running after closing windows",
   "hu": "Futás az ablakok bezárása után is"
  },
  "settings.keep_running_takeover": {
-  "en": "\"Turning this off also stops opening folders in Arke\"",
+  "en": "Turning this off also stops opening folders in Arke",
   "hu": "A kikapcsolása a mappák Arkében való megnyitását is leállítja"
  },
  "settings.keep_running_desc": {
-  "en": "\"Opens faster next time\"",
+  "en": "Opens faster next time",
   "hu": "Legközelebb gyorsabban nyílik meg"
  },
  "settings.takeover": {
-  "en": "\"Open folders in Arke\"",
+  "en": "Open folders in Arke",
   "hu": "Mappák megnyitása az Arkében"
  },
  "settings.takeover_desc": {
-  "en": "\"Folders other apps open, \\\"Show in folder\\\" included, open in Arke; turn it off to undo it\"",
+  "en": "Folders other apps open, \"Show in folder\" included, open in Arke; turn it off to undo it",
   "hu": "A más alkalmazások által megnyitott mappák – a „Megjelenítés a mappában” is – az Arkében nyílnak meg; a kikapcsolása visszavonja"
  },
  "settings.takeover_admin": {
-  "en": "\"Programs run as administrator, like Task Manager, still open File Explorer\"",
+  "en": "Programs run as administrator, like Task Manager, still open File Explorer",
   "hu": "A rendszergazdaként futó programok, például a Feladatkezelő, továbbra is a Fájlkezelőt nyitják meg"
  },
  "settings.takeover_admin_fix": {
-  "en": "\"Fix\"",
+  "en": "Fix",
   "hu": "Javítás"
  },
  "settings.takeover_icon": {
-  "en": "\"On this PC the taskbar's File Explorer icon still opens File Explorer; unpin it and pin Arke instead\"",
+  "en": "On this PC the taskbar's File Explorer icon still opens File Explorer; unpin it and pin Arke instead",
   "hu": "Ezen a gépen a tálca Fájlkezelő ikonja továbbra is a Fájlkezelőt nyitja meg; oldja fel a rögzítését, és rögzítse helyette az Arkét"
  },
  "settings.single_window": {
-  "en": "\"Single window\"",
+  "en": "Single window",
   "hu": "Egyetlen ablak"
  },
  "settings.single_window_desc": {
-  "en": "\"Folders opened from elsewhere open as tabs, not new windows\"",
+  "en": "Folders opened from elsewhere open as tabs, not new windows",
   "hu": "A máshonnan megnyitott mappák lapként nyílnak meg, nem új ablakban"
  },
  "settings.win_e": {
-  "en": "\"Win+E and the File Explorer icon open Arke too\"",
+  "en": "Win+E and the File Explorer icon open Arke too",
   "hu": "A Win+E és a Fájlkezelő ikonja is az Arkét nyitja meg"
  },
  "settings.win_e_desc": {
-  "en": "\"Off: File Explorer you start yourself stays File Explorer\"",
+  "en": "Off: File Explorer you start yourself stays File Explorer",
   "hu": "Ki: a saját maga által indított Fájlkezelő Fájlkezelő marad"
  },
  "settings.nav_scope": {
-  "en": "\"Back and forward\"",
+  "en": "Back and forward",
   "hu": "Vissza és előre"
  },
  "settings.nav_scope_desc": {
-  "en": "\"Once a tab has gone back as far as it can, Back returns to the tab you came from\"",
+  "en": "Once a tab has gone back as far as it can, Back returns to the tab you came from",
   "hu": "Ha egy lapon már nem lehet tovább visszalépni, a Vissza arra a lapra tér vissza, ahonnan jött"
  },
  "settings.nav_scope_across": {
-  "en": "\"Across tabs, in the order you went\"",
+  "en": "Across tabs, in the order you went",
   "hu": "Lapokon át, a bejárás sorrendjében"
  },
  "settings.nav_scope_within": {
-  "en": "\"Within the current tab\"",
+  "en": "Within the current tab",
   "hu": "Az aktuális lapon belül"
  },
  "settings.swipe_nav": {
-  "en": "\"Swipe to go back and forward\"",
+  "en": "Swipe to go back and forward",
   "hu": "Vissza és előre legyintéssel"
  },
  "settings.swipe_nav_desc": {
-  "en": "\"Swipe left or right with two fingers on the touchpad\"",
+  "en": "Swipe left or right with two fingers on the touchpad",
   "hu": "Két ujjal legyintsen balra vagy jobbra az érintőpadon"
  },
  "settings.fast_recycle": {
-  "en": "\"Fast Recycle Bin\"",
+  "en": "Fast Recycle Bin",
   "hu": "Gyors Lomtár"
  },
  "settings.fast_recycle_desc": {
-  "en": "\"Deleting big folders doesn't wait; restoring works the same\"",
+  "en": "Deleting big folders doesn't wait; restoring works the same",
   "hu": "A nagy mappák törlése nem várakoztat; a visszaállítás ugyanúgy működik"
  },
  "settings.fast_copy": {
-  "en": "\"Fast copy\"",
+  "en": "Fast copy",
   "hu": "Gyors másolás"
  },
  "settings.fast_copy_desc": {
-  "en": "\"Copies several files at once on local SSDs; Windows handles the rest\"",
+  "en": "Copies several files at once on local SSDs; Windows handles the rest",
   "hu": "Helyi SSD-ken egyszerre több fájlt másol; a többit a Windows intézi"
  },
- "settings.language_zh": {
-  "en": "\"繁體中文\"",
-  "hu": "繁體中文"
- },
- "settings.language_zh_cn": {
-  "en": "\"简体中文\"",
-  "hu": "简体中文"
- },
- "settings.language_en": {
-  "en": "\"English\"",
-  "hu": "English"
- },
- "settings.language_ja": {
-  "en": "\"日本語\"",
-  "hu": "日本語"
- },
- "settings.language_de": {
-  "en": "\"Deutsch\"",
-  "hu": "Deutsch"
- },
- "settings.language_es": {
-  "en": "\"Español\"",
-  "hu": "Español"
- },
- "settings.language_pt_br": {
-  "en": "\"Português (Brasil)\"",
-  "hu": "Português (Brasil)"
- },
- "settings.language_ru": {
-  "en": "\"Русский\"",
-  "hu": "Русский"
- },
- "settings.language_fr": {
-  "en": "\"Français\"",
-  "hu": "Français"
- },
- "settings.language_ko": {
-  "en": "\"한국어\"",
-  "hu": "한국어"
- },
- "settings.language_th": {
-  "en": "\"ภาษาไทย\"",
-  "hu": "ภาษาไทย"
- },
- "settings.language_hu": {
-  "en": "\"Magyar\"",
-  "hu": "Magyar"
- },
  "settings.start_session": {
-  "en": "\"Last tabs\"",
+  "en": "Last tabs",
   "hu": "Utolsó lapok"
  },
  "settings.confirm_recycle": {
-  "en": "\"Ask before moving to the Recycle Bin\"",
+  "en": "Ask before moving to the Recycle Bin",
   "hu": "Kérdezzen, mielőtt a Lomtárba helyez"
  },
  "settings.confirm_recycle_desc": {
-  "en": "\"Permanent deletion always needs confirmation\"",
+  "en": "Permanent deletion always needs confirmation",
   "hu": "A végleges törlés mindig megerősítést kér"
  },
  "settings.drag_default": {
-  "en": "\"Dragging files with no key held\"",
+  "en": "Dragging files with no key held",
   "hu": "Fájlok húzása lenyomott billentyű nélkül"
  },
  "settings.drag_default_explorer": {
-  "en": "\"Move on the same drive, copy to another\"",
+  "en": "Move on the same drive, copy to another",
   "hu": "Ugyanazon a meghajtón áthelyezés, másikra másolás"
  },
  "settings.drag_default_copy": {
-  "en": "\"Always copy\"",
+  "en": "Always copy",
   "hu": "Mindig másolás"
  },
  "settings.warn_extension": {
-  "en": "\"Warn when changing a file extension\"",
+  "en": "Warn when changing a file extension",
   "hu": "Figyelmeztetés a fájlkiterjesztés módosításakor"
  },
  "settings.double_click_up": {
-  "en": "\"Double-click empty space to go up\"",
+  "en": "Double-click empty space to go up",
   "hu": "Dupla kattintás az üres területen: egy szinttel feljebb"
  },
  "settings.folder_sizes": {
-  "en": "\"Calculate folder sizes\"",
+  "en": "Calculate folder sizes",
   "hu": "Mappaméretek kiszámítása"
  },
  "settings.folder_sizes_desc": {
-  "en": "\"Local drives only\"",
+  "en": "Local drives only",
   "hu": "Csak helyi meghajtókon"
  },
  "settings.about": {
-  "en": "\"About and updates\"",
+  "en": "About and updates",
   "hu": "Névjegy és frissítések"
  },
  "settings.about_tagline": {
@@ -1104,23 +1116,23 @@
   "hu": "Gyors fájlkezelő Linuxra"
  },
  "settings.version_line": {
-  "en": "\"Version %{version}\"",
+  "en": "Version %{version}",
   "hu": "Verzió: %{version}"
  },
  "settings.about_legal": {
-  "en": "\"Arke is free software under the AGPL-3.0 and comes with no warranty.\"",
+  "en": "Arke is free software under the AGPL-3.0 and comes with no warranty.",
   "hu": "Az Arke az AGPL-3.0 licenc alatt álló szabad szoftver, és mindenféle garancia nélkül érhető el."
  },
  "settings.source_code": {
-  "en": "\"Source code\"",
+  "en": "Source code",
   "hu": "Forráskód"
  },
  "settings.licenses": {
-  "en": "\"Licenses\"",
+  "en": "Licenses",
   "hu": "Licencek"
  },
  "settings.star_on_github": {
-  "en": "\"Star Arke on GitHub\"",
+  "en": "Star Arke on GitHub",
   "hu": "Csillag az Arkének a GitHubon"
  },
  "settings.settings_file": {
@@ -1128,7 +1140,7 @@
   "hu": "Beállításfájl"
  },
  "settings.version": {
-  "en": "\"Arke %{version}\"",
+  "en": "Arke %{version}",
   "hu": "Arke %{version}"
  },
  "settings.open_folder": {
@@ -1140,15 +1152,15 @@
   "hu": "Élő frissítés (háttérszolgáltatás)"
  },
  "settings.service_desc": {
-  "en": "\"Changes made while Arke is closed are caught up too; needs administrator approval\"",
+  "en": "Changes made while Arke is closed are caught up too; needs administrator approval",
   "hu": "Az Arke bezárt állapotában történt változásokat is utoléri; rendszergazdai jóváhagyás szükséges"
  },
  "settings.service_outdated": {
-  "en": "\"Installed with another version of Arke, so it misses this version's improvements. Update it to match; needs administrator approval.\"",
+  "en": "Installed with another version of Arke, so it misses this version's improvements. Update it to match; needs administrator approval.",
   "hu": "Az Arke egy másik verziójával lett telepítve, ezért hiányoznak belőle ennek a verziónak a fejlesztései. Frissítse, hogy egyezzen; rendszergazdai jóváhagyás szükséges."
  },
  "settings.service_from_config": {
-  "en": "\"On NixOS, your system's configuration turns this on: import the NixOS module of Arke's flake (github:Koimsurai/arke-packages) and set programs.arke.searchService.enable = true.\"",
+  "en": "On NixOS, your system's configuration turns this on: import the NixOS module of Arke's flake (github:Koimsurai/arke-packages) and set programs.arke.searchService.enable = true.",
   "hu": "NixOS-en a rendszer konfigurációja kapcsolja be: importálja az Arke flake NixOS-modulját (github:Koimsurai/arke-packages), és állítsa be: programs.arke.searchService.enable = true."
  },
  "settings.service_by_config": {
@@ -1168,19 +1180,19 @@
   "hu": "Eltávolítás"
  },
  "settings.skip_build_dirs": {
-  "en": "\"Skip build folders\"",
+  "en": "Skip build folders",
   "hu": "Build mappák kihagyása"
  },
  "settings.skip_build_dirs_desc": {
-  "en": "\"Such as node_modules, .git and target. The folders themselves still show up in search.\"",
+  "en": "Such as node_modules, .git and target. The folders themselves still show up in search.",
   "hu": "Például node_modules, .git és target. Maguk a mappák továbbra is megjelennek a keresésben."
  },
  "settings.search_network": {
-  "en": "\"Network locations\"",
+  "en": "Network locations",
   "hu": "Hálózati helyek"
  },
  "settings.search_network_desc": {
-  "en": "\"Only updated after you open a location, so idle NAS drives aren't woken up\"",
+  "en": "Only updated after you open a location, so idle NAS drives aren't woken up",
   "hu": "Csak egy hely megnyitása után frissül, így a tétlen NAS-meghajtók nem ébrednek fel"
  },
  "settings.search_index": {
@@ -1208,7 +1220,7 @@
   "hu": "Számlálás…"
  },
  "settings.index_status_changed": {
-  "en": "\"Last change: %{when}\"",
+  "en": "Last change: %{when}",
   "hu": "Utolsó változás: %{when}"
  },
  "settings.index_status_items_one": {
@@ -1216,7 +1228,7 @@
   "hu": "1 elem"
  },
  "settings.index_status_items_other": {
-  "en": "\"%{count} items\"",
+  "en": "%{count} items",
   "hu": "%{count} elem"
  },
  "settings.index_hot": {
@@ -1224,7 +1236,7 @@
   "hu": "Az elmúlt órában legtöbbet frissült mappák"
  },
  "settings.index_hot_desc": {
-  "en": "\"Only folders with more than %{count} changes are listed. Excluding one leaves what is inside it out of the search results; the folder itself can still be found.\"",
+  "en": "Only folders with more than %{count} changes are listed. Excluding one leaves what is inside it out of the search results; the folder itself can still be found.",
   "hu": "Csak a(z) %{count}-nál több változással rendelkező mappák szerepelnek. Egy mappa kizárásakor a tartalma kimarad a keresési találatokból; maga a mappa továbbra is megtalálható."
  },
  "settings.index_hot_changes_one": {
@@ -1232,7 +1244,7 @@
   "hu": "1 változás"
  },
  "settings.index_hot_changes_other": {
-  "en": "\"%{count} changes\"",
+  "en": "%{count} changes",
   "hu": "%{count} változás"
  },
  "settings.index_hot_exclude": {
@@ -1240,39 +1252,39 @@
   "hu": "Kizárás a keresésből"
  },
  "settings.search_network_auto": {
-  "en": "\"Add network drives and recently opened shares automatically\"",
+  "en": "Add network drives and recently opened shares automatically",
   "hu": "Hálózati meghajtók és a nemrég megnyitott megosztások automatikus hozzáadása"
  },
  "settings.search_network_skip": {
-  "en": "\"Exclude\"",
+  "en": "Exclude",
   "hu": "Kizárás"
  },
  "settings.search_scope": {
-  "en": "\"Drives\"",
+  "en": "Drives",
   "hu": "Meghajtók"
  },
  "settings.search_exclude": {
-  "en": "\"Exclude a folder\"",
+  "en": "Exclude a folder",
   "hu": "Mappa kizárása"
  },
  "settings.search_exclude_hint": {
-  "en": "\"Folder name or path\"",
+  "en": "Folder name or path",
   "hu": "Mappa neve vagy elérési útja"
  },
  "settings.search_exclude_none": {
-  "en": "\"No folder found to exclude\"",
+  "en": "No folder found to exclude",
   "hu": "Nem található kizárható mappa"
  },
  "settings.search_network_readd": {
-  "en": "\"Add back\"",
+  "en": "Add back",
   "hu": "Visszaadás"
  },
  "settings.search_network_excluded": {
-  "en": "\"Excluded\"",
+  "en": "Excluded",
   "hu": "Kizárva"
  },
  "settings.search_network_empty": {
-  "en": "\"No network locations yet\"",
+  "en": "No network locations yet",
   "hu": "Még nincsenek hálózati helyek"
  },
  "menupref.cloud_note": {
@@ -1292,23 +1304,23 @@
   "hu": "Kényelmes"
  },
  "settings.group_file_ops": {
-  "en": "\"Copy and move\"",
+  "en": "Copy and move",
   "hu": "Másolás és áthelyezés"
  },
  "settings.queue_same_drive": {
-  "en": "\"One job at a time per drive\"",
+  "en": "One job at a time per drive",
   "hu": "Meghajtónként egyszerre egy feladat"
  },
  "settings.queue_same_drive_desc": {
-  "en": "\"Large copies and moves on the same drive wait their turn instead of running at once\"",
+  "en": "Large copies and moves on the same drive wait their turn instead of running at once",
   "hu": "Az ugyanazon a meghajtón zajló nagy másolások és áthelyezések kivárják a sorukat, ahelyett hogy egyszerre futnának"
  },
  "settings.verify_copies": {
-  "en": "\"Verify after copy\"",
+  "en": "Verify after copy",
   "hu": "Ellenőrzés másolás után"
  },
  "settings.verify_copies_desc": {
-  "en": "\"Reads each copy back and compares it with the original. Takes longer.\"",
+  "en": "Reads each copy back and compares it with the original. Takes longer.",
   "hu": "Minden másolatot visszaolvas, és összehasonlítja az eredetivel. Tovább tart."
  },
  "settings.external_copy": {
@@ -1328,8 +1340,8 @@
   "hu": "Elérési út másolása így"
  },
  "settings.copy_path_style_desc": {
-  "en": "How Copy path, and Ctrl+Shift+C, write a path to the clipboard",
-  "hu": "Hogyan írja az Elérési út másolása és a Ctrl+Shift+C az elérési utat a vágólapra"
+  "en": "How Copy path writes a path to the clipboard",
+  "hu": "Hogyan írja az Elérési út másolása az elérési utat a vágólapra"
  },
  "settings.copy_path_quoted": {
   "en": "In quotes (C:\\a\\b)",
@@ -1344,183 +1356,183 @@
   "hu": "/ jelekkel (C:/a/b)"
  },
  "settings.start_menu": {
-  "en": "\"Show Arke in the Start menu\"",
+  "en": "Show Arke in the Start menu",
   "hu": "Az Arke megjelenítése a Start menüben"
  },
  "uninstall.title": {
-  "en": "\"Remove Arke from this PC\"",
+  "en": "Remove Arke from this PC",
   "hu": "Az Arke eltávolítása erről a gépről"
  },
  "uninstall.desc": {
-  "en": "\"Removes the program, its shortcuts and everything it saved\"",
+  "en": "Removes the program, its shortcuts and everything it saved",
   "hu": "Eltávolítja a programot, a parancsikonjait és mindent, amit mentett"
  },
  "uninstall.button": {
-  "en": "\"Remove…\"",
+  "en": "Remove…",
   "hu": "Eltávolítás…"
  },
  "uninstall.confirm_title": {
-  "en": "\"Remove Arke from this PC?\"",
+  "en": "Remove Arke from this PC?",
   "hu": "Eltávolítja az Arkét erről a gépről?"
  },
  "uninstall.intro": {
-  "en": "\"This removes:\"",
+  "en": "This removes:",
   "hu": "A következők törlődnek:"
  },
  "uninstall.keep": {
-  "en": "\"Keep my settings\"",
+  "en": "Keep my settings",
   "hu": "Beállítások megtartása"
  },
  "uninstall.keep_desc": {
-  "en": "\"Settings, favorites, workspaces and trusted hosts stay for a later reinstall\"",
+  "en": "Settings, favorites, workspaces and trusted hosts stay for a later reinstall",
   "hu": "A beállítások, kedvencek, munkaterületek és megbízható gépek megmaradnak egy későbbi újratelepítéshez"
  },
  "uninstall.uac_note": {
-  "en": "\"Windows will ask for administrator approval to remove the search service.\"",
+  "en": "Windows will ask for administrator approval to remove the search service.",
   "hu": "A Windows rendszergazdai jóváhagyást kér a keresőszolgáltatás eltávolításához."
  },
  "uninstall.closes_note": {
-  "en": "\"Arke closes now, finishes in the background and then shows what was removed.\"",
+  "en": "Arke closes now, finishes in the background and then shows what was removed.",
   "hu": "Az Arke most bezárul, a háttérben befejezi a műveletet, majd megmutatja, mi lett eltávolítva."
  },
  "uninstall.ok": {
-  "en": "\"Remove Arke\"",
+  "en": "Remove Arke",
   "hu": "Arke eltávolítása"
  },
  "uninstall.start_failed": {
-  "en": "\"Couldn't start the removal: %{error}\"",
+  "en": "Couldn't start the removal: %{error}",
   "hu": "Nem sikerült elindítani az eltávolítást: %{error}"
  },
  "uninstall.step_quit": {
-  "en": "\"Close Arke\"",
+  "en": "Close Arke",
   "hu": "Az Arke bezárása"
  },
  "uninstall.step_service": {
-  "en": "\"The search service\"",
+  "en": "The search service",
   "hu": "A keresőszolgáltatás"
  },
  "uninstall.step_takeover": {
-  "en": "\"\\\"Open folders in Arke\\\" (folders open in File Explorer again)\"",
+  "en": "\"Open folders in Arke\" (folders open in File Explorer again)",
   "hu": "„Mappák megnyitása az Arkében” (a mappák ismét a Fájlkezelőben nyílnak meg)"
  },
  "uninstall.step_start_menu": {
-  "en": "\"The Start menu shortcut\"",
+  "en": "The Start menu shortcut",
   "hu": "A Start menü parancsikonja"
  },
  "uninstall.step_startup": {
-  "en": "\"The shortcut that starts Arke when you sign in\"",
+  "en": "The shortcut that starts Arke when you sign in",
   "hu": "A bejelentkezéskor az Arkét indító parancsikon"
  },
  "uninstall.step_passwords": {
-  "en": "\"Saved SFTP and WebDAV passwords\"",
-  "hu": "Mentett SFTP- és WebDAV-jelszavak"
+  "en": "Saved SFTP, WebDAV and FTP passwords",
+  "hu": "Mentett SFTP-, WebDAV- és FTP-jelszavak"
  },
  "uninstall.step_jump_list": {
-  "en": "\"The taskbar jump list\"",
+  "en": "The taskbar jump list",
   "hu": "A tálca ugrólistája"
  },
  "uninstall.step_data": {
-  "en": "\"Search index, log and downloaded updates (%{path})\"",
+  "en": "Search index, log and downloaded updates (%{path})",
   "hu": "Keresési index, napló és letöltött frissítések (%{path})"
  },
  "uninstall.step_settings": {
-  "en": "\"Settings, favorites, workspaces and trusted hosts (%{path})\"",
+  "en": "Settings, favorites, workspaces and trusted hosts (%{path})",
   "hu": "Beállítások, kedvencek, munkaterületek és megbízható gépek (%{path})"
  },
  "uninstall.step_keep_settings": {
-  "en": "\"Your settings stay in %{path}\"",
+  "en": "Your settings stay in %{path}",
   "hu": "A beállításai itt maradnak: %{path}"
  },
  "uninstall.step_keep_for_retry": {
-  "en": "\"Keep %{path}: it holds what folders are handed back with\"",
+  "en": "Keep %{path}: it holds what folders are handed back with",
   "hu": "Megtartva: %{path}: ez tárolja, mivel adhatók vissza a mappák"
  },
  "uninstall.kept_for_retry": {
-  "en": "\"folders weren't handed back yet; run the removal again to finish\"",
+  "en": "folders weren't handed back yet; run the removal again to finish",
   "hu": "a mappák még nem lettek visszaadva; a befejezéshez futtassa újra az eltávolítást"
  },
  "uninstall.step_exe": {
-  "en": "\"The program (%{path})\"",
+  "en": "The program (%{path})",
   "hu": "A program (%{path})"
  },
  "uninstall.step_keep_exe": {
-  "en": "\"The program stays, since %{manager} installed it: remove it with %{command}\"",
+  "en": "The program stays, since %{manager} installed it: remove it with %{command}",
   "hu": "A program megmarad, mivel a(z) %{manager} telepítette: távolítsa el ezzel: %{command}"
  },
  "uninstall.step_leave_to_setup": {
-  "en": "\"The program files, Start menu shortcut and entry in Settings › Apps go with Arke's uninstaller\"",
+  "en": "The program files, Start menu shortcut and entry in Settings › Apps go with Arke's uninstaller",
   "hu": "A programfájlokat, a Start menü parancsikonját és a Beállítások › Alkalmazások bejegyzést az Arke eltávolítója törli"
  },
  "uninstall.step_keep_shared": {
-  "en": "\"Another Arke stays at %{path}, so the search service, settings, saved passwords and index are kept for it\"",
+  "en": "Another Arke stays at %{path}, so the search service, settings, saved passwords and index are kept for it",
   "hu": "Egy másik Arke marad itt: %{path}, ezért a keresőszolgáltatás, a beállítások, a mentett jelszavak és az index megmarad neki"
  },
  "uninstall.other_running": {
-  "en": "\"the Arke running now is another copy (%{path}), left open\"",
+  "en": "the Arke running now is another copy (%{path}), left open",
   "hu": "a most futó Arke egy másik példány (%{path}), nyitva marad"
  },
  "uninstall.none": {
-  "en": "\"nothing to remove\"",
+  "en": "nothing to remove",
   "hu": "nincs mit eltávolítani"
  },
  "uninstall.passwords_removed_one": {
-  "en": "\"%{count} removed\"",
+  "en": "%{count} removed",
   "hu": "%{count} eltávolítva"
  },
  "uninstall.passwords_removed_other": {
-  "en": "\"%{count} removed\"",
+  "en": "%{count} removed",
   "hu": "%{count} eltávolítva"
  },
  "uninstall.exe_later": {
-  "en": "\"deleted as soon as Arke has closed\"",
+  "en": "deleted as soon as Arke has closed",
   "hu": "az Arke bezárása után azonnal törlődik"
  },
  "uninstall.still_running": {
-  "en": "\"Arke is still running; close it and try again\"",
+  "en": "Arke is still running; close it and try again",
   "hu": "Az Arke még fut; zárja be, és próbálja újra"
  },
  "uninstall.exit_code": {
-  "en": "\"not removed (exit code %{code})\"",
+  "en": "not removed (exit code %{code})",
   "hu": "nincs eltávolítva (kilépési kód: %{code})"
  },
  "uninstall.settings_unreadable": {
-  "en": "\"the settings file could not be read, so the setting is left as it was\"",
+  "en": "the settings file could not be read, so the setting is left as it was",
   "hu": "a beállításfájl nem olvasható, ezért a beállítás változatlan maradt"
  },
  "uninstall.refused": {
-  "en": "\"not deleted, %{path} is not Arke's own folder\"",
+  "en": "not deleted, %{path} is not Arke's own folder",
   "hu": "nincs törölve, a(z) %{path} nem az Arke saját mappája"
  },
  "uninstall.summary_ok": {
-  "en": "\"Arke was removed from this PC.\"",
+  "en": "Arke was removed from this PC.",
   "hu": "Az Arke el lett távolítva erről a gépről."
  },
  "uninstall.summary_failed": {
-  "en": "\"Arke was removed, but some steps didn't go through:\"",
+  "en": "Arke was removed, but some steps didn't go through:",
   "hu": "Az Arke el lett távolítva, de néhány lépés nem sikerült:"
  },
  "report.mask_names": {
-  "en": "\"Hide file and folder names\"",
+  "en": "Hide file and folder names",
   "hu": "Fájl- és mappanevek elrejtése"
  },
  "report.include_log": {
-  "en": "\"Include the recent log\"",
+  "en": "Include the recent log",
   "hu": "A legutóbbi napló hozzáadása"
  },
  "report.preview_loading": {
-  "en": "\"Preparing the report…\"",
+  "en": "Preparing the report…",
   "hu": "A jelentés előkészítése…"
  },
  "report.refresh": {
-  "en": "\"Refresh\"",
+  "en": "Refresh",
   "hu": "Frissítés"
  },
  "report.email": {
-  "en": "\"Problems can also be sent to %{address}\"",
+  "en": "Problems can also be sent to %{address}",
   "hu": "A hibákat erre a címre is elküldheti: %{address}"
  },
  "report.email_copied": {
-  "en": "\"Address copied\"",
+  "en": "Address copied",
   "hu": "Cím másolva"
  },
  "settings.shortcuts": {
@@ -1536,7 +1548,7 @@
   "hu": "Nyomjon meg egy billentyűt (Esc: mégse)"
  },
  "shortcuts.clear": {
-  "en": "\"Remove the shortcut of %{name}\"",
+  "en": "Remove the shortcut of %{name}",
   "hu": "%{name} billentyűparancsának eltávolítása"
  },
  "shortcuts.none": {
@@ -1548,7 +1560,7 @@
   "hu": "Nincs egyező parancs vagy billentyű"
  },
  "shortcuts.taken": {
-  "en": "\"%{key} is already used by %{command}\"",
+  "en": "%{key} is already used by %{command}",
   "hu": "A(z) %{key} már foglalt: %{command}"
  },
  "shortcuts.global": {
@@ -1556,11 +1568,11 @@
   "hu": "Bármelyik programban működik"
  },
  "shortcuts.global_taken": {
-  "en": "\"%{key} is already used by another program\"",
+  "en": "%{key} is already used by another program",
   "hu": "A(z) %{key} billentyűt már egy másik program használja"
  },
  "shortcuts.global_failed": {
-  "en": "\"%{key} can't be used in every program\"",
+  "en": "%{key} can't be used in every program",
   "hu": "A(z) %{key} nem használható minden programban"
  },
  "shortcuts.swap": {
@@ -1576,187 +1588,187 @@
   "hu": "Minden visszaállítása"
  },
  "settings.page_general": {
-  "en": "\"General\"",
+  "en": "General",
   "hu": "Általános"
  },
  "settings.page_browsing": {
-  "en": "\"Browsing\"",
+  "en": "Browsing",
   "hu": "Böngészés"
  },
  "settings.page_tabs_windows": {
-  "en": "\"Tabs and windows\"",
+  "en": "Tabs and windows",
   "hu": "Lapok és ablakok"
  },
  "settings.page_sidebar_home": {
-  "en": "\"Sidebar and Home\"",
+  "en": "Sidebar and Home",
   "hu": "Oldalsáv és Kezdőlap"
  },
  "settings.page_file_ops": {
-  "en": "\"File operations\"",
+  "en": "File operations",
   "hu": "Fájlműveletek"
  },
  "settings.page_integration": {
-  "en": "\"Integration\"",
+  "en": "Integration",
   "hu": "Integráció"
  },
  "settings.group_startup": {
-  "en": "\"Startup and background\"",
+  "en": "Startup and background",
   "hu": "Indítás és háttér"
  },
  "settings.group_advanced": {
-  "en": "\"Network and file locations\"",
+  "en": "Network and file locations",
   "hu": "Hálózati és fájlhelyek"
  },
  "settings.group_data": {
-  "en": "\"Settings data\"",
+  "en": "Settings data",
   "hu": "Beállítási adatok"
  },
  "settings.group_type": {
-  "en": "\"Font and size\"",
+  "en": "Font and size",
   "hu": "Betűtípus és méret"
  },
  "settings.group_shown": {
-  "en": "\"Shown items\"",
+  "en": "Shown items",
   "hu": "Megjelenített elemek"
  },
  "settings.group_clicking": {
-  "en": "\"Clicking and navigating\"",
+  "en": "Clicking and navigating",
   "hu": "Kattintás és navigálás"
  },
  "settings.group_view_sort": {
-  "en": "\"View and sort\"",
+  "en": "View and sort",
   "hu": "Nézet és rendezés"
  },
  "settings.group_view_sort_note": {
-  "en": "\"For folders without a remembered view\"",
+  "en": "For folders without a remembered view",
   "hu": "Megjegyzett nézet nélküli mappákhoz"
  },
  "settings.group_tabs": {
-  "en": "\"Tabs\"",
+  "en": "Tabs",
   "hu": "Lapok"
  },
  "settings.group_windows": {
-  "en": "\"Windows\"",
+  "en": "Windows",
   "hu": "Ablakok"
  },
  "settings.group_sidebar": {
-  "en": "\"Sidebar\"",
+  "en": "Sidebar",
   "hu": "Oldalsáv"
  },
  "settings.group_delete": {
-  "en": "\"Delete and rename\"",
+  "en": "Delete and rename",
   "hu": "Törlés és átnevezés"
  },
  "settings.group_windows_shell": {
-  "en": "\"Windows\"",
+  "en": "Windows",
   "hu": "Windows"
  },
  "settings.group_desktop_linux": {
-  "en": "\"Desktop\"",
+  "en": "Desktop",
   "hu": "Asztal"
  },
  "settings.group_programs": {
-  "en": "\"Other programs\"",
+  "en": "Other programs",
   "hu": "Más programok"
  },
  "settings.recycle_pinned": {
-  "en": "\"Recycle Bin in the sidebar\"",
+  "en": "Recycle Bin in the sidebar",
   "hu": "Lomtár az oldalsávon"
  },
  "settings.value_none": {
-  "en": "\"None\"",
+  "en": "None",
   "hu": "Nincs"
  },
  "settings.reset_row": {
-  "en": "\"Reset %{name} to default\"",
+  "en": "Reset %{name} to default",
   "hu": "%{name} visszaállítása az alapértelmezésre"
  },
  "settings.reset_to": {
-  "en": "\"Reset to default: %{value}\"",
+  "en": "Reset to default: %{value}",
   "hu": "Visszaállítás az alapértelmezésre: %{value}"
  },
  "settings.reset_all": {
-  "en": "\"Reset all to defaults\"",
+  "en": "Reset all to defaults",
   "hu": "Minden visszaállítása az alapértelmezésre"
  },
  "settings.reset_all_none": {
-  "en": "\"Every setting is at its default\"",
+  "en": "Every setting is at its default",
   "hu": "Minden beállítás az alapértelmezésen áll"
  },
  "settings.reset_all_changed_one": {
-  "en": "\"1 setting differs from the default\"",
+  "en": "1 setting differs from the default",
   "hu": "1 beállítás eltér az alapértelmezéstől"
  },
  "settings.reset_all_changed_other": {
-  "en": "\"%{count} settings differ from the default\"",
+  "en": "%{count} settings differ from the default",
   "hu": "%{count} beállítás eltér az alapértelmezéstől"
  },
  "settings.reset_all_button": {
-  "en": "\"Reset…\"",
+  "en": "Reset…",
   "hu": "Visszaállítás…"
  },
  "settings.reset_all_title_one": {
-  "en": "\"Reset 1 setting to its default?\"",
+  "en": "Reset 1 setting to its default?",
   "hu": "Visszaállít 1 beállítást az alapértelmezésre?"
  },
  "settings.reset_all_title_other": {
-  "en": "\"Reset %{count} settings to their defaults?\"",
+  "en": "Reset %{count} settings to their defaults?",
   "hu": "Visszaállít %{count} beállítást az alapértelmezésre?"
  },
  "settings.reset_all_message": {
-  "en": "\"Appearance, browsing, tabs and the other settings go back to their defaults. Your favorites, context menu, keyboard shortcuts, the folders left out of search and how Arke works with Windows (opening folders, Win+E, the Start menu, starting at sign-in, running in the background) stay as they are.\"",
+  "en": "Appearance, browsing, tabs and the other settings go back to their defaults. Your favorites, context menu, keyboard shortcuts, the folders left out of search and how Arke works with Windows (opening folders, Win+E, the Start menu, starting at sign-in, running in the background) stay as they are.",
   "hu": "A megjelenés, a böngészés, a lapok és a többi beállítás visszaáll az alapértelmezésre. A kedvencei, a helyi menü, a billentyűparancsok, a keresésből kizárt mappák és az, ahogyan az Arke a Windowsszal együttműködik (mappák megnyitása, Win+E, Start menü, indítás bejelentkezéskor, futás a háttérben), változatlanok maradnak."
  },
  "settings.reset_page_one": {
-  "en": "\"Reset this page (1 changed)\"",
+  "en": "Reset this page (1 changed)",
   "hu": "Az oldal visszaállítása (1 módosítva)"
  },
  "settings.reset_page_other": {
-  "en": "\"Reset this page (%{count} changed)\"",
+  "en": "Reset this page (%{count} changed)",
   "hu": "Az oldal visszaállítása (%{count} módosítva)"
  },
  "settings.reset_page_title_one": {
-  "en": "\"Reset 1 setting on %{page}?\"",
+  "en": "Reset 1 setting on %{page}?",
   "hu": "Visszaállít 1 beállítást itt: %{page}?"
  },
  "settings.reset_page_title_other": {
-  "en": "\"Reset %{count} settings on %{page}?\"",
+  "en": "Reset %{count} settings on %{page}?",
   "hu": "Visszaállít %{count} beállítást itt: %{page}?"
  },
  "settings.reset_page_message": {
-  "en": "\"These go back to their defaults: %{names}.\"",
+  "en": "These go back to their defaults: %{names}.",
   "hu": "Ezek visszaállnak az alapértelmezésre: %{names}."
  },
  "settings.reset_names_separator": {
-  "en": "\", \"",
+  "en": ", ",
   "hu": ", "
  },
  "settings.reset_more_one": {
-  "en": "\" and 1 more\"",
+  "en": " and 1 more",
   "hu": " és további 1"
  },
  "settings.reset_more_other": {
-  "en": "\" and %{count} more\"",
+  "en": " and %{count} more",
   "hu": " és további %{count}"
  },
  "settings.reset_confirm": {
-  "en": "\"Reset\"",
+  "en": "Reset",
   "hu": "Visszaállítás"
  },
  "settings.reset_export_first": {
-  "en": "\"Export a backup first\"",
+  "en": "Export a backup first",
   "hu": "Előbb készítsen biztonsági mentést"
  },
  "settings.reset_done_one": {
-  "en": "\"Reset 1 setting\"",
+  "en": "Reset 1 setting",
   "hu": "1 beállítás visszaállítva"
  },
  "settings.reset_done_other": {
-  "en": "\"Reset %{count} settings\"",
+  "en": "Reset %{count} settings",
   "hu": "%{count} beállítás visszaállítva"
  },
  "settings.reset_undo": {
-  "en": "\"Undo\"",
+  "en": "Undo",
   "hu": "Visszavonás"
  }
 }

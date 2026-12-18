@@ -4,7 +4,7 @@
   "hu": "Bejelentkezés a megosztott mappába"
  },
  "net.login_intro": {
-  "en": "\"Enter the user name and password for %{name}\"",
+  "en": "Enter the user name and password for %{name}",
   "hu": "Adja meg a felhasználónevet és a jelszót ehhez: %{name}"
  },
  "net.login_ok": {
@@ -12,12 +12,20 @@
   "hu": "Bejelentkezés"
  },
  "net.map_title": {
-  "en": "\"Map network drive\"",
+  "en": "Map network drive",
   "hu": "Hálózati meghajtó csatlakoztatása"
  },
  "net.map_intro": {
-  "en": "\"Give a shared folder its own drive letter\"",
-  "hu": "Saját meghajtóbetűjel egy megosztott mappának"
+  "en": "Add a shared folder, with its own drive letter or without one",
+  "hu": "Megosztott mappa hozzáadása saját meghajtóbetűjellel vagy anélkül"
+ },
+ "net.no_letter": {
+  "en": "None",
+  "hu": "Nincs"
+ },
+ "net.location_name": {
+  "en": "%{share} on %{server}",
+  "hu": "%{share} itt: %{server}"
  },
  "net.map_ok": {
   "en": "Connect",
@@ -44,7 +52,7 @@
   "hu": "Felhasználónév (hagyja üresen a Windows-fiókja használatához)"
  },
  "net.user_hint": {
-  "en": "'name, or DOMAIN\\name'",
+  "en": "name, or DOMAIN\\name",
   "hu": "név vagy TARTOMÁNY\\név"
  },
  "net.password": {
@@ -52,11 +60,11 @@
   "hu": "Jelszó"
  },
  "net.remember": {
-  "en": "\"Remember my credentials (kept by Windows)\"",
+  "en": "Remember my credentials (kept by Windows)",
   "hu": "Hitelesítő adatok megjegyzése (a Windows tárolja)"
  },
  "net.need_folder": {
-  "en": "'Enter a shared folder, like \\\\server\\share'",
+  "en": "Enter a shared folder, like \\\\server\\share",
   "hu": "Adjon meg egy megosztott mappát, például \\\\kiszolgáló\\megosztás"
  },
  "net.need_user": {
@@ -92,7 +100,7 @@
   "hu": "Ez a meghajtóbetűjel már foglalt"
  },
  "net.disconnect_failed": {
-  "en": "\"Couldn't disconnect %{name}: %{error}\"",
+  "en": "Couldn't disconnect %{name}: %{error}",
   "hu": "Nem sikerült leválasztani: %{name}: %{error}"
  },
  "net.add_title": {
@@ -111,12 +119,20 @@
   "en": "WebDAV",
   "hu": "WebDAV"
  },
+ "net.proto_ftp": {
+  "en": "FTP",
+  "hu": "FTP"
+ },
+ "net.ftp_intro": {
+  "en": "Browse a server over FTP",
+  "hu": "Kiszolgáló böngészése FTP-n keresztül"
+ },
  "net.sftp_intro": {
   "en": "Browse a server over SSH",
   "hu": "Kiszolgáló böngészése SSH-n keresztül"
  },
  "net.dav_intro": {
-  "en": "\"Browse a WebDAV server over https (Nextcloud, NAS, ...)\"",
+  "en": "Browse a WebDAV server over https (Nextcloud, NAS, ...)",
   "hu": "WebDAV-kiszolgáló böngészése https-en keresztül (Nextcloud, NAS, ...)"
  },
  "net.remote_login_title": {
@@ -128,7 +144,7 @@
   "hu": "Kiszolgáló"
  },
  "net.host_hint": {
-  "en": "\"nas.local, or a full URL\"",
+  "en": "nas.local, or a full URL",
   "hu": "nas.local vagy teljes URL"
  },
  "net.port": {
@@ -172,7 +188,7 @@
   "hu": "Adja meg a titkos kulcsfájl elérési útját"
  },
  "net.not_remembered": {
-  "en": "\"Connected, but Windows did not save the credentials (error %{code})\"",
+  "en": "Connected, but Windows did not save the credentials (error %{code})",
   "hu": "A kapcsolat létrejött, de a Windows nem mentette a hitelesítő adatokat (hibakód: %{code})"
  },
  "net.key_pick_title": {
@@ -188,7 +204,7 @@
   "hu": "Első kapcsolódás ehhez a kiszolgálóhoz"
  },
  "net.key_new_body": {
-  "en": "\"Make sure the fingerprint below matches the server's (ask its admin if unsure).\"",
+  "en": "Make sure the fingerprint below matches the server's (ask its admin if unsure).",
   "hu": "Ellenőrizze, hogy az alábbi ujjlenyomat egyezik-e a kiszolgálóéval (ha bizonytalan, kérdezze meg a rendszergazdát)."
  },
  "net.key_trust": {
@@ -196,11 +212,11 @@
   "hu": "Megbízom benne, csatlakozás"
  },
  "net.key_changed_title": {
-  "en": "\"Warning: the server's key has changed\"",
+  "en": "Warning: the server's key has changed",
   "hu": "Figyelem: a kiszolgáló kulcsa megváltozott"
  },
  "net.key_changed_body": {
-  "en": "\"%{host} no longer has the key Arke saw before. Someone may be intercepting the connection. Only continue if you know the server was reinstalled or its key replaced.\"",
+  "en": "%{host} no longer has the key Arke saw before. Someone may be intercepting the connection. Only continue if you know the server was reinstalled or its key replaced.",
   "hu": "A(z) %{host} kulcsa már nem az, amelyet az Arke korábban látott. Lehet, hogy valaki lehallgatja a kapcsolatot. Csak akkor folytassa, ha tudja, hogy a kiszolgálót újratelepítették, vagy lecserélték a kulcsát."
  },
  "net.key_replace": {
@@ -212,23 +228,27 @@
   "hu": "Ez a kapcsolat nem titkosított"
  },
  "net.insecure_body": {
-  "en": "\"The password would be sent as plain text. Anyone on the network could read it. Allow this only for a server on a network you trust.\"",
+  "en": "The password would be sent as plain text. Anyone on the network could read it. Allow this only for a server on a network you trust.",
   "hu": "A jelszó egyszerű szövegként lenne elküldve, így a hálózaton bárki elolvashatná. Csak megbízható hálózaton lévő kiszolgálónál engedélyezze."
  },
+ "net.insecure_ftp_body": {
+  "en": "The password and the files would be sent as plain text. Anyone on the network could read them. Allow this only for a server on a network you trust.",
+  "hu": "A jelszó és a fájlok egyszerű szövegként lennének elküldve, így a hálózaton bárki elolvashatná őket. Csak megbízható hálózaton lévő kiszolgálónál engedélyezze."
+ },
  "redirect.title": {
-  "en": "\"Get it from another server?\"",
+  "en": "Get it from another server?",
   "hu": "Lekéri egy másik kiszolgálóról?"
  },
  "redirect.body": {
-  "en": "\"The server sends “%{name}” on to %{host}. Arke goes there without your user name and password, and won't ask again for this location.\"",
+  "en": "The server sends “%{name}” on to %{host}. Arke goes there without your user name and password, and won't ask again for this location.",
   "hu": "A kiszolgáló továbbküldi a(z) „%{name}” elemet ide: %{host}. Az Arke a felhasználónév és a jelszó nélkül megy oda, és ennél a helynél többé nem kérdez rá."
  },
  "redirect.sign_in_body": {
-  "en": "\"This location sends Arke on to %{host}. Arke goes there without your user name and password, and won't ask again for this location.\"",
+  "en": "This location sends Arke on to %{host}. Arke goes there without your user name and password, and won't ask again for this location.",
   "hu": "Ez a hely továbbküldi az Arkét ide: %{host}. Az Arke a felhasználónév és a jelszó nélkül megy oda, és ennél a helynél többé nem kérdez rá."
  },
  "redirect.go": {
-  "en": "\"Go there\"",
+  "en": "Go there",
   "hu": "Ugrás oda"
  },
  "net.insecure_allow": {
