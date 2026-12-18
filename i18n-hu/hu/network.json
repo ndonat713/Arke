@@ -1,0 +1,238 @@
+{
+ "net.login_title": {
+  "en": "Sign in to the shared folder",
+  "hu": "Bejelentkezés a megosztott mappába"
+ },
+ "net.login_intro": {
+  "en": "\"Enter the user name and password for %{name}\"",
+  "hu": "Adja meg a felhasználónevet és a jelszót ehhez: %{name}"
+ },
+ "net.login_ok": {
+  "en": "Sign in",
+  "hu": "Bejelentkezés"
+ },
+ "net.map_title": {
+  "en": "\"Map network drive\"",
+  "hu": "Hálózati meghajtó csatlakoztatása"
+ },
+ "net.map_intro": {
+  "en": "\"Give a shared folder its own drive letter\"",
+  "hu": "Saját meghajtóbetűjel egy megosztott mappának"
+ },
+ "net.map_ok": {
+  "en": "Connect",
+  "hu": "Csatlakozás"
+ },
+ "net.folder": {
+  "en": "Folder",
+  "hu": "Mappa"
+ },
+ "net.protocol": {
+  "en": "Connection type",
+  "hu": "Kapcsolat típusa"
+ },
+ "net.letter": {
+  "en": "Drive letter",
+  "hu": "Meghajtóbetűjel"
+ },
+ "net.user": {
+  "en": "User name",
+  "hu": "Felhasználónév"
+ },
+ "net.user_optional": {
+  "en": "User name (leave empty to use your Windows account)",
+  "hu": "Felhasználónév (hagyja üresen a Windows-fiókja használatához)"
+ },
+ "net.user_hint": {
+  "en": "'name, or DOMAIN\\name'",
+  "hu": "név vagy TARTOMÁNY\\név"
+ },
+ "net.password": {
+  "en": "Password",
+  "hu": "Jelszó"
+ },
+ "net.remember": {
+  "en": "\"Remember my credentials (kept by Windows)\"",
+  "hu": "Hitelesítő adatok megjegyzése (a Windows tárolja)"
+ },
+ "net.need_folder": {
+  "en": "'Enter a shared folder, like \\\\server\\share'",
+  "hu": "Adjon meg egy megosztott mappát, például \\\\kiszolgáló\\megosztás"
+ },
+ "net.need_user": {
+  "en": "Enter a user name",
+  "hu": "Adjon meg egy felhasználónevet"
+ },
+ "net.failed": {
+  "en": "Couldn't connect",
+  "hu": "Nem sikerült csatlakozni"
+ },
+ "net.connecting": {
+  "en": "Connecting…",
+  "hu": "Csatlakozás…"
+ },
+ "net.use_system": {
+  "en": "Use the Windows dialog…",
+  "hu": "A Windows párbeszédpaneljének használata…"
+ },
+ "net.bad_login": {
+  "en": "The user name or password is wrong",
+  "hu": "Hibás a felhasználónév vagy a jelszó"
+ },
+ "net.conflict": {
+  "en": "This server is already connected with another account. Disconnect that first.",
+  "hu": "Ez a kiszolgáló már csatlakoztatva van egy másik fiókkal. Először bontsa azt a kapcsolatot."
+ },
+ "net.not_found": {
+  "en": "That shared folder can't be found",
+  "hu": "A megosztott mappa nem található"
+ },
+ "net.letter_used": {
+  "en": "That drive letter is already in use",
+  "hu": "Ez a meghajtóbetűjel már foglalt"
+ },
+ "net.disconnect_failed": {
+  "en": "\"Couldn't disconnect %{name}: %{error}\"",
+  "hu": "Nem sikerült leválasztani: %{name}: %{error}"
+ },
+ "net.add_title": {
+  "en": "Add network location",
+  "hu": "Hálózati hely hozzáadása"
+ },
+ "net.proto_smb": {
+  "en": "Shared folder",
+  "hu": "Megosztott mappa"
+ },
+ "net.proto_sftp": {
+  "en": "SFTP",
+  "hu": "SFTP"
+ },
+ "net.proto_dav": {
+  "en": "WebDAV",
+  "hu": "WebDAV"
+ },
+ "net.sftp_intro": {
+  "en": "Browse a server over SSH",
+  "hu": "Kiszolgáló böngészése SSH-n keresztül"
+ },
+ "net.dav_intro": {
+  "en": "\"Browse a WebDAV server over https (Nextcloud, NAS, ...)\"",
+  "hu": "WebDAV-kiszolgáló böngészése https-en keresztül (Nextcloud, NAS, ...)"
+ },
+ "net.remote_login_title": {
+  "en": "Sign in to the server",
+  "hu": "Bejelentkezés a kiszolgálóra"
+ },
+ "net.host": {
+  "en": "Server",
+  "hu": "Kiszolgáló"
+ },
+ "net.host_hint": {
+  "en": "\"nas.local, or a full URL\"",
+  "hu": "nas.local vagy teljes URL"
+ },
+ "net.port": {
+  "en": "Port",
+  "hu": "Port"
+ },
+ "net.remote_path": {
+  "en": "Folder on the server (optional)",
+  "hu": "Mappa a kiszolgálón (nem kötelező)"
+ },
+ "net.user_dav": {
+  "en": "User name (optional)",
+  "hu": "Felhasználónév (nem kötelező)"
+ },
+ "net.sign_in_with": {
+  "en": "Sign in with",
+  "hu": "Bejelentkezés ezzel"
+ },
+ "net.key_file": {
+  "en": "Key file",
+  "hu": "Kulcsfájl"
+ },
+ "net.passphrase": {
+  "en": "Key passphrase (if it has one)",
+  "hu": "A kulcs jelmondata (ha van)"
+ },
+ "net.password_or_agent": {
+  "en": "Password (leave empty to use your SSH agent)",
+  "hu": "Jelszó (hagyja üresen az SSH-ügynök használatához)"
+ },
+ "net.need_host": {
+  "en": "Enter a server name or address",
+  "hu": "Adja meg a kiszolgáló nevét vagy címét"
+ },
+ "net.bad_address": {
+  "en": "Check the server name and port",
+  "hu": "Ellenőrizze a kiszolgáló nevét és a portot"
+ },
+ "net.need_key": {
+  "en": "Enter the path of your private key file",
+  "hu": "Adja meg a titkos kulcsfájl elérési útját"
+ },
+ "net.not_remembered": {
+  "en": "\"Connected, but Windows did not save the credentials (error %{code})\"",
+  "hu": "A kapcsolat létrejött, de a Windows nem mentette a hitelesítő adatokat (hibakód: %{code})"
+ },
+ "net.key_pick_title": {
+  "en": "Choose your private key file",
+  "hu": "Válassza ki a titkos kulcsfájlt"
+ },
+ "net.key_pick_filter": {
+  "en": "All files",
+  "hu": "Minden fájl"
+ },
+ "net.key_new_title": {
+  "en": "First connection to this server",
+  "hu": "Első kapcsolódás ehhez a kiszolgálóhoz"
+ },
+ "net.key_new_body": {
+  "en": "\"Make sure the fingerprint below matches the server's (ask its admin if unsure).\"",
+  "hu": "Ellenőrizze, hogy az alábbi ujjlenyomat egyezik-e a kiszolgálóéval (ha bizonytalan, kérdezze meg a rendszergazdát)."
+ },
+ "net.key_trust": {
+  "en": "Trust and connect",
+  "hu": "Megbízom benne, csatlakozás"
+ },
+ "net.key_changed_title": {
+  "en": "\"Warning: the server's key has changed\"",
+  "hu": "Figyelem: a kiszolgáló kulcsa megváltozott"
+ },
+ "net.key_changed_body": {
+  "en": "\"%{host} no longer has the key Arke saw before. Someone may be intercepting the connection. Only continue if you know the server was reinstalled or its key replaced.\"",
+  "hu": "A(z) %{host} kulcsa már nem az, amelyet az Arke korábban látott. Lehet, hogy valaki lehallgatja a kapcsolatot. Csak akkor folytassa, ha tudja, hogy a kiszolgálót újratelepítették, vagy lecserélték a kulcsát."
+ },
+ "net.key_replace": {
+  "en": "Replace key and connect",
+  "hu": "Kulcs cseréje és csatlakozás"
+ },
+ "net.insecure_title": {
+  "en": "This connection is not encrypted",
+  "hu": "Ez a kapcsolat nem titkosított"
+ },
+ "net.insecure_body": {
+  "en": "\"The password would be sent as plain text. Anyone on the network could read it. Allow this only for a server on a network you trust.\"",
+  "hu": "A jelszó egyszerű szövegként lenne elküldve, így a hálózaton bárki elolvashatná. Csak megbízható hálózaton lévő kiszolgálónál engedélyezze."
+ },
+ "redirect.title": {
+  "en": "\"Get it from another server?\"",
+  "hu": "Lekéri egy másik kiszolgálóról?"
+ },
+ "redirect.body": {
+  "en": "\"The server sends “%{name}” on to %{host}. Arke goes there without your user name and password, and won't ask again for this location.\"",
+  "hu": "A kiszolgáló továbbküldi a(z) „%{name}” elemet ide: %{host}. Az Arke a felhasználónév és a jelszó nélkül megy oda, és ennél a helynél többé nem kérdez rá."
+ },
+ "redirect.sign_in_body": {
+  "en": "\"This location sends Arke on to %{host}. Arke goes there without your user name and password, and won't ask again for this location.\"",
+  "hu": "Ez a hely továbbküldi az Arkét ide: %{host}. Az Arke a felhasználónév és a jelszó nélkül megy oda, és ennél a helynél többé nem kérdez rá."
+ },
+ "redirect.go": {
+  "en": "\"Go there\"",
+  "hu": "Ugrás oda"
+ },
+ "net.insecure_allow": {
+  "en": "Allow for this location",
+  "hu": "Engedélyezés ennél a helynél"
+ }
+}

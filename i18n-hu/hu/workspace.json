@@ -1,0 +1,970 @@
+{
+ "sidebar.this_pc": {
+  "en": "This PC",
+  "hu": "Ez a gép"
+ },
+ "sidebar.collapse": {
+  "en": "Collapse sidebar",
+  "hu": "Oldalsáv összecsukása"
+ },
+ "sidebar.peek_on": {
+  "en": "Open the sidebar when the pointer rests at the window's left edge",
+  "hu": "Az oldalsáv megnyitása, ha a mutató az ablak bal szélén pihen"
+ },
+ "sidebar.peek_off": {
+  "en": "Don't open the sidebar when the pointer rests at the window's left edge",
+  "hu": "Ne nyíljon meg az oldalsáv, ha a mutató az ablak bal szélén pihen"
+ },
+ "sidebar.expand": {
+  "en": "Expand sidebar",
+  "hu": "Oldalsáv kibontása"
+ },
+ "sidebar.tabs": {
+  "en": "Tabs",
+  "hu": "Lapok"
+ },
+ "sidebar.new_tab": {
+  "en": "New tab",
+  "hu": "Új lap"
+ },
+ "sidebar.tile_tooltip": {
+  "en": "\"%{path} (middle-click opens a new tab)\"",
+  "hu": "%{path} (középső kattintás: új lap)"
+ },
+ "sidebar.search_network": {
+  "en": "\"Include in PC search\"",
+  "hu": "Belefoglalás a gépen való keresésbe"
+ },
+ "sidebar.unsearch_network": {
+  "en": "\"Exclude from PC search\"",
+  "hu": "Kizárás a gépen való keresésből"
+ },
+ "sidebar.add_location": {
+  "en": "Add network location…",
+  "hu": "Hálózati hely hozzáadása…"
+ },
+ "palette.placeholder": {
+  "en": "Type a folder or path, or > for commands",
+  "hu": "Írjon be egy mappát vagy elérési utat, parancsokhoz pedig >-t"
+ },
+ "palette.current": {
+  "en": "New tab here",
+  "hu": "Új lap itt"
+ },
+ "palette.typed": {
+  "en": "Go to this path",
+  "hu": "Ugrás erre az elérési útra"
+ },
+ "palette.tab": {
+  "en": "Switch to tab",
+  "hu": "Váltás a lapra"
+ },
+ "palette.recent": {
+  "en": "Recent",
+  "hu": "Legutóbbi"
+ },
+ "palette.place": {
+  "en": "Place",
+  "hu": "Hely"
+ },
+ "palette.no_match": {
+  "en": "\"No matching places; type a full path to go there\"",
+  "hu": "Nincs egyező hely; a teljes elérési út beírásával odaugorhat"
+ },
+ "palette.hint_open": {
+  "en": "Open in new tab",
+  "hu": "Megnyitás új lapon"
+ },
+ "palette.hint_split": {
+  "en": "\"Open side by side\"",
+  "hu": "Megnyitás egymás mellett"
+ },
+ "palette.find_files_hint": {
+  "en": "\"Find files: search box at the top right (Ctrl+F)\"",
+  "hu": "Fájlok keresése: keresőmező a jobb felső sarokban (Ctrl+F)"
+ },
+ "palette.hint_close": {
+  "en": "Close",
+  "hu": "Bezárás"
+ },
+ "sidebar.favorites": {
+  "en": "Favorites",
+  "hu": "Kedvencek"
+ },
+ "sidebar.hide_section": {
+  "en": "Hide",
+  "hu": "Elrejtés"
+ },
+ "sidebar.hide_place": {
+  "en": "Hide from sidebar",
+  "hu": "Elrejtés az oldalsávról"
+ },
+ "sidebar.pinned_hint": {
+  "en": "\"Right-click a folder › Add to favorites\"",
+  "hu": "Kattintson jobb gombbal egy mappára › Hozzáadás a kedvencekhez"
+ },
+ "sidebar.open_in_new_tab": {
+  "en": "Open in new tab",
+  "hu": "Megnyitás új lapon"
+ },
+ "sidebar.move_to_list": {
+  "en": "Move to the list below",
+  "hu": "Áthelyezés az alábbi listába"
+ },
+ "sidebar.move_to_tiles": {
+  "en": "Move to the tiles",
+  "hu": "Áthelyezés a csempék közé"
+ },
+ "sidebar.show_all_as_list": {
+  "en": "Show all as list",
+  "hu": "Mind megjelenítése listaként"
+ },
+ "sidebar.pinned_to_list": {
+  "en": "\"Tiles are full; added to the list below\"",
+  "hu": "A csempék megteltek; hozzáadva az alábbi listához"
+ },
+ "sidebar.favorite_removed": {
+  "en": "\"Removed from favorites\"",
+  "hu": "Eltávolítva a kedvencek közül"
+ },
+ "sidebar.recycle_on_home": {
+  "en": "\"The Recycle Bin is on the Home page now, next to the drives.\"",
+  "hu": "A Lomtár mostantól a Kezdőlapon van, a meghajtók mellett."
+ },
+ "sidebar.duplicate_tab": {
+  "en": "Duplicate tab",
+  "hu": "Lap kettőzése"
+ },
+ "sidebar.close_other_tabs": {
+  "en": "Close other tabs",
+  "hu": "A többi lap bezárása"
+ },
+ "sidebar.close_tabs_right": {
+  "en": "Close tabs to the right",
+  "hu": "A jobbra lévő lapok bezárása"
+ },
+ "sidebar.close_tabs_below": {
+  "en": "Close tabs below",
+  "hu": "Az alatta lévő lapok bezárása"
+ },
+ "sidebar.close_duplicate_tabs": {
+  "en": "Close duplicate tabs",
+  "hu": "Ismétlődő lapok bezárása"
+ },
+ "sidebar.reopen_closed_tab": {
+  "en": "Reopen closed tab",
+  "hu": "Bezárt lap újranyitása"
+ },
+ "sidebar.drop_to_list": {
+  "en": "\"Drop here to add to the list\"",
+  "hu": "Ejtse ide a listához adáshoz"
+ },
+ "sidebar.eject": {
+  "en": "Eject",
+  "hu": "Kiadás"
+ },
+ "home.title": {
+  "en": "Home",
+  "hu": "Kezdőlap"
+ },
+ "home.move_to_sidebar_list": {
+  "en": "Move to the list in the sidebar",
+  "hu": "Áthelyezés az oldalsáv listájába"
+ },
+ "home.recent": {
+  "en": "Recent files",
+  "hu": "Legutóbbi fájlok"
+ },
+ "home.drives": {
+  "en": "Drives",
+  "hu": "Meghajtók"
+ },
+ "home.network": {
+  "en": "Network locations",
+  "hu": "Hálózati helyek"
+ },
+ "home.just_now": {
+  "en": "Just now",
+  "hu": "Az imént"
+ },
+ "home.minutes_ago_one": {
+  "en": "\"%{count} minute ago\"",
+  "hu": "%{count} perce"
+ },
+ "home.minutes_ago_other": {
+  "en": "\"%{count} minutes ago\"",
+  "hu": "%{count} perce"
+ },
+ "home.hours_ago_one": {
+  "en": "\"%{count} hour ago\"",
+  "hu": "%{count} órája"
+ },
+ "home.hours_ago_other": {
+  "en": "\"%{count} hours ago\"",
+  "hu": "%{count} órája"
+ },
+ "home.yesterday": {
+  "en": "Yesterday",
+  "hu": "Tegnap"
+ },
+ "home.days_ago_one": {
+  "en": "\"%{count} day ago\"",
+  "hu": "%{count} napja"
+ },
+ "home.days_ago_other": {
+  "en": "\"%{count} days ago\"",
+  "hu": "%{count} napja"
+ },
+ "home.loading": {
+  "en": "Loading…",
+  "hu": "Betöltés…"
+ },
+ "home.no_recent": {
+  "en": "No recent files yet",
+  "hu": "Még nincsenek legutóbbi fájlok"
+ },
+ "home.reveal": {
+  "en": "Show in folder",
+  "hu": "Megjelenítés a mappában"
+ },
+ "home.space": {
+  "en": "\"%{free} free of %{total}\"",
+  "hu": "%{free} szabad / %{total}"
+ },
+ "sidebar.close_tab": {
+  "en": "Close tab",
+  "hu": "Lap bezárása"
+ },
+ "sidebar.scroll_tabs_left": {
+  "en": "Scroll tabs left",
+  "hu": "Lapok görgetése balra"
+ },
+ "sidebar.scroll_tabs_right": {
+  "en": "Scroll tabs right",
+  "hu": "Lapok görgetése jobbra"
+ },
+ "sidebar.close_side": {
+  "en": "Close active side",
+  "hu": "Aktív oldal bezárása"
+ },
+ "sidebar.unsplit": {
+  "en": "\"Back to one pane\"",
+  "hu": "Vissza egy panelre"
+ },
+ "sidebar.tabs_to_top": {
+  "en": "Move tabs to the top",
+  "hu": "Lapok áthelyezése felülre"
+ },
+ "sidebar.tabs_to_side": {
+  "en": "Move tabs to the sidebar",
+  "hu": "Lapok áthelyezése az oldalsávra"
+ },
+ "sidebar.network": {
+  "en": "Network",
+  "hu": "Hálózat"
+ },
+ "sidebar.network_hint": {
+  "en": "Shared folders you open show up here",
+  "hu": "A megnyitott megosztott mappák itt jelennek meg"
+ },
+ "sidebar.share_label": {
+  "en": "\"%{share} (%{server})\"",
+  "hu": "%{share} (%{server})"
+ },
+ "sidebar.map_drive": {
+  "en": "Map network drive…",
+  "hu": "Hálózati meghajtó csatlakoztatása…"
+ },
+ "sidebar.disconnect_drive": {
+  "en": "Disconnect network drive",
+  "hu": "Hálózati meghajtó leválasztása"
+ },
+ "sidebar.require_secure": {
+  "en": "\"Require a secure connection\"",
+  "hu": "Biztonságos kapcsolat megkövetelése"
+ },
+ "sidebar.forget_share": {
+  "en": "Remove from this list",
+  "hu": "Eltávolítás ebből a listából"
+ },
+ "palette.workspace": {
+  "en": "Workspace",
+  "hu": "Munkaterület"
+ },
+ "sidebar.pin_tab": {
+  "en": "Pin tab",
+  "hu": "Lap rögzítése"
+ },
+ "sidebar.unpin_tab": {
+  "en": "Unpin tab",
+  "hu": "Lap rögzítésének feloldása"
+ },
+ "sidebar.tab_pinned": {
+  "en": "Pinned",
+  "hu": "Rögzítve"
+ },
+ "sidebar.add_favorite": {
+  "en": "Add to favorites",
+  "hu": "Hozzáadás a kedvencekhez"
+ },
+ "sidebar.follow_folder": {
+  "en": "Expand to open folder",
+  "hu": "Kibontás a megnyitott mappáig"
+ },
+ "sidebar.add_back_defaults": {
+  "en": "Add back default folders",
+  "hu": "Alapértelmezett mappák visszaadása"
+ },
+ "sidebar.remove_favorite": {
+  "en": "Remove from favorites",
+  "hu": "Eltávolítás a kedvencek közül"
+ },
+ "sidebar.drop_to_pin_tab": {
+  "en": "Drop here to pin",
+  "hu": "Ejtse ide a rögzítéshez"
+ },
+ "sidebar.close_all_tabs": {
+  "en": "Close all tabs",
+  "hu": "Minden lap bezárása"
+ },
+ "workspaces.title": {
+  "en": "Workspaces",
+  "hu": "Munkaterületek"
+ },
+ "workspaces.intro": {
+  "en": "Save these tabs to come back to them later. Opening a workspace replaces the open tabs; pinned tabs stay.",
+  "hu": "Mentse el ezeket a lapokat, hogy később visszatérhessen hozzájuk. Egy munkaterület megnyitása lecseréli a nyitott lapokat; a rögzített lapok megmaradnak."
+ },
+ "workspaces.name_hint": {
+  "en": "Name",
+  "hu": "Név"
+ },
+ "workspaces.default_name": {
+  "en": "Workspace",
+  "hu": "Munkaterület"
+ },
+ "workspaces.save": {
+  "en": "Save",
+  "hu": "Mentés"
+ },
+ "workspaces.replace": {
+  "en": "Replace",
+  "hu": "Csere"
+ },
+ "workspaces.saved": {
+  "en": "Saved",
+  "hu": "Mentve"
+ },
+ "workspaces.none": {
+  "en": "No saved workspaces yet",
+  "hu": "Még nincsenek mentett munkaterületek"
+ },
+ "workspaces.rename": {
+  "en": "Rename",
+  "hu": "Átnevezés"
+ },
+ "workspaces.delete": {
+  "en": "Delete",
+  "hu": "Törlés"
+ },
+ "workspaces.deleted": {
+  "en": "Deleted workspace “%{name}”",
+  "hu": "Munkaterület törölve: „%{name}”"
+ },
+ "workspaces.name_empty": {
+  "en": "Type a name",
+  "hu": "Írjon be egy nevet"
+ },
+ "workspaces.name_taken": {
+  "en": "Another workspace has this name",
+  "hu": "Már van ilyen nevű munkaterület"
+ },
+ "workspaces.tabs_one": {
+  "en": "1 tab",
+  "hu": "1 lap"
+ },
+ "workspaces.tabs_other": {
+  "en": "\"%{count} tabs\"",
+  "hu": "%{count} lap"
+ },
+ "workspaces.tabs_split_one": {
+  "en": "\"1 tab, %{panes} panes\"",
+  "hu": "1 lap, %{panes} panel"
+ },
+ "workspaces.tabs_split_other": {
+  "en": "\"%{count} tabs, %{panes} panes\"",
+  "hu": "%{count} lap, %{panes} panel"
+ },
+ "workspaces.save_tabs": {
+  "en": "\"Save tabs as workspace…\"",
+  "hu": "Lapok mentése munkaterületként…"
+ },
+ "workspaces.more": {
+  "en": "\"More workspaces…\"",
+  "hu": "További munkaterületek…"
+ },
+ "workspaces.update": {
+  "en": "\"Update with current tabs\"",
+  "hu": "Frissítés a jelenlegi lapokkal"
+ },
+ "workspaces.updated": {
+  "en": "\"Updated workspace “%{name}” with the current tabs\"",
+  "hu": "A(z) „%{name}” munkaterület frissítve a jelenlegi lapokkal"
+ },
+ "workspaces.name_more": {
+  "en": "\"%{name} + %{count}\"",
+  "hu": "%{name} + %{count}"
+ },
+ "a11y.sidebar": {
+  "en": "Navigation pane",
+  "hu": "Navigációs ablaktábla"
+ },
+ "a11y.address": {
+  "en": "Address",
+  "hu": "Cím"
+ },
+ "a11y.toolbar": {
+  "en": "Command bar",
+  "hu": "Parancssáv"
+ },
+ "a11y.context_menu": {
+  "en": "Context menu",
+  "hu": "Helyi menü"
+ },
+ "a11y.results": {
+  "en": "Results",
+  "hu": "Találatok"
+ },
+ "a11y.subfolders_of": {
+  "en": "\"Subfolders of %{name}\"",
+  "hu": "%{name} almappái"
+ },
+ "a11y.subfolders": {
+  "en": "Subfolders",
+  "hu": "Almappák"
+ },
+ "a11y.roots": {
+  "en": "Drives and places",
+  "hu": "Meghajtók és helyek"
+ },
+ "a11y.more_folders": {
+  "en": "Hidden levels",
+  "hu": "Rejtett szintek"
+ },
+ "a11y.position": {
+  "en": "\"%{position} of %{count}\"",
+  "hu": "%{position} / %{count}"
+ },
+ "a11y.clear_filter": {
+  "en": "Clear",
+  "hu": "Törlés"
+ },
+ "a11y.select_item": {
+  "en": "Select",
+  "hu": "Kijelölés"
+ },
+ "palette.hint_run": {
+  "en": "Run",
+  "hu": "Futtatás"
+ },
+ "cmd.command_palette": {
+  "en": "Show all commands",
+  "hu": "Minden parancs megjelenítése"
+ },
+ "cmd.go_to_folder": {
+  "en": "Go to folder",
+  "hu": "Ugrás mappára"
+ },
+ "cmd.new_tab": {
+  "en": "New tab",
+  "hu": "Új lap"
+ },
+ "cmd.duplicate_tab": {
+  "en": "Duplicate tab",
+  "hu": "Lap kettőzése"
+ },
+ "cmd.open_terminal": {
+  "en": "Open in Terminal",
+  "hu": "Megnyitás terminálban"
+ },
+ "cmd.new_window": {
+  "en": "New window",
+  "hu": "Új ablak"
+ },
+ "cmd.close_tab": {
+  "en": "Close tab",
+  "hu": "Lap bezárása"
+ },
+ "cmd.reopen_closed_tab": {
+  "en": "Reopen closed tab",
+  "hu": "Bezárt lap újranyitása"
+ },
+ "cmd.next_tab": {
+  "en": "Next tab",
+  "hu": "Következő lap"
+ },
+ "cmd.prev_tab": {
+  "en": "Previous tab",
+  "hu": "Előző lap"
+ },
+ "cmd.toggle_sync_browsing": {
+  "en": "Synchronized browsing",
+  "hu": "Szinkronizált böngészés"
+ },
+ "cmd.compare_folders": {
+  "en": "Compare folders",
+  "hu": "Mappák összehasonlítása"
+ },
+ "cmd.toggle_sidebar": {
+  "en": "Collapse or expand the sidebar",
+  "hu": "Oldalsáv összecsukása vagy kibontása"
+ },
+ "cmd.focus_next_region": {
+  "en": "Move to the next part of the window",
+  "hu": "Ugrás az ablak következő részére"
+ },
+ "cmd.focus_prev_region": {
+  "en": "Move to the previous part of the window",
+  "hu": "Ugrás az ablak előző részére"
+ },
+ "cmd.open_workspaces": {
+  "en": "Workspaces",
+  "hu": "Munkaterületek"
+ },
+ "cmd.open_settings": {
+  "en": "Settings",
+  "hu": "Beállítások"
+ },
+ "cmd.open_setup_guide": {
+  "en": "Welcome page",
+  "hu": "Üdvözlőoldal"
+ },
+ "cmd.edit_layout": {
+  "en": "Edit layout",
+  "hu": "Elrendezés szerkesztése"
+ },
+ "cmd.go_up": {
+  "en": "Up one level",
+  "hu": "Egy szinttel feljebb"
+ },
+ "cmd.go_home": {
+  "en": "Go to Home",
+  "hu": "Ugrás a Kezdőlapra"
+ },
+ "cmd.go_back": {
+  "en": "Back",
+  "hu": "Vissza"
+ },
+ "cmd.go_forward": {
+  "en": "Forward",
+  "hu": "Előre"
+ },
+ "cmd.focus_path_bar": {
+  "en": "Edit the path",
+  "hu": "Elérési út szerkesztése"
+ },
+ "cmd.focus_filter": {
+  "en": "Filter this folder",
+  "hu": "Szűrés ebben a mappában"
+ },
+ "cmd.focus_search": {
+  "en": "Search subfolders",
+  "hu": "Keresés az almappákban"
+ },
+ "cmd.focus_computer_search": {
+  "en": "Search this PC",
+  "hu": "Keresés ezen a gépen"
+ },
+ "cmd.global_search": {
+  "en": "Bring Arke forward and search this PC",
+  "hu": "Az Arke előtérbe hozása és keresés ezen a gépen"
+ },
+ "cmd.refresh": {
+  "en": "Refresh",
+  "hu": "Frissítés"
+ },
+ "cmd.toggle_search_mode": {
+  "en": "Switch search mode",
+  "hu": "Keresési mód váltása"
+ },
+ "cmd.toggle_hidden": {
+  "en": "Show or hide hidden files",
+  "hu": "Rejtett fájlok megjelenítése vagy elrejtése"
+ },
+ "cmd.toggle_extensions": {
+  "en": "Show or hide file name extensions",
+  "hu": "Fájlkiterjesztések megjelenítése vagy elrejtése"
+ },
+ "cmd.collapse_all_groups": {
+  "en": "Collapse all groups",
+  "hu": "Minden csoport összecsukása"
+ },
+ "cmd.expand_all_groups": {
+  "en": "Expand all groups",
+  "hu": "Minden csoport kibontása"
+ },
+ "cmd.toggle_preview_details": {
+  "en": "Show or hide the preview's details",
+  "hu": "Az előnézet részleteinek megjelenítése vagy elrejtése"
+ },
+ "cmd.copy_as_path": {
+  "en": "Copy as path",
+  "hu": "Másolás elérési útként"
+ },
+ "cmd.add_to_shelf": {
+  "en": "Add to shelf",
+  "hu": "Hozzáadás a polchoz"
+ },
+ "cmd.copy": {
+  "en": "Copy",
+  "hu": "Másolás"
+ },
+ "cmd.cut": {
+  "en": "Cut",
+  "hu": "Kivágás"
+ },
+ "cmd.paste": {
+  "en": "Paste",
+  "hu": "Beillesztés"
+ },
+ "cmd.delete": {
+  "en": "Delete",
+  "hu": "Törlés"
+ },
+ "cmd.delete_permanently": {
+  "en": "Delete permanently",
+  "hu": "Végleges törlés"
+ },
+ "cmd.rename": {
+  "en": "Rename",
+  "hu": "Átnevezés"
+ },
+ "cmd.new_folder": {
+  "en": "New folder",
+  "hu": "Új mappa"
+ },
+ "cmd.undo": {
+  "en": "Undo",
+  "hu": "Visszavonás"
+ },
+ "cmd.redo": {
+  "en": "Redo",
+  "hu": "Újra"
+ },
+ "cmd.view_details": {
+  "en": "Details view",
+  "hu": "Részletek nézet"
+ },
+ "cmd.view_icons_extra_large": {
+  "en": "Extra large icons view",
+  "hu": "Extra nagy ikonok nézet"
+ },
+ "cmd.view_icons": {
+  "en": "Large icons view",
+  "hu": "Nagy ikonok nézet"
+ },
+ "cmd.view_icons_medium": {
+  "en": "Medium icons view",
+  "hu": "Közepes ikonok nézet"
+ },
+ "cmd.view_icons_small": {
+  "en": "Small icons view",
+  "hu": "Kis ikonok nézet"
+ },
+ "cmd.view_list": {
+  "en": "\"List view\"",
+  "hu": "Lista nézet"
+ },
+ "cmd.view_columns": {
+  "en": "Columns view",
+  "hu": "Oszlopok nézet"
+ },
+ "cmd.view_photos": {
+  "en": "\"Photos view\"",
+  "hu": "Fényképek nézet"
+ },
+ "cmd.toggle_tree": {
+  "en": "Expand folders in the list",
+  "hu": "Mappák kibontása a listában"
+ },
+ "cmd.quick_look": {
+  "en": "Quick Look",
+  "hu": "Gyorsnézet"
+ },
+ "cmd.select_all": {
+  "en": "Select all",
+  "hu": "Az összes kijelölése"
+ },
+ "cmd.fit_columns": {
+  "en": "Size all columns to fit",
+  "hu": "Minden oszlop szélességének igazítása"
+ },
+ "cmd.invert_selection": {
+  "en": "Invert selection",
+  "hu": "Kijelölés megfordítása"
+ },
+ "cmd.open_in_split": {
+  "en": "Open folder in split pane",
+  "hu": "Mappa megnyitása osztott panelen"
+ },
+ "cmd.open_in_new_tab": {
+  "en": "Open in new tab",
+  "hu": "Megnyitás új lapon"
+ },
+ "cmd.open_location": {
+  "en": "Open file location",
+  "hu": "Fájl helyének megnyitása"
+ },
+ "cmd.focus_next_stop": {
+  "en": "Move to the next control",
+  "hu": "Ugrás a következő vezérlőre"
+ },
+ "cmd.focus_prev_stop": {
+  "en": "Move to the previous control",
+  "hu": "Ugrás az előző vezérlőre"
+ },
+ "cmd.focus_other_pane": {
+  "en": "Switch to the other pane",
+  "hu": "Váltás a másik panelre"
+ },
+ "cmd.copy_to_peer": {
+  "en": "Copy to the other pane",
+  "hu": "Másolás a másik panelre"
+ },
+ "cmd.move_to_peer": {
+  "en": "Move to the other pane",
+  "hu": "Áthelyezés a másik panelre"
+ },
+ "layout.back": {
+  "en": "\"Back\"",
+  "hu": "Vissza"
+ },
+ "layout.forward": {
+  "en": "\"Forward\"",
+  "hu": "Előre"
+ },
+ "layout.refresh": {
+  "en": "\"Refresh\"",
+  "hu": "Frissítés"
+ },
+ "layout.edit": {
+  "en": "\"Edit layout\"",
+  "hu": "Elrendezés szerkesztése"
+ },
+ "layout.sidebar_toggle": {
+  "en": "\"Sidebar button\"",
+  "hu": "Oldalsáv gomb"
+ },
+ "layout.edit_menu": {
+  "en": "\"Edit layout…\"",
+  "hu": "Elrendezés szerkesztése…"
+ },
+ "layout.done": {
+  "en": "\"Done\"",
+  "hu": "Kész"
+ },
+ "layout.tip": {
+  "en": "\"Drag the buttons to move them; Esc cancels.\"",
+  "hu": "Húzza a gombokat az áthelyezésükhöz; az Esc megszakítja."
+ },
+ "layout.keys": {
+  "en": "\"Shift+Alt with an arrow key moves the item, Delete hides it, Enter shows it again; Esc cancels.\"",
+  "hu": "A Shift+Alt és egy nyílbillentyű áthelyezi az elemet, a Delete elrejti, az Enter újra megjeleníti; az Esc megszakítja."
+ },
+ "layout.unshown": {
+  "en": "\"Not shown here now\"",
+  "hu": "Most itt nem látható"
+ },
+ "layout.tag_selection": {
+  "en": "\"With a selection\"",
+  "hu": "Kijelöléskor"
+ },
+ "layout.tag_split": {
+  "en": "\"In split view\"",
+  "hu": "Osztott nézetben"
+ },
+ "layout.tag_paste": {
+  "en": "\"With something to paste\"",
+  "hu": "Ha van mit beilleszteni"
+ },
+ "layout.tag_more": {
+  "en": "\"In “⋯” now\"",
+  "hu": "Most a „⋯” alatt"
+ },
+ "layout.tray": {
+  "en": "\"Hidden items\"",
+  "hu": "Rejtett elemek"
+ },
+ "layout.tray_empty": {
+  "en": "\"Drag an item here to hide it\"",
+  "hu": "Húzzon ide egy elemet az elrejtéséhez"
+ },
+ "layout.scene": {
+  "en": "\"Preview the pane bar\"",
+  "hu": "A panelsáv előnézete"
+ },
+ "layout.scene_all": {
+  "en": "\"All buttons\"",
+  "hu": "Minden gomb"
+ },
+ "layout.scene_plain": {
+  "en": "\"Nothing selected\"",
+  "hu": "Nincs kijelölés"
+ },
+ "layout.scene_selected": {
+  "en": "\"Files selected\"",
+  "hu": "Kijelölt fájlok"
+ },
+ "layout.scene_split": {
+  "en": "\"Selected in split view\"",
+  "hu": "Kijelölés osztott nézetben"
+ },
+ "layout.hidden_tag": {
+  "en": "\"Hidden, click to show\"",
+  "hu": "Rejtett, kattintson a megjelenítéshez"
+ },
+ "layout.path_box": {
+  "en": "\"Path\"",
+  "hu": "Elérési út"
+ },
+ "layout.drop_here": {
+  "en": "\"Drop here\"",
+  "hu": "Ejtse ide"
+ },
+ "layout.cant_hide": {
+  "en": "\"%{name} can't be hidden\"",
+  "hu": "%{name} nem rejthető el"
+ },
+ "layout.reset_all": {
+  "en": "\"Reset all\"",
+  "hu": "Minden visszaállítása"
+ },
+ "layout.reset_all_done": {
+  "en": "\"Layout reset\"",
+  "hu": "Elrendezés visszaállítva"
+ },
+ "layout.strip_place": {
+  "en": "\"Tabs\"",
+  "hu": "Lapok"
+ },
+ "layout.bin": {
+  "en": "\"Drop here to hide\"",
+  "hu": "Ejtse ide az elrejtéshez"
+ },
+ "layout.nav_group": {
+  "en": "\"Navigation buttons\"",
+  "hu": "Navigációs gombok"
+ },
+ "layout.region_sidebar": {
+  "en": "\"Sidebar sections\"",
+  "hu": "Oldalsáv szakaszai"
+ },
+ "layout.region_actions": {
+  "en": "\"Pane bar buttons\"",
+  "hu": "Panelsáv gombjai"
+ },
+ "layout.region_tools": {
+  "en": "\"View tools\"",
+  "hu": "Nézeteszközök"
+ },
+ "layout.place_sidebar_top": {
+  "en": "\"Sidebar's top row\"",
+  "hu": "Az oldalsáv felső sora"
+ },
+ "layout.place_pane_bar": {
+  "en": "\"Pane bar\"",
+  "hu": "Panelsáv"
+ },
+ "layout.place_title_bar": {
+  "en": "\"Title bar\"",
+  "hu": "Címsor"
+ },
+ "layout.place_own_row": {
+  "en": "\"Row of their own\"",
+  "hu": "Saját sor"
+ },
+ "layout.peer": {
+  "en": "\"Copy to and Move to the other side\"",
+  "hu": "Másolás és áthelyezés a másik oldalra"
+ },
+ "layout.view": {
+  "en": "\"View switcher\"",
+  "hu": "Nézetváltó"
+ },
+ "layout.preview": {
+  "en": "\"Preview pane\"",
+  "hu": "Előnézeti panel"
+ },
+ "layout.split": {
+  "en": "\"Split view\"",
+  "hu": "Osztott nézet"
+ },
+ "layout.move_up": {
+  "en": "\"Move up\"",
+  "hu": "Mozgatás fel"
+ },
+ "layout.move_down": {
+  "en": "\"Move down\"",
+  "hu": "Mozgatás le"
+ },
+ "layout.move_left": {
+  "en": "\"Move left\"",
+  "hu": "Mozgatás balra"
+ },
+ "layout.move_right": {
+  "en": "\"Move right\"",
+  "hu": "Mozgatás jobbra"
+ },
+ "layout.hide_item": {
+  "en": "\"Hide “%{name}”\"",
+  "hu": "„%{name}” elrejtése"
+ },
+ "layout.show_hidden": {
+  "en": "\"Show hidden items\"",
+  "hu": "Rejtett elemek megjelenítése"
+ },
+ "layout.reset_nav": {
+  "en": "\"Reset navigation buttons\"",
+  "hu": "Navigációs gombok visszaállítása"
+ },
+ "layout.reset_pane_bar": {
+  "en": "\"Reset pane bar\"",
+  "hu": "Panelsáv visszaállítása"
+ },
+ "layout.reset_sidebar": {
+  "en": "\"Reset sidebar sections\"",
+  "hu": "Oldalsáv szakaszainak visszaállítása"
+ },
+ "layout.nav_reset": {
+  "en": "\"Navigation buttons reset\"",
+  "hu": "Navigációs gombok visszaállítva"
+ },
+ "layout.pane_bar_reset": {
+  "en": "\"Pane bar reset\"",
+  "hu": "Panelsáv visszaállítva"
+ },
+ "layout.sidebar_reset": {
+  "en": "\"Sidebar sections reset\"",
+  "hu": "Oldalsáv szakaszai visszaállítva"
+ },
+ "layout.to_pane_bar": {
+  "en": "\"Move to pane bar\"",
+  "hu": "Áthelyezés a panelsávra"
+ },
+ "layout.to_sidebar": {
+  "en": "\"Move to sidebar\"",
+  "hu": "Áthelyezés az oldalsávra"
+ },
+ "layout.moved": {
+  "en": "\"%{name}, %{position}\"",
+  "hu": "%{name}, %{position}"
+ },
+ "layout.hidden_done": {
+  "en": "\"%{name} hidden\"",
+  "hu": "%{name} elrejtve"
+ },
+ "layout.shown_done": {
+  "en": "\"%{name} shown\"",
+  "hu": "%{name} megjelenítve"
+ }
+}

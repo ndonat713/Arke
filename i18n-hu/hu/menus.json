@@ -1,0 +1,974 @@
+{
+ "window.minimize": {
+  "en": "Minimize",
+  "hu": "Kis méret"
+ },
+ "window.maximize": {
+  "en": "Maximize",
+  "hu": "Teljes méret"
+ },
+ "window.restore": {
+  "en": "Restore",
+  "hu": "Előző méret"
+ },
+ "window.close": {
+  "en": "Close window",
+  "hu": "Ablak bezárása"
+ },
+ "ctx.paste": {
+  "en": "Paste",
+  "hu": "Beillesztés"
+ },
+ "ctx.new_folder": {
+  "en": "New folder",
+  "hu": "Új mappa"
+ },
+ "ctx.new_folder_tip": {
+  "en": "New folder (Ctrl+Shift+N)",
+  "hu": "Új mappa (Ctrl+Shift+N)"
+ },
+ "ctx.view_details": {
+  "en": "Details (Ctrl+Shift+6)",
+  "hu": "Részletek (Ctrl+Shift+6)"
+ },
+ "ctx.view_icons": {
+  "en": "Large icons (Ctrl+Shift+2)",
+  "hu": "Nagy ikonok (Ctrl+Shift+2)"
+ },
+ "ctx.view_icons_xl": {
+  "en": "Extra large icons (Ctrl+Shift+1)",
+  "hu": "Extra nagy ikonok (Ctrl+Shift+1)"
+ },
+ "ctx.view_icons_medium": {
+  "en": "Medium icons (Ctrl+Shift+3)",
+  "hu": "Közepes ikonok (Ctrl+Shift+3)"
+ },
+ "ctx.view_icons_small": {
+  "en": "Small icons (Ctrl+Shift+4)",
+  "hu": "Kis ikonok (Ctrl+Shift+4)"
+ },
+ "ctx.view_icons_custom": {
+  "en": "\"Icons, %{px} px\"",
+  "hu": "Ikonok, %{px} képpont"
+ },
+ "ctx.split_on": {
+  "en": "\"Split into two panes\"",
+  "hu": "Felosztás két panelre"
+ },
+ "ctx.split_off": {
+  "en": "\"Back to one pane\"",
+  "hu": "Vissza egy panelre"
+ },
+ "menu.set_background": {
+  "en": "Set as Arke background",
+  "hu": "Beállítás az Arke háttereként"
+ },
+ "menu.import_settings": {
+  "en": "Import as Arke settings",
+  "hu": "Importálás Arke-beállításként"
+ },
+ "openwith.title": {
+  "en": "Open with",
+  "hu": "Társítás"
+ },
+ "openwith.placeholder": {
+  "en": "Path to a program (.exe) to add",
+  "hu": "A hozzáadandó program (.exe) elérési útja"
+ },
+ "openwith.add": {
+  "en": "Add another program",
+  "hu": "Másik program hozzáadása"
+ },
+ "openwith.pick_title": {
+  "en": "Choose a program",
+  "hu": "Program kiválasztása"
+ },
+ "openwith.filter": {
+  "en": "Programs",
+  "hu": "Programok"
+ },
+ "openwith.remove": {
+  "en": "Remove",
+  "hu": "Eltávolítás"
+ },
+ "menu.open_terminal": {
+  "en": "\"Open in Terminal\"",
+  "hu": "Megnyitás terminálban"
+ },
+ "menu.fit_column": {
+  "en": "Size column to fit",
+  "hu": "Oszlopszélesség igazítása"
+ },
+ "menu.fit_columns": {
+  "en": "Size all columns to fit",
+  "hu": "Minden oszlop szélességének igazítása"
+ },
+ "menu.reset_column_order": {
+  "en": "Reset column order",
+  "hu": "Oszlopsorrend visszaállítása"
+ },
+ "menu.group_by": {
+  "en": "Group by",
+  "hu": "Csoportosítás"
+ },
+ "menu.group_none": {
+  "en": "None",
+  "hu": "Nincs"
+ },
+ "menu.group_same_as_sort": {
+  "en": "Same as sort",
+  "hu": "A rendezés szerint"
+ },
+ "menu.folders_own_group": {
+  "en": "Folders as their own group",
+  "hu": "Mappák külön csoportban"
+ },
+ "menu.collapse_all_groups": {
+  "en": "Collapse all groups",
+  "hu": "Minden csoport összecsukása"
+ },
+ "menu.expand_all_groups": {
+  "en": "Expand all groups",
+  "hu": "Minden csoport kibontása"
+ },
+ "menu.new": {
+  "en": "New",
+  "hu": "Új"
+ },
+ "menu.new_folder": {
+  "en": "New folder",
+  "hu": "Új mappa"
+ },
+ "menu.new_sub_folder": {
+  "en": "Folder",
+  "hu": "Mappa"
+ },
+ "menu.new_shortcut": {
+  "en": "Shortcut",
+  "hu": "Parancsikon"
+ },
+ "menu.new_file_in": {
+  "en": "\"New file…\"",
+  "hu": "Új fájl…"
+ },
+ "menu.new_folder_in": {
+  "en": "\"New folder…\"",
+  "hu": "Új mappa…"
+ },
+ "menu.search_in_folder": {
+  "en": "\"Search in this folder\"",
+  "hu": "Keresés ebben a mappában"
+ },
+ "menu.copy_relative_path": {
+  "en": "\"Copy relative path\"",
+  "hu": "Relatív elérési út másolása"
+ },
+ "menu.paste": {
+  "en": "Paste",
+  "hu": "Beillesztés"
+ },
+ "menu.view_details": {
+  "en": "Details",
+  "hu": "Részletek"
+ },
+ "menu.view_icons": {
+  "en": "Large icons",
+  "hu": "Nagy ikonok"
+ },
+ "menu.view_icons_xl": {
+  "en": "Extra large icons",
+  "hu": "Extra nagy ikonok"
+ },
+ "menu.view_icons_medium": {
+  "en": "Medium icons",
+  "hu": "Közepes ikonok"
+ },
+ "menu.view_icons_small": {
+  "en": "Small icons",
+  "hu": "Kis ikonok"
+ },
+ "menu.view": {
+  "en": "View",
+  "hu": "Nézet"
+ },
+ "menu.refresh": {
+  "en": "Refresh",
+  "hu": "Frissítés"
+ },
+ "menu.copy_path": {
+  "en": "Copy path",
+  "hu": "Elérési út másolása"
+ },
+ "menu.open_in_explorer": {
+  "en": "Open in Windows File Explorer",
+  "hu": "Megnyitás a Windows Fájlkezelőben"
+ },
+ "menu.reveal_in_explorer": {
+  "en": "Show in Windows File Explorer",
+  "hu": "Megjelenítés a Windows Fájlkezelőben"
+ },
+ "menu.open_in_file_manager": {
+  "en": "Open in File Manager",
+  "hu": "Megnyitás a fájlkezelőben"
+ },
+ "menu.reveal_in_file_manager": {
+  "en": "Show in File Manager",
+  "hu": "Megjelenítés a fájlkezelőben"
+ },
+ "menu.scripts": {
+  "en": "Scripts",
+  "hu": "Parancsfájlok"
+ },
+ "menu.open": {
+  "en": "Open",
+  "hu": "Megnyitás"
+ },
+ "menu.open_in_new_tab": {
+  "en": "Open in new tab",
+  "hu": "Megnyitás új lapon"
+ },
+ "menu.ctrl_click": {
+  "en": "Ctrl+click",
+  "hu": "Ctrl+kattintás"
+ },
+ "menu.extract_to": {
+  "en": "\"Extract to “%{name}\\\\”\"",
+  "hu": "Kibontás ide: „%{name}\\”"
+ },
+ "menu.extract_each": {
+  "en": "Extract each to its own folder",
+  "hu": "Mindegyik kibontása saját mappába"
+ },
+ "menu.extract_here": {
+  "en": "Extract here",
+  "hu": "Kibontás ide"
+ },
+ "menu.cut": {
+  "en": "Cut",
+  "hu": "Kivágás"
+ },
+ "menu.copy": {
+  "en": "Copy",
+  "hu": "Másolás"
+ },
+ "menu.rename": {
+  "en": "Rename",
+  "hu": "Átnevezés"
+ },
+ "menu.delete": {
+  "en": "Delete",
+  "hu": "Törlés"
+ },
+ "menu.select_all": {
+  "en": "Select all",
+  "hu": "Az összes kijelölése"
+ },
+ "menu.move_to_new_folder": {
+  "en": "Move to new folder",
+  "hu": "Áthelyezés új mappába"
+ },
+ "menu.copy_to_other_pane": {
+  "en": "Copy to other pane",
+  "hu": "Másolás a másik panelre"
+ },
+ "menu.move_to_other_pane": {
+  "en": "Move to other pane",
+  "hu": "Áthelyezés a másik panelre"
+ },
+ "menu.new_text_file": {
+  "en": "New text document",
+  "hu": "Új szöveges dokumentum"
+ },
+ "menu.more_options": {
+  "en": "More options",
+  "hu": "További lehetőségek"
+ },
+ "menu.choose_app": {
+  "en": "Open with…",
+  "hu": "Társítás…"
+ },
+ "menu.open_with_menu": {
+  "en": "Open with",
+  "hu": "Társítás"
+ },
+ "menu.choose_another_app": {
+  "en": "Choose another app",
+  "hu": "Másik alkalmazás választása"
+ },
+ "menu.open_file_location": {
+  "en": "Open file location",
+  "hu": "Fájl helyének megnyitása"
+ },
+ "menu.remove_recent": {
+  "en": "Remove from recent files",
+  "hu": "Eltávolítás a legutóbbi fájlok közül"
+ },
+ "menu.open_file_location_new_tab": {
+  "en": "Open file location in new tab",
+  "hu": "Fájl helyének megnyitása új lapon"
+ },
+ "menu.go_to_link_target": {
+  "en": "Go to link target",
+  "hu": "Ugrás a hivatkozás céljára"
+ },
+ "menu.keep_on_device": {
+  "en": "Always keep on this device",
+  "hu": "Megtartás mindig ezen az eszközön"
+ },
+ "menu.free_up_space": {
+  "en": "Free up space",
+  "hu": "Hely felszabadítása"
+ },
+ "menu.pin_hint": {
+  "en": "Click a command's pin to keep it in the menu",
+  "hu": "Kattintson egy parancs rögzítőjére, hogy a menüben maradjon"
+ },
+ "menu.pin_tip": {
+  "en": "Pin a command to keep it at the top, ready without waiting",
+  "hu": "Rögzítsen egy parancsot, hogy felül maradjon, várakozás nélkül elérhetően"
+ },
+ "menu.pin_tip_ok": {
+  "en": "Got it",
+  "hu": "Értem"
+ },
+ "menu.reading_others": {
+  "en": "Reading other programs' items…",
+  "hu": "Más programok elemeinek beolvasása…"
+ },
+ "menu.pin_command": {
+  "en": "Pin to the main menu",
+  "hu": "Rögzítés a főmenüben"
+ },
+ "menu.unpin_command": {
+  "en": "Unpin from the main menu",
+  "hu": "Rögzítés feloldása a főmenüből"
+ },
+ "menu.host_start_failed": {
+  "en": "\"Couldn't load the Windows menu: %{error}\"",
+  "hu": "Nem sikerült betölteni a Windows menüt: %{error}"
+ },
+ "jumplist.recent": {
+  "en": "Recent",
+  "hu": "Legutóbbiak"
+ },
+ "tray.open": {
+  "en": "New window",
+  "hu": "Új ablak"
+ },
+ "tray.takeover": {
+  "en": "Open folders in Arke",
+  "hu": "Mappák megnyitása az Arkében"
+ },
+ "tray.quit": {
+  "en": "Quit Arke",
+  "hu": "Kilépés az Arkéből"
+ },
+ "tray.update": {
+  "en": "\"Update to Arke %{version}\"",
+  "hu": "Frissítés erre: Arke %{version}"
+ },
+ "menu.host_blocked": {
+  "en": "\"The Windows menu was blocked (usually by antivirus)\"",
+  "hu": "A Windows menü le lett tiltva (általában a víruskereső által)"
+ },
+ "menu.host_gone": {
+  "en": "\"The Windows menu closed; try again\"",
+  "hu": "A Windows menü bezárult; próbálja újra"
+ },
+ "menu.host_timeout": {
+  "en": "\"The Windows menu took too long\"",
+  "hu": "A Windows menü túl sokáig töltött"
+ },
+ "menu.load_failed": {
+  "en": "\"Couldn't read: %{error}\"",
+  "hu": "Nem sikerült beolvasni: %{error}"
+ },
+ "menu.thread_start_failed": {
+  "en": "\"Couldn't load the Windows menu\"",
+  "hu": "Nem sikerült betölteni a Windows menüt"
+ },
+ "menu.thread_gone": {
+  "en": "\"The Windows menu closed\"",
+  "hu": "A Windows menü bezárult"
+ },
+ "menu.thread_no_reply": {
+  "en": "\"The Windows menu isn't responding\"",
+  "hu": "A Windows menü nem válaszol"
+ },
+ "menu.expired": {
+  "en": "This menu has expired; open it again",
+  "hu": "Ez a menü elavult; nyissa meg újra"
+ },
+ "menu.loading": {
+  "en": "Loading…",
+  "hu": "Betöltés…"
+ },
+ "menu.no_more_options": {
+  "en": "No other options",
+  "hu": "Nincs más lehetőség"
+ },
+ "menu.submenu_empty": {
+  "en": "(Empty)",
+  "hu": "(Üres)"
+ },
+ "menu.copy_address": {
+  "en": "Copy address",
+  "hu": "Cím másolása"
+ },
+ "menu.copy_as_path": {
+  "en": "Copy as path",
+  "hu": "Másolás elérési útként"
+ },
+ "menu.edit_address": {
+  "en": "Edit address",
+  "hu": "Cím szerkesztése"
+ },
+ "menu.clear_history": {
+  "en": "\"Clear history\"",
+  "hu": "Előzmények törlése"
+ },
+ "menu.undo": {
+  "en": "Undo",
+  "hu": "Visszavonás"
+ },
+ "menu.undo_op": {
+  "en": "\"Undo %{op}\"",
+  "hu": "Visszavonás: %{op}"
+ },
+ "menu.open_new_window": {
+  "en": "Open in new window",
+  "hu": "Megnyitás új ablakban"
+ },
+ "menu.open_in_split": {
+  "en": "Open in split pane",
+  "hu": "Megnyitás osztott panelen"
+ },
+ "menu.format_drive": {
+  "en": "Format…",
+  "hu": "Formázás…"
+ },
+ "menu.disk_cleanup": {
+  "en": "Disk Cleanup",
+  "hu": "Lemezkarbantartó"
+ },
+ "menu.properties": {
+  "en": "Properties",
+  "hu": "Tulajdonságok"
+ },
+ "menu.open_with": {
+  "en": "\"Open with %{name}\"",
+  "hu": "Megnyitás ezzel: %{name}"
+ },
+ "menu.compress": {
+  "en": "\"Compress to “%{name}”\"",
+  "hu": "Tömörítés ebbe: „%{name}”"
+ },
+ "dnd.items_one": {
+  "en": "\"1 item\"",
+  "hu": "1 elem"
+ },
+ "dnd.items_other": {
+  "en": "\"%{count} items\"",
+  "hu": "%{count} elem"
+ },
+ "dnd.menu_move": {
+  "en": "Move to %{dest}",
+  "hu": "Áthelyezés ide: %{dest}"
+ },
+ "dnd.menu_copy": {
+  "en": "Copy to %{dest}",
+  "hu": "Másolás ide: %{dest}"
+ },
+ "dnd.menu_shortcut": {
+  "en": "Create shortcuts here",
+  "hu": "Parancsikonok létrehozása itt"
+ },
+ "dnd.menu_cancel": {
+  "en": "Cancel",
+  "hu": "Mégse"
+ },
+ "dnd.shortcut_name": {
+  "en": "\"%{name} - Shortcut\"",
+  "hu": "%{name} - Parancsikon"
+ },
+ "dnd.link_name": {
+  "en": "\"Link to %{name}\"",
+  "hu": "Hivatkozás: %{name}"
+ },
+ "dnd.shortcut_failed": {
+  "en": "\"Couldn't create the shortcut: %{error}\"",
+  "hu": "Nem sikerült létrehozni a parancsikont: %{error}"
+ },
+ "dnd.keys": {
+  "en": "\"Ctrl copy · Shift move · Alt choose\"",
+  "hu": "Ctrl másolás · Shift áthelyezés · Alt választás"
+ },
+ "dnd.keys_delete": {
+  "en": "\"Shift delete permanently · Alt choose\"",
+  "hu": "Shift végleges törlés · Alt választás"
+ },
+ "dnd.will_ask": {
+  "en": "\"Release to choose an action\"",
+  "hu": "Engedje fel a művelet kiválasztásához"
+ },
+ "dnd.no_target": {
+  "en": "Drag onto a folder",
+  "hu": "Húzza egy mappára"
+ },
+ "dnd.open_with": {
+  "en": "Open with %{dest}",
+  "hu": "Megnyitás ezzel: %{dest}"
+ },
+ "ctx.preview": {
+  "en": "\"Preview pane (Space for quick look)\"",
+  "hu": "Előnézeti panel (Szóköz: gyorsnézet)"
+ },
+ "ctx.view_photos": {
+  "en": "\"Photos (Ctrl+Shift+9)\"",
+  "hu": "Fényképek (Ctrl+Shift+9)"
+ },
+ "ctx.view_list": {
+  "en": "\"List (Ctrl+Shift+5)\"",
+  "hu": "Lista (Ctrl+Shift+5)"
+ },
+ "ctx.view_columns": {
+  "en": "\"Columns\"",
+  "hu": "Oszlopok"
+ },
+ "menu.redo_op": {
+  "en": "\"Redo %{op}\"",
+  "hu": "Újra: %{op}"
+ },
+ "menu.add_to_shelf": {
+  "en": "Add to shelf",
+  "hu": "Hozzáadás a polchoz"
+ },
+ "access.open": {
+  "en": "\"O\"",
+  "hu": "M"
+ },
+ "access.open_tab": {
+  "en": "\"B\"",
+  "hu": "N"
+ },
+ "access.new": {
+  "en": "\"W\"",
+  "hu": "J"
+ },
+ "access.new_folder": {
+  "en": "\"N\"",
+  "hu": "J"
+ },
+ "access.new_sub_folder": {
+  "en": "\"F\"",
+  "hu": "M"
+ },
+ "access.new_shortcut": {
+  "en": "\"S\"",
+  "hu": "P"
+ },
+ "access.new_text": {
+  "en": "\"T\"",
+  "hu": "D"
+ },
+ "access.new_file_in": {
+  "en": "\"N\"",
+  "hu": "F"
+ },
+ "access.new_folder_in": {
+  "en": "\"F\"",
+  "hu": "M"
+ },
+ "access.search_folder": {
+  "en": "\"S\"",
+  "hu": "K"
+ },
+ "access.fav_add": {
+  "en": "\"Q\"",
+  "hu": "H"
+ },
+ "access.fav_remove": {
+  "en": "\"Q\"",
+  "hu": "E"
+ },
+ "access.fav_file_add": {
+  "en": "\"Q\"",
+  "hu": "H"
+ },
+ "access.fav_file_remove": {
+  "en": "\"Q\"",
+  "hu": "E"
+ },
+ "access.terminal": {
+  "en": "\"T\"",
+  "hu": "I"
+ },
+ "access.extract_to": {
+  "en": "\"T\"",
+  "hu": "N"
+ },
+ "access.extract_each": {
+  "en": "\"T\"",
+  "hu": "J"
+ },
+ "access.extract_here": {
+  "en": "\"E\"",
+  "hu": "K"
+ },
+ "access.set_bg": {
+  "en": "\"S\"",
+  "hu": "A"
+ },
+ "access.import": {
+  "en": "\"S\"",
+  "hu": "I"
+ },
+ "access.compress": {
+  "en": "\"P\"",
+  "hu": "B"
+ },
+ "access.move_new": {
+  "en": "\"F\"",
+  "hu": "Y"
+ },
+ "access.new_window": {
+  "en": "\"E\"",
+  "hu": "A"
+ },
+ "access.open_split": {
+  "en": "\"S\"",
+  "hu": "P"
+ },
+ "access.hide_place": {
+  "en": "\"H\"",
+  "hu": "H"
+ },
+ "access.link": {
+  "en": "\"G\"",
+  "hu": "U"
+ },
+ "access.file_location": {
+  "en": "\"E\"",
+  "hu": "J"
+ },
+ "access.choose_app": {
+  "en": "\"H\"",
+  "hu": "R"
+ },
+ "access.choose_other": {
+  "en": "\"C\"",
+  "hu": "M"
+ },
+ "access.shelf": {
+  "en": "\"L\"",
+  "hu": "P"
+ },
+ "access.copy_path": {
+  "en": "\"A\"",
+  "hu": "O"
+ },
+ "access.copy_rel": {
+  "en": "\"V\"",
+  "hu": "V"
+ },
+ "access.reveal": {
+  "en": "\"X\"",
+  "hu": "W"
+ },
+ "access.reveal_linux": {
+  "en": "\"X\"",
+  "hu": "F"
+ },
+ "access.props": {
+  "en": "\"R\"",
+  "hu": "T"
+ },
+ "access.more": {
+  "en": "\"I\"",
+  "hu": "L"
+ },
+ "access.keep": {
+  "en": "\"K\"",
+  "hu": "G"
+ },
+ "access.free": {
+  "en": "\"U\"",
+  "hu": "D"
+ },
+ "access.cut": {
+  "en": "\"T\"",
+  "hu": "K"
+ },
+ "access.copy": {
+  "en": "\"C\"",
+  "hu": "M"
+ },
+ "access.copy_item": {
+  "en": "\"C\"",
+  "hu": "S"
+ },
+ "access.select_all": {
+  "en": "\"A\"",
+  "hu": "A"
+ },
+ "access.rename": {
+  "en": "\"M\"",
+  "hu": "N"
+ },
+ "access.delete": {
+  "en": "\"D\"",
+  "hu": "T"
+ },
+ "access.paste": {
+  "en": "\"P\"",
+  "hu": "B"
+ },
+ "access.undo": {
+  "en": "\"U\"",
+  "hu": "V"
+ },
+ "access.undo_op": {
+  "en": "\"U\"",
+  "hu": "V"
+ },
+ "access.redo_op": {
+  "en": "\"D\"",
+  "hu": "A"
+ },
+ "access.refresh": {
+  "en": "\"E\"",
+  "hu": "F"
+ },
+ "access.open_explorer": {
+  "en": "\"X\"",
+  "hu": "M"
+ },
+ "access.open_explorer_linux": {
+  "en": "\"F\"",
+  "hu": "M"
+ },
+ "access.view": {
+  "en": "\"V\"",
+  "hu": "N"
+ },
+ "access.view_details": {
+  "en": "\"D\"",
+  "hu": "R"
+ },
+ "access.view_icons": {
+  "en": "\"I\"",
+  "hu": "I"
+ },
+ "access.view_list": {
+  "en": "\"L\"",
+  "hu": "L"
+ },
+ "access.view_columns": {
+  "en": "\"C\"",
+  "hu": "O"
+ },
+ "access.view_photos": {
+  "en": "\"P\"",
+  "hu": "F"
+ },
+ "access.sort_by": {
+  "en": "\"O\"",
+  "hu": "R"
+ },
+ "access.asc": {
+  "en": "\"A\"",
+  "hu": "N"
+ },
+ "access.desc": {
+  "en": "\"D\"",
+  "hu": "C"
+ },
+ "access.copy_address": {
+  "en": "\"A\"",
+  "hu": "C"
+ },
+ "access.copy_as_path": {
+  "en": "\"C\"",
+  "hu": "M"
+ },
+ "access.edit_address": {
+  "en": "\"E\"",
+  "hu": "S"
+ },
+ "access.clear_history": {
+  "en": "\"H\"",
+  "hu": "E"
+ },
+ "access.fit_col": {
+  "en": "\"S\"",
+  "hu": "I"
+ },
+ "access.fit_cols": {
+  "en": "\"A\"",
+  "hu": "M"
+ },
+ "access.reset_cols": {
+  "en": "\"R\"",
+  "hu": "O"
+ },
+ "access.drop_move": {
+  "en": "\"M\"",
+  "hu": "I"
+ },
+ "access.drop_copy": {
+  "en": "\"C\"",
+  "hu": "O"
+ },
+ "access.drop_shortcut": {
+  "en": "\"S\"",
+  "hu": "P"
+ },
+ "access.drop_recycle": {
+  "en": "\"R\"",
+  "hu": "A"
+ },
+ "access.drop_delete": {
+  "en": "\"D\"",
+  "hu": "V"
+ },
+ "access.drop_cancel": {
+  "en": "\"A\"",
+  "hu": "M"
+ },
+ "access.sync": {
+  "en": "\"N\"",
+  "hu": "S"
+ },
+ "access.compare": {
+  "en": "\"M\"",
+  "hu": "Z"
+ },
+ "access.move_list": {
+  "en": "\"L\"",
+  "hu": "Z"
+ },
+ "access.move_tiles": {
+  "en": "\"V\"",
+  "hu": "C"
+ },
+ "access.disconnect": {
+  "en": "\"D\"",
+  "hu": "J"
+ },
+ "access.eject": {
+  "en": "\"E\"",
+  "hu": "K"
+ },
+ "access.format": {
+  "en": "\"O\"",
+  "hu": "F"
+ },
+ "access.cleanup": {
+  "en": "\"C\"",
+  "hu": "L"
+ },
+ "access.search_net": {
+  "en": "\"P\"",
+  "hu": "V"
+ },
+ "access.forget": {
+  "en": "\"H\"",
+  "hu": "A"
+ },
+ "access.secure": {
+  "en": "\"S\"",
+  "hu": "B"
+ },
+ "access.pin_tab": {
+  "en": "\"P\"",
+  "hu": "R"
+ },
+ "access.dup_tab": {
+  "en": "\"D\"",
+  "hu": "K"
+ },
+ "access.close_tab": {
+  "en": "\"C\"",
+  "hu": "B"
+ },
+ "access.close_others": {
+  "en": "\"O\"",
+  "hu": "A"
+ },
+ "access.close_all": {
+  "en": "\"T\"",
+  "hu": "M"
+ },
+ "access.close_right": {
+  "en": "\"L\"",
+  "hu": "J"
+ },
+ "access.close_dups": {
+  "en": "\"U\"",
+  "hu": "I"
+ },
+ "access.rename_tab": {
+  "en": "\"M\"",
+  "hu": "N"
+ },
+ "access.reopen_tab": {
+  "en": "\"R\"",
+  "hu": "L"
+ },
+ "access.unsplit": {
+  "en": "\"B\"",
+  "hu": "V"
+ },
+ "access.close_side": {
+  "en": "\"S\"",
+  "hu": "O"
+ },
+ "access.save_ws": {
+  "en": "\"W\"",
+  "hu": "U"
+ },
+ "access.win_min": {
+  "en": "\"M\"",
+  "hu": "K"
+ },
+ "access.win_max": {
+  "en": "\"A\"",
+  "hu": "T"
+ },
+ "access.win_restore": {
+  "en": "\"E\"",
+  "hu": "E"
+ },
+ "access.win_close": {
+  "en": "\"C\"",
+  "hu": "A"
+ },
+ "access.settings": {
+  "en": "\"S\"",
+  "hu": "B"
+ },
+ "access.restore": {
+  "en": "\"E\"",
+  "hu": "V"
+ },
+ "access.open_from": {
+  "en": "\"O\"",
+  "hu": "E"
+ },
+ "access.purge": {
+  "en": "\"D\"",
+  "hu": "T"
+ },
+ "access.recycle_cut": {
+  "en": "\"T\"",
+  "hu": "K"
+ },
+ "access.restore_all": {
+  "en": "\"R\"",
+  "hu": "A"
+ },
+ "access.empty_bin": {
+  "en": "\"E\"",
+  "hu": "L"
+ }
+}

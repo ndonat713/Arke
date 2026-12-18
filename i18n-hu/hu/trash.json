@@ -1,0 +1,114 @@
+{
+ "confirm.recycle_title_trash": {
+  "en": "\"Move to Trash?\"",
+  "hu": "Áthelyezés a Kukába?"
+ },
+ "confirm.recycle_one_trash": {
+  "en": "\"“%{name}” will be moved to the Trash.\"",
+  "hu": "A(z) „%{name}” a Kukába kerül."
+ },
+ "confirm.recycle_many_trash": {
+  "en": "\"%{count} items will be moved to the Trash.\"",
+  "hu": "%{count} elem a Kukába kerül."
+ },
+ "confirm.recycle_ok_trash": {
+  "en": "\"Move to Trash\"",
+  "hu": "Áthelyezés a Kukába"
+ },
+ "fail.no_recycle_bin_trash": {
+  "en": "\"“%{name}” can't go to the Trash\"",
+  "hu": "A(z) „%{name}” nem helyezhető a Kukába"
+ },
+ "fail.too_big_for_bin_trash": {
+  "en": "\"“%{name}” is too big for the Trash\"",
+  "hu": "A(z) „%{name}” túl nagy a Kukához"
+ },
+ "fail.partly_deleted_trash": {
+  "en": "\"“%{name}” was only partly deleted; what's left of it is still in the Trash\"",
+  "hu": "A(z) „%{name}” csak részben törlődött; a maradéka még a Kukában van"
+ },
+ "fail.why_no_bin_trash": {
+  "en": "can't go to the Trash",
+  "hu": "nem helyezhető a Kukába"
+ },
+ "confirm.no_bin_one_trash": {
+  "en": "\"“%{name}” is on a drive without Trash, so it will be permanently deleted. This can't be undone.\"",
+  "hu": "A(z) „%{name}” Kuka nélküli meghajtón van, ezért véglegesen törlődik. Ez nem vonható vissza."
+ },
+ "confirm.no_bin_many_trash": {
+  "en": "\"%{count} items are on a drive without Trash, so they will be permanently deleted. This can't be undone.\"",
+  "hu": "%{count} elem Kuka nélküli meghajtón van, ezért véglegesen törlődnek. Ez nem vonható vissza."
+ },
+ "confirm.too_big_one_trash": {
+  "en": "\"“%{name}” is too big for the Trash, so it can only be deleted permanently. This can't be undone.\"",
+  "hu": "A(z) „%{name}” túl nagy a Kukához, ezért csak véglegesen törölhető. Ez nem vonható vissza."
+ },
+ "confirm.too_big_many_trash": {
+  "en": "\"%{count} items are too big for the Trash, so they can only be deleted permanently. This can't be undone.\"",
+  "hu": "%{count} elem túl nagy a Kukához, ezért csak véglegesen törölhetők. Ez nem vonható vissza."
+ },
+ "confirm.no_bin_others_one_trash": {
+  "en": "\"The other item goes to the Trash.\"",
+  "hu": "A másik elem a Kukába kerül."
+ },
+ "confirm.no_bin_others_other_trash": {
+  "en": "\"The other %{count} items go to the Trash.\"",
+  "hu": "A többi %{count} elem a Kukába kerül."
+ },
+ "notice.recycled_one_trash": {
+  "en": "\"Moved to Trash\"",
+  "hu": "Áthelyezve a Kukába"
+ },
+ "notice.recycled_other_trash": {
+  "en": "\"Moved %{count} items to Trash\"",
+  "hu": "%{count} elem áthelyezve a Kukába"
+ },
+ "op.recycle_trash": {
+  "en": "\"Move to Trash\"",
+  "hu": "Áthelyezés a Kukába"
+ },
+ "recycle.title_trash": {
+  "en": "\"Trash\"",
+  "hu": "Kuka"
+ },
+ "recycle.search_placeholder_trash": {
+  "en": "\"Search Trash (Ctrl+F)\"",
+  "hu": "Keresés a Kukában (Ctrl+F)"
+ },
+ "recycle.empty_trash": {
+  "en": "\"The Trash is empty\"",
+  "hu": "A Kuka üres"
+ },
+ "recycle.empty_bin_trash": {
+  "en": "\"Empty Trash\"",
+  "hu": "Kuka ürítése"
+ },
+ "recycle.confirm_empty_title_trash": {
+  "en": "\"Empty the Trash?\"",
+  "hu": "Kiüríti a Kukát?"
+ },
+ "ops.recycle_one_trash": {
+  "en": "\"Move “%{name}” to Trash\"",
+  "hu": "„%{name}” áthelyezése a Kukába"
+ },
+ "ops.recycle_many_trash": {
+  "en": "\"Move “%{name}” and others to Trash (%{count} items)\"",
+  "hu": "„%{name}” és további elemek áthelyezése a Kukába (%{count} elem)"
+ },
+ "settings.fast_recycle_trash": {
+  "en": "\"Fast Trash\"",
+  "hu": "Gyors Kuka"
+ },
+ "settings.confirm_recycle_trash": {
+  "en": "\"Ask before moving to the Trash\"",
+  "hu": "Kérdezzen, mielőtt a Kukába helyez"
+ },
+ "settings.recycle_pinned_trash": {
+  "en": "\"Trash in favorites\"",
+  "hu": "Kuka a kedvencek között"
+ },
+ "sidebar.recycle_on_home_trash": {
+  "en": "\"The Trash is on the Home page now, next to the drives.\"",
+  "hu": "A Kuka mostantól a Kezdőlapon van, a meghajtók mellett."
+ }
+}
